@@ -1,8 +1,9 @@
 ---
 name: Deploy docs
+# The site follows releases, not main. A manual run redeploys the latest tag.
 on:  # yamllint disable-line rule:truthy
-  push:
-    branches: [main]
+  release:
+    types: [published]
   workflow_dispatch:
 
 permissions: {}
@@ -28,6 +29,9 @@ jobs:
         with:
           fetch-depth: 0  # otherwise, you will fail to push refs to dest repo
 
+      - name: Check out the latest release
+        run: git checkout "$(git describe --tags --abbrev=0)"
+
       - name: Configure git for the bot
         # Gives the bot that commits to gh-pages a name & email address
         # so that the commits have an author in the commit log.
@@ -37,7 +41,7 @@ jobs:
 
       # https://github.com/astral-sh/setup-uv
       - name: Install uv
-        uses: astral-sh/setup-uv@v10.2.0
+        uses: astral-sh/setup-uv@v10.3.3
         with:
           python-version: ${{ matrix.pyversion }}
           enable-cache: true
@@ -45,7 +49,7 @@ jobs:
 
       # https://github.com/actions/setup-python
       - name: Set up Python
-        uses: actions/setup-python@v7.0.0
+        uses: actions/setup-python@v7.1.0
         with:
           python-version: ${{ matrix.pyversion }}
 

@@ -13,18 +13,21 @@ from the protocol's v1.0 launch (August 25, 2025) are in [`templates/excel`](./t
 
 ## Versioning
 
-Each release is tagged (`v0.5.0`) with notes on
-[GitHub Releases](https://github.com/submarine-mrv/oae-data-protocol/releases). The version is the
-`version` field of `oae_data_protocol.yaml` and of the generated JSON Schema.
+`main` holds work in progress. A release is a tag (`v0.7.0`) with notes on
+[GitHub Releases](https://github.com/submarine-mrv/oae-data-protocol/releases), and publishing one
+deploys [schema.oaedata.org](https://schema.oaedata.org), the AI skill included. The docs site
+always matches the latest release, which is what the public Metadata Builder uses.
+
+The version is the `version` field of `oae_data_protocol.yaml` and of the generated JSON Schema. It
+names the latest release and changes only in a release. A metadata file built from an unreleased
+commit says so in its `version`: `0.6.1+dev.3c014f7`. See [RELEASE_PROCESS.md](RELEASE_PROCESS.md).
 
 ## Generated artifacts
 
 The schemas are written in [LinkML](https://linkml.io). Generated files are committed:
 
-- `project/jsonschema/oae_data_protocol.schema.json`: JSON Schema, used by the Metadata Builder
-- `project/jsonschema/oae_data_protocol.validation.schema.json`: JSON Schema for validating
-  whole metadata files, which accepts every experiment and dataset subclass where the main
-  schema accepts only the base class
+- `project/jsonschema/oae_data_protocol.schema.json`: JSON Schema, for validating metadata files
+  and used by the Metadata Builder
 - `project/typescript/`: TypeScript types
 - `src/oae_data_protocol/datamodel/`: Pydantic models
 
@@ -55,7 +58,7 @@ just gen-all
 
 | Command | What it does |
 |---|---|
-| `just gen-all` | Regenerate JSON Schema (both), TypeScript and Pydantic models |
+| `just gen-all` | Regenerate JSON Schema, TypeScript and Pydantic models |
 | `just test` | Validate the schema and run the tests |
 | `just lint` | LinkML lint |
 | `just vocab-sync` | Regenerate the NERC-backed enums from `nvs-vocabs.yaml` and the snapshots |
