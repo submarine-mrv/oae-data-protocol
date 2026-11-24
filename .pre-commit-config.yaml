@@ -28,7 +28,7 @@ repos:
     rev: v2.4.1
     hooks:
       - id: codespell
-        exclude: (^ontologies/|nvs_enums\.(yaml|json))  # NERC/QUDT terms: real place names, not typos
+        exclude: (^ontologies/|nvs_enums\.yaml)  # NERC/QUDT terms: real place names, not typos
         additional_dependencies:
           - tomli
 
@@ -36,7 +36,7 @@ repos:
     rev: v1.31.1
     hooks:
       - id: typos
-        exclude: (^ontologies/|nvs_enums\.(yaml|json))  # NERC/QUDT terms, not our code
+        exclude: (^ontologies/|nvs_enums\.yaml)  # NERC/QUDT terms, not our code
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
     # Ruff version.

@@ -21,7 +21,7 @@ The project uses `uv` for dependency management and `just` as the task runner:
 
 ### Schema Generation
 - `just gen-project` - Generate Pydantic model + JSON Schema + TypeScript from LinkML schema
-- `just gen-all` - gen-project (full OAE build)
+- `just gen-all` - gen-project + enum_names.json (full OAE build)
 - `just build-skill` - Assemble the distributable oae-metadata skill into `dist/` (see `skills/README.md`)
 
 ### Documentation
@@ -33,7 +33,7 @@ The project uses `uv` for dependency management and `just` as the task runner:
 ### Controlled Vocabularies
 - `nvs-vocabs.yaml` lists the NERC (NVS) collections the schema uses and the enums generated from them
 - `just vocab-fetch` - Snapshot the NVS concepts the schema uses into ontologies/nvs/ (network)
-- `just vocab-sync` - Regenerate nvs_enums.yaml (SeaNames, PlatformType) and project/vocabularies/nvs_enums.json from the snapshots
+- `just vocab-sync` - Regenerate nvs_enums.yaml (SeaNames, PlatformType) from the snapshots
 - `just vocab-check` - Check every NVS meaning/mapping against the snapshots (part of `just test`)
 - Enum values are snake_case keys; `meaning` holds the exact NVS concept, `broad_mappings` a broader one
 - NVS CURIEs use per-collection prefixes with a trailing slash, e.g. `NVS_L06:31/`
@@ -78,7 +78,7 @@ The project uses LinkML (Linked Data Modeling Language) with a modular schema ar
 - `src/oae_data_protocol/datamodel/` - Generated Pydantic model from LinkML schemas
 - `project/` - Generated project files (JSON Schema, TypeScript)
 - `project/jsonschema/oae_data_protocol.schema.json` - JSON Schema (validates whole files; consumed by oae-metadata-builder)
-- `project/vocabularies/nvs_enums.json` - key, title and NVS URI per SeaNames and PlatformType value (consumed by oae-metadata-builder and oae-data-web)
+- `project/enum_names.json` - Display names of enum values, `{EnumName: {key: title}}`, from each value's `title` (consumed by oae-metadata-builder)
 - `docs/` - Generated documentation site (gitignored; rebuilt by `just gen-doc`)
 
 ### Documentation Layout

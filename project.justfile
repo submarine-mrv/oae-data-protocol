@@ -5,8 +5,12 @@
 ## https://github.com/casey/just/issues/2540
 
 # Full OAE build. Kept as the documented entry point; CI's drift check calls it.
-gen-all: gen-project
+gen-all: gen-project gen-enum-names
     @echo "✓ Full gen-all completed"
+
+# Display names of enum values, which the JSON Schema does not carry.
+gen-enum-names:
+    uv run python scripts/enum_names.py
 
 # Assemble the distributable oae-metadata skill (and a zip) from skills/, the docs and the schema.
 build-skill out="dist/oae-metadata":
