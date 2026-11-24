@@ -33,7 +33,7 @@ The project uses `uv` for dependency management and `just` as the task runner:
 ### Controlled Vocabularies
 - `nvs-vocabs.yaml` lists the NERC (NVS) collections the schema uses and the enums generated from them
 - `just vocab-fetch` - Snapshot the NVS concepts the schema uses into ontologies/nvs/ (network)
-- `just vocab-sync` - Regenerate nvs_enums.yaml (SeaNames, PlatformType) from the snapshots
+- `just vocab-sync` - Regenerate nvs_enums.yaml (SeaNames, PlatformType) and project/vocabularies/nvs_enums.json from the snapshots
 - `just vocab-check` - Check every NVS meaning/mapping against the snapshots (part of `just test`)
 - Enum values are snake_case keys; `meaning` holds the exact NVS concept, `broad_mappings` a broader one
 - NVS CURIEs use per-collection prefixes with a trailing slash, e.g. `NVS_L06:31/`
@@ -78,6 +78,7 @@ The project uses LinkML (Linked Data Modeling Language) with a modular schema ar
 - `src/oae_data_protocol/datamodel/` - Generated Pydantic model from LinkML schemas
 - `project/` - Generated project files (JSON Schema, TypeScript)
 - `project/jsonschema/oae_data_protocol.schema.json` - JSON Schema (validates whole files; consumed by oae-metadata-builder)
+- `project/vocabularies/nvs_enums.json` - key, title and NVS URI per SeaNames and PlatformType value (consumed by oae-metadata-builder and oae-data-web)
 - `docs/` - Generated documentation site (gitignored; rebuilt by `just gen-doc`)
 
 ### Documentation Layout

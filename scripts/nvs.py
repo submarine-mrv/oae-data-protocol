@@ -3,6 +3,7 @@
 fetch  Download the collections in nvs-vocabs.yaml and snapshot the concepts the schema uses
        into ontologies/nvs/<code>.json. Needs network access.
 sync   Regenerate nvs_enums.yaml from nvs-vocabs.yaml and the snapshots. Keeps existing keys.
+       Also writes project/vocabularies/nvs_enums.json, the key, title and URI of each value.
 check  Verify every NVS reference in the schema against the snapshots. Offline; run by `just test`.
 """
 
@@ -20,6 +21,7 @@ SNAPSHOTS = ROOT / "ontologies" / "nvs"
 SCHEMA_DIR = ROOT / "src" / "oae_data_protocol" / "schema"
 MAIN_SCHEMA = SCHEMA_DIR / "oae_data_protocol.yaml"
 GENERATED = SCHEMA_DIR / "nvs_enums.yaml"
+LOOKUP = ROOT / "project" / "vocabularies" / "nvs_enums.json"
 BASE = "http://vocab.nerc.ac.uk/collection/{}/current/"
 SOURCE = "https://vocab.nerc.ac.uk/collection/{}/current/?_profile=nvs&_mediatype=application/ld+json"
 CURIE = re.compile(r"\b(NVS|SDN)_([A-Z0-9]+):([A-Za-z0-9.]+)(/?)")
@@ -161,9 +163,31 @@ def generate():
     )
 
 
+def lookup(generated):
+    """JSON for apps: the JSON Schema lists only keys, so this carries each title and NVS URI."""
+    body = yaml.safe_load(generated)
+    table = {
+        name: [
+            {"key": key, "title": pv["title"], "uri": expand(pv["meaning"], body["prefixes"])}
+            for key, pv in enum["permissible_values"].items()
+        ]
+        for name, enum in body["enums"].items()
+    }
+    return json.dumps(table, indent=1, ensure_ascii=False) + "\n"
+
+
+def expand(curie, prefixes):
+    prefix, _, local = curie.partition(":")
+    return prefixes[prefix] + local
+
+
 def sync():
-    GENERATED.write_text(generate())
-    print(f"wrote {GENERATED.relative_to(ROOT)}")
+    generated = generate()
+    GENERATED.write_text(generated)
+    LOOKUP.parent.mkdir(parents=True, exist_ok=True)
+    LOOKUP.write_text(lookup(generated))
+    for path in (GENERATED, LOOKUP):
+        print(f"wrote {path.relative_to(ROOT)}")
 
 
 def problems():
@@ -206,8 +230,10 @@ def problems():
                 elif snapshots[collection][code]["deprecated"]:
                     found.append(f"{where}: deprecated in NVS")
 
-    if not GENERATED.exists() or GENERATED.read_text() != generate():
-        found.append(f"{GENERATED.name} is out of date; run `just vocab-sync`")
+    generated = generate()
+    for path, expected in ((GENERATED, generated), (LOOKUP, lookup(generated))):
+        if not path.exists() or path.read_text() != expected:
+            found.append(f"{path.relative_to(ROOT)} is out of date; run `just vocab-sync`")
     return found
 
 

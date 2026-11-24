@@ -29,6 +29,8 @@ The schemas are written in [LinkML](https://linkml.io). Generated files are comm
 - `project/jsonschema/oae_data_protocol.schema.json`: JSON Schema, for validating metadata files
   and used by the Metadata Builder
 - `project/typescript/`: TypeScript types
+- `project/vocabularies/nvs_enums.json`: key, title and NERC URI of each Sea Names and Platform Type
+  value, for apps that show labels (the JSON Schema lists only the keys)
 - `src/oae_data_protocol/datamodel/`: Pydantic models
 
 ## Repository layout
