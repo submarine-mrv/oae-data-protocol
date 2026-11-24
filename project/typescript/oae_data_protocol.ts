@@ -628,12 +628,12 @@ export enum AnalyzingInstrumentType {
     oxygen_sensor = "oxygen_sensor",
     /** Sea-Bird SeapHOx is a type of oceanographic instrument that measures both the pH and dissolved oxygen concentration of seawater in real-time. */
     sea_bird_seaphox = "sea_bird_seaphox",
-    /** YSI (Yellow Springs Instruments) is a company that produces a variety of water quality monitoring instruments. The YSI sensors are designed to measure a wide range of parameters, including temperature, salinity, and dissolved oxygen. */
-    ysi = "ysi",
     /** Instrument that makes in-situ measurements of one or more of nitrate, nitrite, ammonium, urea, phosphate or silicate dissolved in the water column. */
     nutrient_analyzer = "nutrient_analyzer",
     /** Instrument that measures the amount of stimulated electromagnetic radiation produced by pulses of electromagnetic radiation emitted into the water column. */
     fluorometers = "fluorometers",
+    /** Instrument that measures the amount of electromagnetic radiation emitted into the water column that is scattered back to the instrument. Includes nephelometers and turbidity sensors. */
+    optical_backscatter_sensor = "optical_backscatter_sensor",
     /** Instruments that separate and analyse mixtures of substances by high pressure pumping the sample through a column packed with microspheres coated with the stationary phase. */
     high_performance_liquid_chromatography = "high_performance_liquid_chromatography",
     /** Acoustic Doppler Current Profiler (ADCP), is a type of instrument used to measure water currents in oceans, rivers, and other bodies of water. */

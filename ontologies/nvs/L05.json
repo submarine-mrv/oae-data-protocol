@@ -21,6 +21,13 @@
   "deprecated": false
  },
  {
+  "code": "123",
+  "uri": "http://vocab.nerc.ac.uk/collection/L05/current/123/",
+  "label": "optical backscatter sensors",
+  "definition": "Instrument that measures the amount of electromagnetic radiation emitted into the water column returned to the instrument.",
+  "deprecated": false
+ },
+ {
   "code": "130",
   "uri": "http://vocab.nerc.ac.uk/collection/L05/current/130/",
   "label": "CTD",

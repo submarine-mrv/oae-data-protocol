@@ -13,7 +13,6 @@ prefixes:
   # Declared here (in addition to the importing modules) so gen-python emits the
   # CurieNamespaces used by enum meanings — without them the datamodel fails to import.
   unit: "https://qudt.org/vocab/unit/"
-  NVS_B75: "http://vocab.nerc.ac.uk/collection/B75/current/"
   NVS_C16: "http://vocab.nerc.ac.uk/collection/C16/current/"
   NVS_L05: "http://vocab.nerc.ac.uk/collection/L05/current/"
   NVS_L06: "http://vocab.nerc.ac.uk/collection/L06/current/"

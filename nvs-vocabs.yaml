@@ -6,7 +6,7 @@
 # - `enums`: enums generated from a collection into nvs_enums.yaml by `just vocab-sync`.
 #   `include: all` takes every non-deprecated concept; otherwise list the NVS codes.
 
-collections: [C16, L05, L06, L22, B75]
+collections: [C16, L05, L06, L22]
 
 enums:
   SeaNames:

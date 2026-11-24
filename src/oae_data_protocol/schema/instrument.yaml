@@ -428,13 +428,6 @@ enums:
         description: >-
           Sea-Bird SeapHOx is a type of oceanographic instrument that measures both the pH and
           dissolved oxygen concentration of seawater in real-time.
-      ysi:
-        related_mappings:
-          - NVS_B75:ORG00475/
-        description: >-
-          YSI (Yellow Springs Instruments) is a company that produces a variety of water quality
-          monitoring instruments. The YSI sensors are designed to measure a wide range of parameters,
-          including temperature, salinity, and dissolved oxygen.
       nutrient_analyzer:
         meaning: NVS_L05:181/
         description: >-
@@ -445,6 +438,11 @@ enums:
         description: >-
           Instrument that measures the amount of stimulated electromagnetic radiation produced by pulses of
           electromagnetic radiation emitted into the water column.
+      optical_backscatter_sensor:
+        meaning: NVS_L05:123/
+        description: >-
+          Instrument that measures the amount of electromagnetic radiation emitted into the water column that is
+          scattered back to the instrument. Includes nephelometers and turbidity sensors.
       high_performance_liquid_chromatography:
         meaning: NVS_L05:LAB11/
         description: >-
