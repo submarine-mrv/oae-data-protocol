@@ -10818,7 +10818,7 @@ classes:
     class_uri: oae:ContinuousStandardGas
 metamodel_version: 1.7.0
 source_file: oae_data_protocol.yaml
-source_file_date: '2026-11-30T19:26:49'
+source_file_date: '2026-11-30T19:52:39'
 source_file_size: 2630
-generation_date: '2026-11-30T19:26:56'
+generation_date: '2026-11-30T19:52:48'
 

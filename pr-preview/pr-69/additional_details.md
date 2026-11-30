@@ -18,11 +18,11 @@ URI: [oae:additional_details](https://schema.oaedata.org/additional_details)
 
 | Name | Description | Modifies Slot |
 | --- | --- | --- |
-| [Project](Project.md) | A project conducting OAE field trials or modeling. |  no  |
+| [Tracer](Tracer.md) | Additional metadata that applies to experiments where a tracer study was conducted |  no  |
 | [Intervention](Intervention.md) | Additional metadata that applies to experiments where an intervention, such as an alkalinity addition, was conducted. |  no  |
 | [InterventionWithTracer](InterventionWithTracer.md) | Additional metadata that applies to hybrid experiments where an intervention was conducted simultaneously alongside a tracer study, using the same instrumentation. |  no  |
 | [InSituExperiment](InSituExperiment.md) | Experiment metadata for in-situ studies (interventions, tracer studies, etc.). Contains fields specific to field-based experiments that don't apply to model experiments. |  no  |
-| [Tracer](Tracer.md) | Additional metadata that applies to experiments where a tracer study was conducted |  no  |
+| [Project](Project.md) | A project conducting OAE field trials or modeling. |  no  |
 
 
 
