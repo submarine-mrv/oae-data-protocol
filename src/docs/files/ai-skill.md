@@ -38,9 +38,9 @@ listed in the report, for you to complete in the Metadata Builder.
 !!! warning "If your AI tool says it could not run the validator"
     The skill includes a validator that checks each draft against the schema before you get it. If
     Claude or ChatGPT tells you it could not run the validator, the skill is not fully installed.
-    Install it manually, as described under
-    [Installing the skill manually](#installing-the-skill-manually). A draft that was not validated
-    can still be imported: the Metadata Builder will show its errors.
+    Install it manually, [from a zip file](#manually-from-a-zip-file) or
+    [from a plugin marketplace](#from-a-plugin-marketplace). A draft that was not validated can
+    still be imported: the Metadata Builder will show its errors.
 
 ## What to provide
 
@@ -53,9 +53,16 @@ Tell the AI tool whether the project is new or already exists in the Metadata Bu
 existing project, provide its project ID and, for each dataset, the ID of the experiment it belongs
 to.
 
-## Installing the skill manually
+## Installing the skill
 
-### In Claude or ChatGPT
+### With the quick start prompt
+
+Paste this into Claude or ChatGPT, and it will walk you through the setup that fits you:
+
+> Help me set up the oae-metadata skill so that we can draft metadata files together that follow
+> the OAE Data Protocol. See https://schema.oaedata.org/skill/install.md
+
+### Manually, from a zip file
 
 Download [oae-metadata.zip](https://schema.oaedata.org/oae-metadata.zip) and upload it in your AI
 tool's skills settings. In Claude (in the browser or the desktop app), open Customize, then Skills.
@@ -92,17 +99,9 @@ codex plugin add oae-metadata@oae-data
 
 ## Staying up to date with the protocol
 
-An installed copy of the skill holds the version of the schema that was current when you
-installed it. It checks for a newer version each time it is used, and again each time it validates a
-draft. There are three outcomes:
-
-- Your copy is current: nothing changes.
-- A newer version of the schema has been released: your AI tool tells you, drafts from the current
-  files on this site instead of your copy, and asks you to install the skill again.
-- The check could not be made: the report's first line says the version could not be confirmed.
-
-In every case the Metadata Builder validates a draft against the current schema when you import
-it.
+The skill checks for a newer version of the schema each time it is used. If your copy is out of
+date, your AI tool tells you and asks you to install the skill again. The Metadata Builder also
+validates every draft against the current schema when you import it.
 
 ## Limitations
 
