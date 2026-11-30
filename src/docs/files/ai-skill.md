@@ -18,7 +18,7 @@ your [metadata file](metadata-format.md). You then import the draft into the
 For AI to effectively draft OAE metadata, it needs to know how the OAE Data Protocol is structured,
 which types of values each field in the metadata accepts, and when to leave a field empty. To make
 this process easier for researchers, we've developed an
-"[agent skill](https://github.com/submarine-mrv/oae-data-protocol/tree/main/skills/oae-metadata)"
+**[agent skill](https://github.com/submarine-mrv/oae-data-protocol/tree/main/skills/oae-metadata)**
 that can be imported into your local AI workflow to ensure your AI tool is able to work effectively
 with the OAE Data Protocol. For more background on agent skills, see Anthropic's documentation on
 [using skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude).
