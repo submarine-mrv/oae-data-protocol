@@ -108,7 +108,6 @@ validates every draft against the current schema when you import it.
 - An AI-drafted metadata file is a starting point. Review every value against its source before you
   publish.
 - Maps and figures are not read. Locations that are only shown on a map are reported as missing.
-- Importing a dataset twice creates two datasets. Delete the old one in the Metadata Builder first.
 
 ## For developers
 
