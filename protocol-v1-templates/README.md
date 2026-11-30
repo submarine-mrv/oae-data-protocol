@@ -15,19 +15,6 @@ reading earlier submissions. They are no longer updated.
 
 The comparison is against the schema as of November 2026.
 
-## Reading the comparison
-
-| Color | Status | Meaning |
-|---|---|---|
-| Bright green | Same | The schema title matches the template's field name, and the answer takes the same form |
-| Pale green | Renamed | Same information, same form, different name |
-| Yellow | Changed | The answer takes a different form: a new pick-list, a split into parts, a move to another level, a condition, or a flipped required status |
-| Red | Removed | The schema has no place for it |
-| Blue | Added | In the schema but not in the template. Listed below the template's last row. |
-
-"LinkML slot" is the field's name in the schema and in a metadata JSON file, for example
-`dataset_variable_name`. "Schema title" is the label the Metadata Builder shows.
-
 ## What changed across the board
 
 1. **Variables have types.** A v1 variable tab applied to every variable, with notes like "all vars
