@@ -67,10 +67,28 @@ def test_docs_example_has_no_findings(container):
 
 @pytest.mark.parametrize("keep", [["project"], ["datasets"], ["experiments"], []])
 def test_partial_file_validates(container, keep):
-    doc = {k: container[k] for k in keep}
+    doc = {k: container[k] for k in [*keep, "protocol_version", "schema_version"]}
     result = v.validate(doc, SCHEMA)
     assert messages(result.structural) == []
     assert messages(result.gaps) == []
+
+
+def test_unsupported_protocol_version_is_structural(container):
+    container["protocol_version"] = "2.0.0"
+    result = v.validate(container, SCHEMA)
+    assert any("not an allowed value" in m for m in messages(result.structural))
+
+
+def test_malformed_schema_version_is_structural(container):
+    container["schema_version"] = "v0.7"
+    result = v.validate(container, SCHEMA)
+    assert any("schema_version" in m for m in messages(result.structural))
+
+
+def test_missing_protocol_version_is_structural(container):
+    del container["protocol_version"]
+    result = v.validate(container, SCHEMA)
+    assert any("protocol_version" in m for m in messages(result.structural))
 
 
 def test_unknown_top_level_key_is_structural(container):
@@ -393,7 +411,7 @@ def test_version_status_says_out_of_date_and_points_to_the_live_skill(tmp_path):
 
 @pytest.mark.parametrize("latest", ["0.6.1", "0.6.0"])
 def test_version_status_says_latest_when_nothing_newer_is_published(tmp_path, latest):
-    assert v.version_status("0.6.1", published(tmp_path, latest)) == "Version: OAE Data Protocol 0.6.1 is the latest published version."
+    assert v.version_status("0.6.1", published(tmp_path, latest)) == "Version: OAE Data Protocol schema 0.6.1 is the latest published version."
 
 
 @pytest.mark.parametrize("latest", ["not a version", ""])

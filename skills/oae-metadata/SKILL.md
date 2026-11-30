@@ -14,7 +14,7 @@ The draft is worth having only if two things hold:
 
 Paths below are relative to this skill's folder. Read each reference at the step that names it.
 
-Before you start, make sure this is the current protocol version. If you are reading this file from `https://schema.oaedata.org/skill/`, it is; go to step 1. Otherwise run `python3 scripts/validate.py --check-update` and act on the line it prints:
+Before you start, make sure this is the current schema version. If you are reading this file from `https://schema.oaedata.org/skill/`, it is; go to step 1. Otherwise run `python3 scripts/validate.py --check-update` and act on the line it prints:
 
 - **latest published version**: carry on.
 - **OUT OF DATE**: do not draft from this copy. Tell the researcher in your first message that their saved copy is out of date and how to replace it, using the link the line gives. Then do this draft from the current skill: read `https://schema.oaedata.org/skill/SKILL.md` and follow it, taking every file it names from that folder, and download its `scripts/validate.py` and `assets/oae_data_protocol.schema.json` to validate with. If that address is blocked where you run code, use the copy the line names on GitHub.
@@ -68,7 +68,7 @@ For each item:
 - For an enum field, use one of the values the schema lists, chosen by its meaning in `references/docs/vocabulary-values.md`, not by its name.
 - For `sea_names`, the list holds seas and ocean regions, not every bay or strait. When the water body the sources name is not listed, use the listed sea or ocean region that contains it and record that in the report as an inference.
 - Set `schema_class` on every variable to its class name.
-- `project_id` and `experiment_id` are free text. If the sources give none, coin one from names in the sources and list it in the report as coined. A dataset's `experiment_id` must equal its experiment's, character for character.
+- `project_id` and `experiment_id` use only letters, numbers, `-` and `_`, start with a letter or number, and run up to 64 characters. If the sources give none, coin one from names in the sources and list it in the report as coined. A dataset's `experiment_id` must equal its experiment's, character for character.
 - Fill a field only when a source states the value, or states enough that a specialist would call the inference safe. Record every inference in the report.
 - Leave a field out when the sources don't give it. No `null`, no empty string, no "unknown", no placeholder.
 - A person or organisation the sources name goes in with what the sources give, even when a required detail such as the email is missing. The missing detail is a gap.

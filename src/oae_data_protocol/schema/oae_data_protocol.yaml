@@ -59,14 +59,23 @@ classes:
           - range: FieldDataset
           - range: ModelOutputDataset
         multivalued: true
-      version:
-        range: string
+      protocol_version:
+        range: ProtocolVersion
         description: >-
-          Version of the oae-data-protocol the file follows, such as 0.7.0. A file built from an
-          unreleased commit reads 0.6.1+dev.3c014f7: the last release, then the commit.
-        required: false
+          Version of the OAE Data Management Protocol the schema is based on.
+        see_also:
+          - https://doi.org/10.5281/zenodo.17154988
+        required: true
+      schema_version:
+        range: string
+        pattern: "^\\d+\\.\\d+\\.\\d+(\\+dev\\.[0-9a-f]{7,40})?$"
+        description: >-
+          Version of the OAE Data Schema the file follows, such as 0.7.0, numbered separately from
+          protocol_version. A file built from an unreleased commit reads 0.7.0+dev.3c014f73: the
+          last release, then the commit.
+        required: true
       metadata_builder_version:
         range: string
         description: >-
-          Version of the Metadata Builder that wrote the file, in the same form as version.
+          Version of the Metadata Builder that wrote the file, in the same form as schema_version.
         required: false
