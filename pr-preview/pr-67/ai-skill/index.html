@@ -439,17 +439,6 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#getting-started" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Getting started
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#what-you-get" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -472,22 +461,33 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#installing-the-skill-yourself" class="md-nav__link">
+  <a href="#installing-the-skill" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Installing the skill yourself
+        Installing the skill
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Installing the skill yourself">
+    <nav class="md-nav" aria-label="Installing the skill">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#in-claude-or-chatgpt" class="md-nav__link">
+  <a href="#with-the-quick-start-prompt" class="md-nav__link">
     <span class="md-ellipsis">
       
-        In Claude or ChatGPT
+        With the quick start prompt
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#manually-from-a-zip-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Manually, from a zip file
       
     </span>
   </a>
@@ -1673,17 +1673,6 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#getting-started" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Getting started
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#what-you-get" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1706,22 +1695,33 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#installing-the-skill-yourself" class="md-nav__link">
+  <a href="#installing-the-skill" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Installing the skill yourself
+        Installing the skill
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Installing the skill yourself">
+    <nav class="md-nav" aria-label="Installing the skill">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#in-claude-or-chatgpt" class="md-nav__link">
+  <a href="#with-the-quick-start-prompt" class="md-nav__link">
     <span class="md-ellipsis">
       
-        In Claude or ChatGPT
+        With the quick start prompt
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#manually-from-a-zip-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Manually, from a zip file
       
     </span>
   </a>
@@ -1803,30 +1803,23 @@ monitoring report, or the data files themselves. An AI tool such as Claude or Ch
 project documentation and these data files and, with sufficient guidance, write a first draft of
 your <a href="../metadata-format/">metadata file</a>. You then import the draft into the
 <a href="../metadata-builder/">Metadata Builder</a> to review, complete and validate it.</p>
+<div class="admonition tip">
+<p class="admonition-title">Quick start</p>
+<p>Paste this into Claude or ChatGPT, and it will walk you through the setup that fits you:</p>
+<blockquote>
+<p>Help me set up the oae-metadata skill so that we can draft metadata files together that
+follow the OAE Data Protocol. See https://schema.oaedata.org/skill/install.md</p>
+</blockquote>
+<p>It may ask your permission to save the skill for future chats. Once it is set up, attach your
+files and ask for a draft.</p>
+</div>
 <p>For AI to effectively draft OAE metadata, it needs to know how the OAE Data Protocol is structured,
 which types of values each field in the metadata accepts, and when to leave a field empty. To make
 this process easier for researchers, we've developed an
-"<a href="https://github.com/submarine-mrv/oae-data-protocol/tree/main/skills/oae-metadata">agent skill</a>"
+<strong><a href="https://github.com/submarine-mrv/oae-data-protocol/tree/main/skills/oae-metadata">agent skill</a></strong>
 that can be imported into your local AI workflow to ensure your AI tool is able to work effectively
 with the OAE Data Protocol. For more background on agent skills, see Anthropic's documentation on
 <a href="https://support.claude.com/en/articles/12512180-using-skills-in-claude">using skills in Claude</a>.</p>
-<h2 id="getting-started">Getting started</h2>
-<p>Paste this into Claude or ChatGPT:</p>
-<blockquote>
-<p>Help me set up the oae-metadata skill so that we can draft metadata files together that follow
-the OAE Data Protocol. See https://schema.oaedata.org/skill/install.md</p>
-</blockquote>
-<p>Your AI tool reads the setup guide at that address, asks what you need if it cannot tell, and sets
-the skill up in the way that fits the tool you are using. It may ask your permission to save the
-skill for future chats. Once it is set up, attach your files and ask for a draft.</p>
-<div class="admonition warning">
-<p class="admonition-title">If your AI tool says it could not run the validator</p>
-<p>The skill includes a validator that checks each draft against the protocol before you get it. If
-Claude or ChatGPT tells you it could not run the validator, the skill is not fully installed.
-Install it yourself, as described under
-<a href="#installing-the-skill-yourself">Installing the skill yourself</a>. A draft that was not validated
-can still be imported: the Metadata Builder will show its errors.</p>
-</div>
 <h2 id="what-you-get">What you get</h2>
 <p>With the skill, your AI tool produces two files:</p>
 <ul>
@@ -1837,6 +1830,14 @@ can still be imported: the Metadata Builder will show its errors.</p>
 </ul>
 <p>The skill instructs the AI tool not to guess. A required field it cannot find is left empty and
 listed in the report, for you to complete in the Metadata Builder.</p>
+<div class="admonition warning">
+<p class="admonition-title">If your AI tool says it could not run the validator</p>
+<p>The skill includes a validator that checks each draft against the schema before you get it. If
+Claude or ChatGPT tells you it could not run the validator, the skill is not fully installed.
+Install it manually, <a href="#manually-from-a-zip-file">from a zip file</a> or
+<a href="#from-a-plugin-marketplace">from a plugin marketplace</a>. A draft that was not validated can
+still be imported: the Metadata Builder will show its errors.</p>
+</div>
 <h2 id="what-to-provide">What to provide</h2>
 <ul>
 <li>Project documentation, e.g. project design documents, monitoring or operations reports, or methods
@@ -1847,8 +1848,14 @@ listed in the report, for you to complete in the Metadata Builder.</p>
 <p>Tell the AI tool whether the project is new or already exists in the Metadata Builder. For an
 existing project, provide its project ID and, for each dataset, the ID of the experiment it belongs
 to.</p>
-<h2 id="installing-the-skill-yourself">Installing the skill yourself</h2>
-<h3 id="in-claude-or-chatgpt">In Claude or ChatGPT</h3>
+<h2 id="installing-the-skill">Installing the skill</h2>
+<h3 id="with-the-quick-start-prompt">With the quick start prompt</h3>
+<p>Paste this into Claude or ChatGPT, and it will walk you through the setup that fits you:</p>
+<blockquote>
+<p>Help me set up the oae-metadata skill so that we can draft metadata files together that follow
+the OAE Data Protocol. See https://schema.oaedata.org/skill/install.md</p>
+</blockquote>
+<h3 id="manually-from-a-zip-file">Manually, from a zip file</h3>
 <p>Download <a href="https://schema.oaedata.org/oae-metadata.zip">oae-metadata.zip</a> and upload it in your AI
 tool's skills settings. In Claude (in the browser or the desktop app), open Customize, then Skills.
 In ChatGPT, open the skills page in your settings. From then on you can attach your files to any
@@ -1871,24 +1878,14 @@ terminal.</p>
 codex plugin add oae-metadata@oae-data
 </code></pre></div>
 <h2 id="staying-up-to-date-with-the-protocol">Staying up to date with the protocol</h2>
-<p>An installed copy of the skill holds the version of the protocol that was current when you
-installed it. It checks for a newer version each time it is used, and again each time it validates a
-draft. There are three outcomes:</p>
-<ul>
-<li>Your copy is current: nothing changes.</li>
-<li>A newer version of the protocol has been released: your AI tool tells you, drafts from the current
-  files on this site instead of your copy, and asks you to install the skill again.</li>
-<li>The check could not be made: the report's first line says the version could not be confirmed.</li>
-</ul>
-<p>In every case the Metadata Builder validates a draft against the current protocol when you import
-it.</p>
+<p>The skill checks for a newer version of the schema each time it is used. If your copy is out of
+date, your AI tool tells you and asks you to install the skill again. The Metadata Builder also
+validates every draft against the current schema when you import it.</p>
 <h2 id="limitations">Limitations</h2>
 <ul>
 <li>An AI-drafted metadata file is a starting point. Review every value against its source before you
   publish.</li>
 <li>Maps and figures are not read. Locations that are only shown on a map are reported as missing.</li>
-<li>Importing a dataset twice creates two datasets. Delete the old one in the Metadata Builder first.</li>
-<li>NetCDF files are not supported yet.</li>
 </ul>
 <h2 id="for-developers">For developers</h2>
 <p>Every page of this site is also published as markdown for AI tools: add <code>.md</code> to a page's address

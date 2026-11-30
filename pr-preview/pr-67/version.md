@@ -1,6 +1,11 @@
 
 
-# Slot: version
+# Slot: Version (version)
+
+
+_Release version of the model component._
+
+
 
 
 
@@ -19,7 +24,6 @@ URI: [oae:version](https://schema.oaedata.org/version)
 | Name | Description | Modifies Slot |
 | --- | --- | --- |
 | [ModelComponent](ModelComponent.md) | A component of a model (e |  no  |
-| [Container](Container.md) |  |  no  |
 
 
 
@@ -29,7 +33,7 @@ URI: [oae:version](https://schema.oaedata.org/version)
 
 ## Properties
 
-* Range: NONE
+* Range: [String](String.md)
 
 
 
@@ -40,6 +44,13 @@ URI: [oae:version](https://schema.oaedata.org/version)
 
 
 
+
+
+
+### Schema Source
+
+
+* from schema: https://schema.oaedata.org/OAEDataSchema
 
 
 
@@ -59,10 +70,15 @@ URI: [oae:version](https://schema.oaedata.org/version)
 <details>
 ```yaml
 name: version
+description: Release version of the model component.
+title: Version
+from_schema: https://schema.oaedata.org/OAEDataSchema
+rank: 1000
 alias: version
+owner: ModelComponent
 domain_of:
-- Container
 - ModelComponent
+range: string
 
 ```
 </details>

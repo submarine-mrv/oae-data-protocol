@@ -6,31 +6,22 @@ project documentation and these data files and, with sufficient guidance, write 
 your [metadata file](metadata-format.md). You then import the draft into the
 [Metadata Builder](metadata-builder.md) to review, complete and validate it.
 
+!!! tip "Quick start"
+    Paste this into Claude or ChatGPT, and it will walk you through the setup that fits you:
+
+    > Help me set up the oae-metadata skill so that we can draft metadata files together that
+    > follow the OAE Data Protocol. See https://schema.oaedata.org/skill/install.md
+
+    It may ask your permission to save the skill for future chats. Once it is set up, attach your
+    files and ask for a draft.
+
 For AI to effectively draft OAE metadata, it needs to know how the OAE Data Protocol is structured,
 which types of values each field in the metadata accepts, and when to leave a field empty. To make
 this process easier for researchers, we've developed an
-"[agent skill](https://github.com/submarine-mrv/oae-data-protocol/tree/main/skills/oae-metadata)"
+**[agent skill](https://github.com/submarine-mrv/oae-data-protocol/tree/main/skills/oae-metadata)**
 that can be imported into your local AI workflow to ensure your AI tool is able to work effectively
 with the OAE Data Protocol. For more background on agent skills, see Anthropic's documentation on
 [using skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude).
-
-## Getting started
-
-Paste this into Claude or ChatGPT:
-
-> Help me set up the oae-metadata skill so that we can draft metadata files together that follow
-> the OAE Data Protocol. See https://schema.oaedata.org/skill/install.md
-
-Your AI tool reads the setup guide at that address, asks what you need if it cannot tell, and sets
-the skill up in the way that fits the tool you are using. It may ask your permission to save the
-skill for future chats. Once it is set up, attach your files and ask for a draft.
-
-!!! warning "If your AI tool says it could not run the validator"
-    The skill includes a validator that checks each draft against the protocol before you get it. If
-    Claude or ChatGPT tells you it could not run the validator, the skill is not fully installed.
-    Install it yourself, as described under
-    [Installing the skill yourself](#installing-the-skill-yourself). A draft that was not validated
-    can still be imported: the Metadata Builder will show its errors.
 
 ## What you get
 
@@ -44,6 +35,13 @@ With the skill, your AI tool produces two files:
 The skill instructs the AI tool not to guess. A required field it cannot find is left empty and
 listed in the report, for you to complete in the Metadata Builder.
 
+!!! warning "If your AI tool says it could not run the validator"
+    The skill includes a validator that checks each draft against the schema before you get it. If
+    Claude or ChatGPT tells you it could not run the validator, the skill is not fully installed.
+    Install it manually, [from a zip file](#manually-from-a-zip-file) or
+    [from a plugin marketplace](#from-a-plugin-marketplace). A draft that was not validated can
+    still be imported: the Metadata Builder will show its errors.
+
 ## What to provide
 
 - Project documentation, e.g. project design documents, monitoring or operations reports, or methods
@@ -55,9 +53,16 @@ Tell the AI tool whether the project is new or already exists in the Metadata Bu
 existing project, provide its project ID and, for each dataset, the ID of the experiment it belongs
 to.
 
-## Installing the skill yourself
+## Installing the skill
 
-### In Claude or ChatGPT
+### With the quick start prompt
+
+Paste this into Claude or ChatGPT, and it will walk you through the setup that fits you:
+
+> Help me set up the oae-metadata skill so that we can draft metadata files together that follow
+> the OAE Data Protocol. See https://schema.oaedata.org/skill/install.md
+
+### Manually, from a zip file
 
 Download [oae-metadata.zip](https://schema.oaedata.org/oae-metadata.zip) and upload it in your AI
 tool's skills settings. In Claude (in the browser or the desktop app), open Customize, then Skills.
@@ -94,25 +99,15 @@ codex plugin add oae-metadata@oae-data
 
 ## Staying up to date with the protocol
 
-An installed copy of the skill holds the version of the protocol that was current when you
-installed it. It checks for a newer version each time it is used, and again each time it validates a
-draft. There are three outcomes:
-
-- Your copy is current: nothing changes.
-- A newer version of the protocol has been released: your AI tool tells you, drafts from the current
-  files on this site instead of your copy, and asks you to install the skill again.
-- The check could not be made: the report's first line says the version could not be confirmed.
-
-In every case the Metadata Builder validates a draft against the current protocol when you import
-it.
+The skill checks for a newer version of the schema each time it is used. If your copy is out of
+date, your AI tool tells you and asks you to install the skill again. The Metadata Builder also
+validates every draft against the current schema when you import it.
 
 ## Limitations
 
 - An AI-drafted metadata file is a starting point. Review every value against its source before you
   publish.
 - Maps and figures are not read. Locations that are only shown on a map are reported as missing.
-- Importing a dataset twice creates two datasets. Delete the old one in the Metadata Builder first.
-- NetCDF files are not supported yet.
 
 ## For developers
 
