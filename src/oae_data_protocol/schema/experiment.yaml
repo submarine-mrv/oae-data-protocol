@@ -49,6 +49,14 @@ classes:
         range: ExperimentType
         multivalued: true
         required: true
+      experiment_type_custom:
+        # No rule requires this when experiment_types contains "other": gen-json-schema drops has_member
+        # from rule preconditions (linkml/linkml#4165), which would make it required on every experiment.
+        title: mCDR Experiment Type (Custom)
+        description: >-
+          A short label or description of the experiment type, for experiments whose `experiment_types` include
+          "other".
+        range: string
       public_comments:
         title: Public Comments
         description: >-

@@ -49,7 +49,7 @@ graph TD
 | **Tracer Study** | [Tracer](../Tracer.md) | Dye or gas tracer deployment |
 | **Intervention + Tracer** | [InterventionWithTracer](../InterventionWithTracer.md) | Combined intervention with tracer (same dosing mechanism) |
 | **Model** | [Model](../Model.md) | Computational simulation |
-| **Other** | [InSituExperiment](../InSituExperiment.md) | Experiment type not covered above |
+| **Other** | [InSituExperiment](../InSituExperiment.md) | Experiment type not covered above; name it in `experiment_type_custom` |
 
 !!! note "When to use Intervention + Tracer"
     Only use the combined type when the alkalinity dosing and tracer dosing share the same underlying dosing mechanism or regimen. If they use separate delivery systems or schedules, create two separate experiments — one Intervention and one Tracer Study.
