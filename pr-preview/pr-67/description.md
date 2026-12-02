@@ -23,20 +23,20 @@ URI: [schema:description](http://schema.org/description)
 
 | Name | Description | Modifies Slot |
 | --- | --- | --- |
-| [ExternalProject](ExternalProject.md) | A research project that is not directly managed by the OAE project, but whose... |  no  |
-| [Experiment](Experiment.md) | Abstract base class for all experiment types |  yes  |
-| [Intervention](Intervention.md) | Additional metadata that applies to experiments where an intervention, such a... |  no  |
-| [Model](Model.md) | A computational model experiment related to OAE |  no  |
-| [InSituExperiment](InSituExperiment.md) | Experiment metadata for in-situ studies (interventions, tracer studies, etc |  no  |
-| [InterventionWithTracer](InterventionWithTracer.md) | Additional metadata that applies to hybrid experiments where an intervention ... |  no  |
-| [PublicComment](PublicComment.md) | A public comment document associated with a consultation for this experiment |  yes  |
+| [VocabularyItemReference](VocabularyItemReference.md) |  |  no  |
 | [Dataset](Dataset.md) | Abstract base class for all dataset types |  yes  |
 | [ModelComponent](ModelComponent.md) | A component of a model (e |  yes  |
-| [VocabularyItemReference](VocabularyItemReference.md) |  |  no  |
-| [ModelOutputDataset](ModelOutputDataset.md) | A model simulation output dataset |  no  |
-| [Tracer](Tracer.md) | Additional metadata that applies to experiments where a tracer study was cond... |  no  |
-| [Project](Project.md) | A project conducting OAE field trials or modeling |  yes  |
+| [ExternalProject](ExternalProject.md) | A research project that is not directly managed by the OAE project, but whose... |  no  |
 | [FieldDataset](FieldDataset.md) | A field or observational dataset related to an OAE experiment |  no  |
+| [ModelOutputDataset](ModelOutputDataset.md) | A model simulation output dataset |  no  |
+| [InSituExperiment](InSituExperiment.md) | Experiment metadata for in-situ studies (interventions, tracer studies, etc |  no  |
+| [Intervention](Intervention.md) | Additional metadata that applies to experiments where an intervention, such a... |  no  |
+| [InterventionWithTracer](InterventionWithTracer.md) | Additional metadata that applies to hybrid experiments where an intervention ... |  no  |
+| [Project](Project.md) | A project conducting OAE field trials or modeling |  yes  |
+| [PublicComment](PublicComment.md) | A public comment document associated with a consultation for this experiment |  yes  |
+| [Experiment](Experiment.md) | Abstract base class for all experiment types |  yes  |
+| [Tracer](Tracer.md) | Additional metadata that applies to experiments where a tracer study was cond... |  no  |
+| [Model](Model.md) | A computational model experiment related to OAE |  no  |
 
 
 

@@ -1,10 +1,13 @@
 # Drafting Metadata with AI
 
-Most of what a metadata file asks for is already written down somewhere: in a project plan, a
-monitoring report, or the data files themselves. An AI tool such as Claude or ChatGPT can read this
-project documentation and these data files and, with sufficient guidance, write a first draft of
-your [metadata file](metadata-format.md). You then import the draft into the
-[Metadata Builder](metadata-builder.md) to review, complete and validate it.
+Most of the information needed to create compliant metadata files for the OAE Data Protocol is already written down somewhere: in a project plan, a
+monitoring report, or the raw data files themselves.
+AI tools such as Claude or ChatGPT can read these
+project documents and, with sufficient guidance, write a first draft of
+your [metadata file](metadata-format.md).
+
+This guide walks you through how to best draft metadata with AI, so that you can then import your drafted metadata file into the
+[Metadata Builder](metadata-builder.md) to review, audit, and prepare it for submission to the OAE Data Commons or a data repository hosting your datasets.
 
 !!! tip "Quick start"
     Paste this into Claude or ChatGPT, and it will walk you through the setup that fits you:
@@ -23,9 +26,11 @@ that can be imported into your local AI workflow to ensure your AI tool is able 
 with the OAE Data Protocol. For more background on agent skills, see Anthropic's documentation on
 [using skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude).
 
-## What you get
+## How it works
 
-With the skill, your AI tool produces two files:
+With the OAE Metadata Skill installed, your AI tool will automatically recognize any question about standardizing OAE datasets, or the OAE Data Protocol, ask you for any appropriate project documentation, and guide you through the process of creating a protocol-compliant metadata file.
+
+The final output at the end of the process is two files:
 
 - a metadata file (JSON) containing whichever of the project, experiments and datasets your
   documentation describes
