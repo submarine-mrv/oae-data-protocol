@@ -7,7 +7,7 @@ project documents and, with sufficient guidance, write a first draft of
 your [metadata file](metadata-format.md).
 
 This guide walks you through how to best draft metadata with AI, so that you can then import your drafted metadata file into the
-[Metadata Builder](metadata-builder.md) to review, audit, and prepare it for submission to the OAE Data Commons or a data repository hosting your datasets.
+[Metadata Builder](metadata-builder.md) to review and prepare it for submission to the OAE Data Commons or a data repository hosting your datasets.
 
 !!! tip "Quick start"
     Paste this into Claude or ChatGPT, and it will walk you through the setup that fits you:
@@ -28,7 +28,7 @@ with the OAE Data Protocol. For more background on agent skills, see Anthropic's
 
 ## How it works
 
-With the OAE Metadata Skill installed, your AI tool will automatically recognize any question about standardizing OAE datasets, or the OAE Data Protocol, ask you for any appropriate project documentation, and guide you through the process of creating a protocol-compliant metadata file.
+With the oae-metadata skill installed, your AI tool will automatically recognize any question about standardizing OAE datasets, or the OAE Data Protocol, ask you for any appropriate project documentation, and guide you through the process of creating a protocol-compliant metadata file.
 
 The final output at the end of the process is two files:
 
