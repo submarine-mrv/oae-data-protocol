@@ -60,7 +60,7 @@ python3 -c "import json,sys; d=json.load(open('assets/oae_data_protocol.schema.j
 
 If you cannot run code, read the class's page at `https://schema.oaedata.org/<ClassName>.md` instead.
 
-`references/docs/vocabulary-values.md` says what each enum value means and gives names for the sea-name and platform-type URIs. It is long; search it for the enum's name.
+`references/docs/vocabulary-values.md` says what each enum value means. It is long; search it for the enum's name.
 
 For each item:
 
