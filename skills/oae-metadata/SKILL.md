@@ -47,7 +47,7 @@ Then:
 - **The request states all of it and says these are all the files**: start drafting without asking.
 - **Anything is missing or unclear**: ask for all of it in one short, friendly message, and draft nothing. Do not offer your own list of the experiments or datasets you see in the files; that is the guess this step exists to avoid. Ask only for what the request left out.
 
-Once the plan is stated, confirm the files. In one message, say which of the provided files you will use for each experiment and dataset, name any item that has no file, and ask whether there are more files for any of them. If the researcher has already said these are all the files, skip the question and draft. A dataset needs its data file: without one, say so and leave that dataset out.
+Once the plan is stated, confirm the files. In one message, say which of the provided files you will use for each experiment and dataset, name any item that has no file, and ask whether there are more files for any of them. Only the plan tells you which file goes with which item, so do this even if your first message asked about files. Skip it only when the researcher has said these are all the files; then say which file you are using for each item when you hand over the draft. A dataset needs its data file: without one, say so and leave that dataset out.
 
 Keep it to two messages before drafting, one when the project is small. If the researcher sends more files after a draft, update the items they belong to in the same file, validate again and reissue the report.
 
