@@ -20,7 +20,7 @@ Before you start, make sure this is the current schema version. If you are readi
 - **OUT OF DATE**: do not draft from this copy. Tell the researcher in your first message that their saved copy is out of date and how to replace it, using the link the line gives. Then do this draft from the current skill: read `https://schema.oaedata.org/skill/SKILL.md` and follow it, taking every file it names from that folder, and download its `scripts/validate.py` and `assets/oae_data_protocol.schema.json` to validate with. If that address is blocked where you run code, use the copy the line names on GitHub.
 - **not checked**, or you cannot run the script: carry on with this copy, and say on the report's first line that the version could not be confirmed.
 
-## 1. Agree the scope
+## 1. Agree the plan
 
 A metadata file has up to three levels:
 
@@ -28,12 +28,26 @@ A metadata file has up to three levels:
 - **Experiments**: each intervention, tracer study, baseline or model run within the project.
 - **Datasets**: each data file or group of files, with one **variable** per data column.
 
-Look at what you were given and say, in two sentences, which levels the files support and what you will draft. Then settle the two things files can't tell you, asking only if the request hasn't already answered them:
+What to draft is the researcher's decision, and the files cannot make it for you. The same project documents have produced drafts with 3 experiments and with 12, because documents describe phases, models and side studies that the researcher may or may not count as experiments. So you draft from a plan the researcher gives you:
 
-1. Is this a new project, or does it already exist in the Metadata Builder?
-2. For an existing project: its `project_id`, and for each dataset the `experiment_id` it belongs to. For a new experiment in an existing project, the experiment ids already in use.
+- **Levels**: which of project, experiments and datasets they want.
+- **Project**: new, or already in the Metadata Builder, and its `project_id`.
+- **Each experiment**: a few words on what it is, and its `experiment_id`.
+- **Each dataset**: a few words on what it is, its data file, and the `experiment_id` it belongs to.
+- **Files**: which source files are for which item. A file can be for several items: a report may cover the project and every experiment, or one experiment only. A file's name or contents do not tell you which items the researcher meant it for.
 
-If the request states the scope and the situation, start drafting without asking.
+Four things must be true before you write any draft. How the conversation gets there is up to you and the researcher.
+
+1. **Every item you draft is one the researcher named.** A count is not enough: "three experiments" does not say which three. A few words that tell the items apart are enough ("the baseline survey", "two models, one near-field and one regional"); a full name is not needed. Never offer your own list of the experiments or datasets you see in the files. That is the guess this step exists to avoid.
+2. **Every ID came from the researcher.** Never make one up or suggest one. If they have none, give them the protocol's convention and wait for theirs: a project ID combines the lead organizer's surname and first initial (or the company), a date and the location, such as `EbbCarbon_20241010_PortAngelesWA`; an experiment ID is the project ID, the experiment type and a two-digit number, such as `EbbCarbon_20241010_PortAngelesWA_Baseline_01`. An ID uses letters, numbers, `-` and `_` only, starts with a letter or number, and runs up to 64 characters; if one they give breaks that, say so and ask for another. The convention is described at https://www.carbontosea.org/oae-data-protocol/1-0-0/#cross-linking-data-sets-with-common-identifiers
+3. **The researcher has seen your reading of the plan and has not objected.** Show it as a table, one row per item (the project, each experiment, each dataset), with its ID and the files you will use for it. Fill the files from what they said; where they did not say, put your reading and mark it as yours. Name any item with no file, and ask whether there are more files. Whenever you had to ask for part of the plan, show the table and wait before drafting, however complete the answer was. Only when their first message already gave everything, including which files are for which item and that there are no more, can you draft at once and put the table at the top of your handover.
+4. **Every dataset has its data file.** Without one, say so and leave that dataset out.
+
+Keep it light. Ask for everything that is missing in one short, friendly message and do not ask again for what you were told. Most conversations need one message to ask and one to confirm the table.
+
+The plan is the researcher's and they can change it at any point: drop an item for now, add one, move a file to another item, change an ID. Follow them. Say back what changed in a line or a redrawn table, without asking them to confirm the parts that did not change, and draft the plan as it now stands. List an item they put off under "Not drafted" in the report, marked as deferred, so it is easy to pick up. When they come back with it, or send more files, add to the same metadata file, validate again and reissue the report.
+
+If you cannot get a reply (a scripted or one-shot run), end with your questions or the table and write no metadata file.
 
 ## 2. Inventory the sources
 
@@ -68,11 +82,11 @@ For each item:
 - For an enum field, use one of the values the schema lists, chosen by its meaning in `references/docs/vocabulary-values.md`, not by its name.
 - For `sea_names`, the list holds seas and ocean regions, not every bay or strait. When the water body the sources name is not listed, use the listed sea or ocean region that contains it and record that in the report as an inference.
 - Set `schema_class` on every variable to its class name.
-- `project_id` and `experiment_id` use only letters, numbers, `-` and `_`, start with a letter or number, and run up to 64 characters. If the sources give none, coin one from names in the sources and list it in the report as coined. A dataset's `experiment_id` must equal its experiment's, character for character.
+- `project_id` and `experiment_id` are the ones the researcher gave in step 1, character for character. A dataset's `experiment_id` must equal its experiment's.
 - Fill a field only when a source states the value, or states enough that a specialist would call the inference safe. Record every inference in the report.
 - Leave a field out when the sources don't give it. No `null`, no empty string, no "unknown", no placeholder.
 - A person or organisation the sources name goes in with what the sources give, even when a required detail such as the email is missing. The missing detail is a gap.
-- Draft every experiment the sources describe in detail, as `references/docs/projects-experiments.md` defines one. A planned or earlier campaign described in detail counts; say in its description that it is planned or historical. An experiment that is only mentioned in passing gets a line in the report, not an entry.
+- Draft the experiments and datasets in the plan and no others. An experiment or dataset the sources describe that the plan leaves out gets one line in the report under "Not drafted". For a planned or earlier campaign in the plan, say in its description that it is planned or historical.
 - Go through the class's properties one by one. For each one you have not filled, search the sources once more for it before leaving it out. Permits, funding, co-located operations and nearby research are easy to miss because documents discuss them far from the methods.
 
 For a dataset built from a table:
@@ -117,4 +131,5 @@ Name the files `<project_or_dataset>_metadata.json` and `<project_or_dataset>_re
 | Two sources disagree | Leave it out or use the more specific source; list it under Conflicts |
 | A source uses its own term for a vocabulary field | Map it to a listed value only when the meaning in `references/docs/vocabulary-values.md` is the same; otherwise use the `other` value with its `_custom` partner if the class has one |
 | Field work and modeling in one project | Separate experiments; never `model` with another experiment type |
-| No experiment for a dataset | List `experiment_id` as a gap |
+| No experiment named for a dataset | Ask which experiment it belongs to |
+| The sources describe an experiment the plan leaves out | One line in the report under "Not drafted" |

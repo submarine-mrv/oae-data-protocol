@@ -30,10 +30,14 @@ with the OAE Data Protocol. For more background on agent skills, see Anthropic's
 
 With the oae-metadata skill installed, your AI tool will automatically recognize any question about standardizing OAE datasets, or the OAE Data Protocol, ask you for any appropriate project documentation, and guide you through the process of creating a protocol-compliant metadata file.
 
+Before it drafts anything, your AI tool asks what you want: project, experiment or dataset metadata, a
+few words on what each experiment and dataset is, and their IDs. It then shows you a table of what it
+will draft, with the files it will use for each item, for you to confirm or correct. It drafts only what
+you listed.
+
 The final output at the end of the process is two files:
 
-- a metadata file (JSON) containing whichever of the project, experiments and datasets your
-  documentation describes
+- a metadata file (JSON) containing the project, experiments and datasets you asked for
 - a short report listing the required fields it could not find, values it was unsure of, and places
   where your sources disagree
 
@@ -54,9 +58,13 @@ listed in the report, for you to complete in the Metadata Builder.
 - Data files (CSV or XLSX): one dataset per file, one variable per data column
 - OAPMetadata XML, if you have already submitted to OCADS
 
-Tell the AI tool whether the project is new or already exists in the Metadata Builder. For an
-existing project, provide its project ID and, for each dataset, the ID of the experiment it belongs
-to.
+Tell the AI tool:
+
+- whether the project is new or already exists in the Metadata Builder
+- the project ID, and an ID for each experiment. If you have none yet,
+  [make them up](projects-experiments/index.md#projects) following the protocol's convention
+- what each experiment and dataset is, in a few words, and which experiment each dataset belongs to
+- which of your files are for the project, and which for each experiment and dataset
 
 ## Installing the skill
 
