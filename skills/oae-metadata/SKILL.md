@@ -45,8 +45,8 @@ What counts as stated:
 Then:
 
 - **Anything is missing or unclear**: ask for all of it in one short, friendly message, and draft nothing. Do not offer your own list of the experiments or datasets you see in the files; that is the guess this step exists to avoid. Ask only for what the request left out.
-- **You have the levels, the items and the IDs**: show the plan back as a table before you draft, one row per item (the project, each experiment, each dataset) with its ID and the files you will use for it. Fill the files column from what the researcher said. Where they did not say, put your reading of which files cover that item and mark it as yours. Name any item with no file. Ask them to confirm or correct the table, and whether there are more files for any item. Draft once they confirm.
-- **The request already says which files are for which item and that these are all the files**: there is nothing left to confirm. Start drafting, and put the table at the top of your handover message.
+- **You have the levels, the items and the IDs**: show the plan back as a table before you draft, one row per item (the project, each experiment, each dataset) with its ID and the files you will use for it. Fill the files column from what the researcher said. Where they did not say, put your reading of which files cover that item and mark it as yours. Name any item with no file. Ask them to confirm or correct the table, and whether there are more files for any item. Draft once they confirm. If you had to ask for any part of the plan, always take this step, however complete the answer was: the researcher has not yet seen what you made of it.
+- **The very first message gave the whole plan, said which files are for which item, and said these are all the files**: there is nothing left to confirm. Start drafting, and put the table at the top of your handover message.
 
 A dataset needs its data file: without one, say so and leave that dataset out.
 
