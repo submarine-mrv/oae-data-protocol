@@ -1825,8 +1825,9 @@ with the OAE Data Protocol. For more background on agent skills, see Anthropic's
 <h2 id="how-it-works">How it works</h2>
 <p>With the oae-metadata skill installed, your AI tool will automatically recognize any question about standardizing OAE datasets, or the OAE Data Protocol, ask you for any appropriate project documentation, and guide you through the process of creating a protocol-compliant metadata file.</p>
 <p>Before it drafts anything, your AI tool asks what you want: project, experiment or dataset metadata, a
-few words on what each experiment and dataset is, and their IDs. It then tells you which of your files
-it will use for each one and asks whether you have more. It drafts only what you listed.</p>
+few words on what each experiment and dataset is, and their IDs. It then shows you a table of what it
+will draft, with the files it will use for each item, for you to confirm or correct. It drafts only what
+you listed.</p>
 <p>The final output at the end of the process is two files:</p>
 <ul>
 <li>a metadata file (JSON) containing the project, experiments and datasets you asked for</li>
@@ -1856,6 +1857,7 @@ still be imported: the Metadata Builder will show its errors.</p>
 <li>the project ID, and an ID for each experiment. If you have none yet,
   <a href="../projects-experiments/#projects">make them up</a> following the protocol's convention</li>
 <li>what each experiment and dataset is, in a few words, and which experiment each dataset belongs to</li>
+<li>which of your files are for the project, and which for each experiment and dataset</li>
 </ul>
 <h2 id="installing-the-skill">Installing the skill</h2>
 <h3 id="with-the-quick-start-prompt">With the quick start prompt</h3>

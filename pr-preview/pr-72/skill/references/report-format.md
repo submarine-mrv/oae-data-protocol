@@ -37,8 +37,9 @@ Values you filled from an inference or a partial statement.
 Source content that fits no field, and columns with no variable.
 
 ## Not drafted
-Experiments or datasets the sources describe that were not in the plan. One line each.
+Experiments or datasets the sources describe that were not in the plan, and items the researcher put off. One line each.
 - <what it is> (<source file>, <section>)
+- <what it is>: deferred by the researcher
 
 ## Sources
 | File | Used for |
