@@ -28,29 +28,24 @@ A metadata file has up to three levels:
 - **Experiments**: each intervention, tracer study, baseline or model run within the project.
 - **Datasets**: each data file or group of files, with one **variable** per data column.
 
-What to draft is the researcher's decision, and the files cannot make it for you. The same project documents have produced drafts with 3 experiments and with 12, because documents describe phases, models and side studies that the researcher may or may not count as experiments. So you draft from a plan the researcher states:
+What to draft is the researcher's decision, and the files cannot make it for you. The same project documents have produced drafts with 3 experiments and with 12, because documents describe phases, models and side studies that the researcher may or may not count as experiments. So you draft from a plan the researcher gives you:
 
 - **Levels**: which of project, experiments and datasets they want.
 - **Project**: new, or already in the Metadata Builder, and its `project_id`.
 - **Each experiment**: a few words on what it is, and its `experiment_id`.
 - **Each dataset**: a few words on what it is, its data file, and the `experiment_id` it belongs to.
-- **Files**: which source files are for which item. This also comes from the researcher: a file's name or contents do not tell you which experiment they meant it for.
+- **Files**: which source files are for which item. A file can be for several items: a report may cover the project and every experiment, or one experiment only. A file's name or contents do not tell you which items the researcher meant it for.
 
-What counts as stated:
+Four things must be true before you write any draft. How the conversation gets there is up to you and the researcher.
 
-- A count is not enough. "Three experiments" tells you nothing about which three; ask what each one is.
-- A few words that tell the items apart are enough: "the baseline survey", "the alkalinity release", "two models, one near-field and one regional". A full name is not needed.
-- IDs come from the researcher. Never make one up or suggest one. If they have none, give them the protocol's convention and wait for theirs: a project ID combines the lead organizer's surname and first initial (or the company), a date and the location, such as `EbbCarbon_20241010_PortAngelesWA`; an experiment ID is the project ID, the experiment type and a two-digit number, such as `EbbCarbon_20241010_PortAngelesWA_Baseline_01`. An ID uses letters, numbers, `-` and `_` only, starts with a letter or number, and runs up to 64 characters; if one the researcher gives breaks that, say so and ask for another. The convention is described at https://www.carbontosea.org/oae-data-protocol/1-0-0/#cross-linking-data-sets-with-common-identifiers
+1. **Every item you draft is one the researcher named.** A count is not enough: "three experiments" does not say which three. A few words that tell the items apart are enough ("the baseline survey", "two models, one near-field and one regional"); a full name is not needed. Never offer your own list of the experiments or datasets you see in the files. That is the guess this step exists to avoid.
+2. **Every ID came from the researcher.** Never make one up or suggest one. If they have none, give them the protocol's convention and wait for theirs: a project ID combines the lead organizer's surname and first initial (or the company), a date and the location, such as `EbbCarbon_20241010_PortAngelesWA`; an experiment ID is the project ID, the experiment type and a two-digit number, such as `EbbCarbon_20241010_PortAngelesWA_Baseline_01`. An ID uses letters, numbers, `-` and `_` only, starts with a letter or number, and runs up to 64 characters; if one they give breaks that, say so and ask for another. The convention is described at https://www.carbontosea.org/oae-data-protocol/1-0-0/#cross-linking-data-sets-with-common-identifiers
+3. **The researcher has seen your reading of the plan and has not objected.** Show it as a table, one row per item (the project, each experiment, each dataset), with its ID and the files you will use for it. Fill the files from what they said; where they did not say, put your reading and mark it as yours. Name any item with no file, and ask whether there are more files. Whenever you had to ask for part of the plan, show the table and wait before drafting, however complete the answer was. Only when their first message already gave everything, including which files are for which item and that there are no more, can you draft at once and put the table at the top of your handover.
+4. **Every dataset has its data file.** Without one, say so and leave that dataset out.
 
-Then:
+Keep it light. Ask for everything that is missing in one short, friendly message and do not ask again for what you were told. Most conversations need one message to ask and one to confirm the table.
 
-- **Anything is missing or unclear**: ask for all of it in one short, friendly message, and draft nothing. Do not offer your own list of the experiments or datasets you see in the files; that is the guess this step exists to avoid. Ask only for what the request left out.
-- **You have the levels, the items and the IDs**: show the plan back as a table before you draft, one row per item (the project, each experiment, each dataset) with its ID and the files you will use for it. Fill the files column from what the researcher said. Where they did not say, put your reading of which files cover that item and mark it as yours. Name any item with no file. Ask them to confirm or correct the table, and whether there are more files for any item. Draft once they confirm. If you had to ask for any part of the plan, always take this step, however complete the answer was: the researcher has not yet seen what you made of it.
-- **The very first message gave the whole plan, said which files are for which item, and said these are all the files**: there is nothing left to confirm. Start drafting, and put the table at the top of your handover message.
-
-A dataset needs its data file: without one, say so and leave that dataset out.
-
-Keep the exchange short: one message to ask, one to confirm the table. If the researcher sends more files after a draft, update the items they belong to in the same file, validate again and reissue the report.
+The plan is the researcher's and they can change it at any point: drop an item for now, add one, move a file to another item, change an ID. Follow them. Say back what changed in a line or a redrawn table, without asking them to confirm the parts that did not change, and draft the plan as it now stands. List an item they put off under "Not drafted" in the report, marked as deferred, so it is easy to pick up. When they come back with it, or send more files, add to the same metadata file, validate again and reissue the report.
 
 If you cannot get a reply (a scripted or one-shot run), end with your questions or the table and write no metadata file.
 
