@@ -34,7 +34,7 @@ What to draft is the researcher's decision, and the files cannot make it for you
 - **Project**: new, or already in the Metadata Builder, and its `project_id`.
 - **Each experiment**: a few words on what it is, and its `experiment_id`.
 - **Each dataset**: a few words on what it is, its data file, and the `experiment_id` it belongs to.
-- **Files**: which source files inform each item.
+- **Files**: which source files are for which item. This also comes from the researcher: a file's name or contents do not tell you which experiment they meant it for.
 
 What counts as stated:
 
@@ -44,14 +44,15 @@ What counts as stated:
 
 Then:
 
-- **The request states all of it and says these are all the files**: start drafting without asking.
 - **Anything is missing or unclear**: ask for all of it in one short, friendly message, and draft nothing. Do not offer your own list of the experiments or datasets you see in the files; that is the guess this step exists to avoid. Ask only for what the request left out.
+- **You have the levels, the items and the IDs**: show the plan back as a table before you draft, one row per item (the project, each experiment, each dataset) with its ID and the files you will use for it. Fill the files column from what the researcher said. Where they did not say, put your reading of which files cover that item and mark it as yours. Name any item with no file. Ask them to confirm or correct the table, and whether there are more files for any item. Draft once they confirm.
+- **The request already says which files are for which item and that these are all the files**: there is nothing left to confirm. Start drafting, and put the table at the top of your handover message.
 
-Once the plan is stated, confirm the files. In one message, say which of the provided files you will use for each experiment and dataset, name any item that has no file, and ask whether there are more files for any of them. Only the plan tells you which file goes with which item, so do this even if your first message asked about files. Skip it only when the researcher has said these are all the files; then say which file you are using for each item when you hand over the draft. A dataset needs its data file: without one, say so and leave that dataset out.
+A dataset needs its data file: without one, say so and leave that dataset out.
 
-Keep it to two messages before drafting, one when the project is small. If the researcher sends more files after a draft, update the items they belong to in the same file, validate again and reissue the report.
+Keep the exchange short: one message to ask, one to confirm the table. If the researcher sends more files after a draft, update the items they belong to in the same file, validate again and reissue the report.
 
-If you cannot get a reply (a scripted or one-shot run), end with your questions and write no metadata file.
+If you cannot get a reply (a scripted or one-shot run), end with your questions or the table and write no metadata file.
 
 ## 2. Inventory the sources
 

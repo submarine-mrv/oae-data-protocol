@@ -14,7 +14,7 @@ values go in the report.
 
 Before drafting, it has the researcher state a plan: which of project, experiment and dataset metadata
 they want, what each experiment and dataset is in a few words, the project and experiment IDs, and
-which files belong to each item. It never picks the experiments or makes up an ID itself. One project's
+which files belong to each item. It shows the plan back as a table for the researcher to confirm. It never picks the experiments or makes up an ID itself. One project's
 documents gave drafts with 3 to 12 experiments when it did. A request that states the whole plan is
 drafted without questions.
 
