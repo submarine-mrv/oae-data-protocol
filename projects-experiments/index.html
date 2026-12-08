@@ -720,6 +720,12 @@
 <p>A <strong><a href="../Project/">Project</a></strong> is an OAE field trial, modeling effort or research initiative: who is
 doing the work, where and when. A metadata file has exactly one project, and every experiment and
 dataset in it carries that project's <code>project_id</code>.</p>
+<p>If your project has no ID yet, make one up by combining the lead organizer's surname and first initial
+(or the company), a date and the location, for example <code>EbbCarbon_20241010_PortAngelesWA</code>. An
+<a href="../experiment_id/">experiment ID</a> is the <a href="../project_id/">project ID</a>, the experiment type and a
+two-digit number, for example <code>EbbCarbon_20241010_PortAngelesWA_Baseline_01</code>. Any unique ID works,
+as long as it uses only letters, numbers, <code>-</code> and <code>_</code>, starts with a letter or number, and is at most 64
+characters; see <a href="https://www.carbontosea.org/oae-data-protocol/1-0-0/#cross-linking-data-sets-with-common-identifiers">Cross-linking data sets with common identifiers</a> in the protocol.</p>
 <h2 id="experiments">Experiments</h2>
 <p>An <strong><a href="../Experiment/">Experiment</a></strong> is one activity within a project, such as a baseline monitoring
 phase followed by an intervention. Each dataset names the experiment it came from with <code>experiment_id</code>.</p>

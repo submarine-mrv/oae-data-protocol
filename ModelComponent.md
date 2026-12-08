@@ -188,8 +188,8 @@ attributes:
     description: Release version of the model component.
     title: Version
     from_schema: Model
+    rank: 1000
     domain_of:
-    - Container
     - ModelComponent
     range: string
   codebase:
@@ -309,10 +309,10 @@ attributes:
     description: Release version of the model component.
     title: Version
     from_schema: Model
+    rank: 1000
     alias: version
     owner: ModelComponent
     domain_of:
-    - Container
     - ModelComponent
     range: string
   codebase:

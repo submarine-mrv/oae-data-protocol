@@ -272,6 +272,12 @@ Standard used to calibrate a pH measurement.
 - `http://vocab.nerc.ac.uk/collection/L06/current/6D/`: unmanned aerial vehicle
 - `http://vocab.nerc.ac.uk/collection/L06/current/34/`: vessel at fixed position
 
+## ProtocolVersion
+
+Versions of the OAE Data Management Protocol this schema can follow.
+
+- `1.0.0`: First release of the OAE Data Management Protocol
+
 ## PublicCommentType
 
 - `permitting`: Permitting

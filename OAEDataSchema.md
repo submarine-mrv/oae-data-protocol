@@ -237,7 +237,7 @@ Name: OAEDataSchema
 | [measurement_researcher](measurement_researcher.md) | The name of the PI whose research team measured or derived this parameter |
 | [measurement_temperature](measurement_temperature.md) | Temperature at which pH was measured |
 | [memory](memory.md) | Memory available (e |
-| [metadata_builder_version](metadata_builder_version.md) | Version of the Metadata Builder that wrote the file, in the same form as vers... |
+| [metadata_builder_version](metadata_builder_version.md) | Version of the Metadata Builder that wrote the file, in the same form as sche... |
 | [meteorological_and_tidal_data](meteorological_and_tidal_data.md) | Include links to relevant open datasets if referenced in the experiment but n... |
 | [method_reference](method_reference.md) | Citation or reference for the calibration method |
 | [min_depth_in_m](min_depth_in_m.md) | Minimum depth of observation in meters |
@@ -280,6 +280,7 @@ Name: OAEDataSchema
 | [project](project.md) |  |
 | [project_id](project_id.md) | The project to which the submitted data belong |
 | [project_leads](project_leads.md) | Provide details for each project lead / principal investigator (PI) including... |
+| [protocol_version](protocol_version.md) | Version of the OAE Data Management Protocol the schema is based on |
 | [public_comments](public_comments.md) | Public comment documents, each with a link or DOI and an optional description |
 | [qc_flag_scheme](qc_flag_scheme.md) | Describe what the quality control flags stand for, e |
 | [qc_researcher](qc_researcher.md) | The name of the PI whose research team QCed this parameter |
@@ -299,6 +300,7 @@ Name: OAEDataSchema
 | [sampling_instrument_type_custom](sampling_instrument_type_custom.md) |  |
 | [sampling_method](sampling_method.md) | Method used to collect samples |
 | [schema_class](schema_class.md) | The schema class name for this variable (e |
+| [schema_version](schema_version.md) | Version of the OAE Data Schema the file follows, such as 0 |
 | [sea_names](sea_names.md) | Names of the seas where the data collection takes place, See Controlled Vocab... |
 | [seawater_intake_depth](seawater_intake_depth.md) | Water depth of the seawater intake |
 | [seawater_intake_location](seawater_intake_location.md) | Whereabouts of the seawater intake |
@@ -349,7 +351,7 @@ Name: OAEDataSchema
 | [variable_type](variable_type.md) | High-level classification of the variable |
 | [variables](variables.md) | The variables in this dataset, each with its own metadata |
 | [vented](vented.md) | Is the equilibrator vented or not? |
-| [version](version.md) | Version of the oae-data-protocol the file follows, such as 0 |
+| [version](version.md) | Release version of the model component |
 | [vertical_coordinate_type](vertical_coordinate_type.md) | The vertical grid coordinate type (e |
 | [vertical_coverage](vertical_coverage.md) | Minimum and maximum depths of observation in meters |
 | [vertical_resolution_range](vertical_resolution_range.md) | Description of vertical resolution (e |
@@ -386,6 +388,7 @@ Name: OAEDataSchema
 | [ObservationType](ObservationType.md) |  |
 | [PHCalibrationStandard](PHCalibrationStandard.md) | Standard used to calibrate a pH measurement |
 | [PlatformType](PlatformType.md) |  |
+| [ProtocolVersion](ProtocolVersion.md) | Versions of the OAE Data Management Protocol this schema can follow |
 | [PublicCommentType](PublicCommentType.md) |  |
 | [QuantitativeQualitative](QuantitativeQualitative.md) | Whether the socioeconomic data is quantitative or qualitative |
 | [ResearcherIDType](ResearcherIDType.md) |  |

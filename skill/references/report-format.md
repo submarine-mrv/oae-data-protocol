@@ -5,12 +5,13 @@ Write the report as markdown beside the JSON. A researcher reads it with the Bui
 ```markdown
 # Metadata draft report: <project or dataset name>
 
-Drafted <date> against OAE Data Protocol <version>. <one of>
+Drafted <date> against OAE Data Protocol <protocol_version>, schema <schema_version>. <one of>
 - This is the latest published version.
 - Version not confirmed: this copy of the skill could not check for a newer one. The Metadata Builder is the final check.
 - Your saved copy of the skill is out of date (<its version>); this draft used the current files from schema.oaedata.org. Replace your copy: https://schema.oaedata.org/ai-skill/
 
 ## What was drafted
+- Plan: as stated by the researcher
 - Project: yes | no (existing project <project_id>)
 - Experiments: <n> (<experiment_id>: <class>, ...)
 - Datasets: <n> (<name>: <n> variables)
@@ -35,6 +36,11 @@ Values you filled from an inference or a partial statement.
 ## Not used
 Source content that fits no field, and columns with no variable.
 
+## Not drafted
+Experiments or datasets the sources describe that were not in the plan, and items the researcher put off. One line each.
+- <what it is> (<source file>, <section>)
+- <what it is>: deferred by the researcher
+
 ## Sources
 | File | Used for |
 |---|---|
@@ -47,6 +53,6 @@ Source content that fits no field, and columns with no variable.
 Rules:
 
 - Every gap the validator lists goes under Gaps. Do not fill a gap to make the list shorter.
-- A value belongs under Uncertain when a careful colleague would want to check it: a class you chose between two candidates, a date with no time, a unit you converted, an identifier you coined.
+- A value belongs under Uncertain when a careful colleague would want to check it: a class you chose between two candidates, a date with no time, a unit you converted.
 - Say where each uncertain or conflicting value came from, precisely enough to find it again.
 - Leave a section out when it would be empty, except Validation.

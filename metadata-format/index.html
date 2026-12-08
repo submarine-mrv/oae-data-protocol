@@ -391,6 +391,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="The Container">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#versioning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Versioning
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -1631,6 +1648,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="The Container">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#versioning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Versioning
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -1702,8 +1736,9 @@
 its experiments and its datasets in a single document.</p>
 <p>To create a file, use the <strong><a href="https://metadata.oaedata.org">OAE Metadata Builder</a></strong>. It exports files
 that validate against the schema. The <a href="https://www.carbontosea.org/oae-data-protocol#metadata-and-templates">Excel templates</a>
-on the protocol website are still available, but they aren't checked against the schema, so you have
-to get vocabulary values and field formats right by hand.</p>
+on the protocol website are still available, but they won't be updated for future versions of the
+protocol. The LinkML schema on <a href="https://github.com/submarine-mrv/oae-data-protocol">GitHub</a> is now the
+single source of truth for the protocol's metadata requirements.</p>
 <h2 id="the-container">The Container</h2>
 <table>
 <thead>
@@ -1726,15 +1761,47 @@ to get vocabulary values and field formats right by hand.</p>
 <td>The datasets those experiments produced, either <a href="../FieldDataset/">FieldDataset</a> or <a href="../ModelOutputDataset/">ModelOutputDataset</a></td>
 </tr>
 <tr>
-<td><code>version</code></td>
-<td>The schema version the file follows</td>
-</tr>
-<tr>
-<td><code>metadata_builder_version</code></td>
-<td>Optional. The Metadata Builder version that wrote the file</td>
+<td><code>protocol_version</code>, <code>schema_version</code>, <code>metadata_builder_version</code></td>
+<td>See <a href="#versioning">Versioning</a></td>
 </tr>
 </tbody>
 </table>
+<h3 id="versioning">Versioning</h3>
+<p>A metadata file records three versions: which protocol the project follows, which schema the file
+was validated against, and which tool wrote it.</p>
+<ul>
+<li><code>protocol_version</code>: required; the version of the OAE Data Management Protocol the schema is
+  based on, which protocol compliance is checked against. The
+  <a href="../ProtocolVersion/">Protocol Version</a> list gives the accepted values.</li>
+<li><code>schema_version</code>: required; the version of the schema the file follows. It is numbered separately from
+  <code>protocol_version</code> and changes more often; schema versions are published as
+  <a href="https://github.com/submarine-mrv/oae-data-protocol/releases">releases in the schema's GitHub repository</a></li>
+<li><code>metadata_builder_version</code>: optional; the version corresponding to the
+  <a href="https://github.com/submarine-mrv/oae-metadata-builder/releases">Metadata Builder release</a> that
+  wrote the file</li>
+</ul>
+<p>The protocol and the schema are versioned separately. Each protocol version is published on Zenodo
+with its own DOI, and one protocol version can span many schema releases. The table below shows
+which schema versions correspond to which protocol versions.</p>
+<table>
+<thead>
+<tr>
+<th>Protocol version</th>
+<th>DOI</th>
+<th>Schema versions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.0.0</td>
+<td><a href="https://doi.org/10.5281/zenodo.17154989">10.5281/zenodo.17154989</a></td>
+<td>0.1.0 and later</td>
+</tr>
+</tbody>
+</table>
+<p>Zenodo also publishes a DOI for citing all versions of the protocol:
+<a href="https://doi.org/10.5281/zenodo.17154988">10.5281/zenodo.17154988</a>. It always resolves to the
+latest version.</p>
 <h2 id="how-the-pieces-relate">How the Pieces Relate</h2>
 <ul>
 <li>The <strong>project</strong> describes the overall field trial or modeling effort: who, where, when and why.</li>
@@ -1748,7 +1815,8 @@ to get vocabulary values and field formats right by hand.</p>
 <p>A minimal file that validates against the schema:</p>
 <!-- validate: Container -->
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">  </span><span class="nt">&quot;version&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;0.5.0&quot;</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">&quot;protocol_version&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;1.0.0&quot;</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">&quot;schema_version&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;0.7.0&quot;</span><span class="p">,</span>
 <span class="w">  </span><span class="nt">&quot;project&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
 <span class="w">    </span><span class="nt">&quot;project_id&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;EXAMPLE-001&quot;</span><span class="p">,</span>
 <span class="w">    </span><span class="nt">&quot;name&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;North Atlantic OAE pilot&quot;</span><span class="p">,</span>
