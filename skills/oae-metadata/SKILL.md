@@ -40,7 +40,7 @@ What counts as stated:
 
 - A count is not enough. "Three experiments" tells you nothing about which three; ask what each one is.
 - A few words that tell the items apart are enough: "the baseline survey", "the alkalinity release", "two models, one near-field and one regional". A full name is not needed.
-- IDs come from the researcher. Never make one up or suggest one. If they have none, give them the protocol's convention and wait for theirs: a project ID combines the lead organizer's surname and first initial (or the company), a date and the location, such as `EbbCarbon_20241010_PortAngelesWA`; an experiment ID is the project ID, the experiment type and a two-digit number, such as `EbbCarbon_20241010_PortAngelesWA_Baseline_01`. Letters, numbers, `-` and `_` only, up to 64 characters. The convention is described at https://www.carbontosea.org/oae-data-protocol/1-0-0/#cross-linking-data-sets-with-common-identifiers
+- IDs come from the researcher. Never make one up or suggest one. If they have none, give them the protocol's convention and wait for theirs: a project ID combines the lead organizer's surname and first initial (or the company), a date and the location, such as `EbbCarbon_20241010_PortAngelesWA`; an experiment ID is the project ID, the experiment type and a two-digit number, such as `EbbCarbon_20241010_PortAngelesWA_Baseline_01`. An ID uses letters, numbers, `-` and `_` only, starts with a letter or number, and runs up to 64 characters; if one the researcher gives breaks that, say so and ask for another. The convention is described at https://www.carbontosea.org/oae-data-protocol/1-0-0/#cross-linking-data-sets-with-common-identifiers
 
 Then:
 
