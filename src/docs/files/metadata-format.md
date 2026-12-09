@@ -7,7 +7,8 @@ To create a file, use the **[OAE Metadata Builder](https://metadata.oaedata.org)
 that validate against the schema. The [Excel templates](https://www.carbontosea.org/oae-data-protocol#metadata-and-templates)
 on the protocol website are still available, but they won't be updated for future versions of the
 protocol. The LinkML schema on [GitHub](https://github.com/submarine-mrv/oae-data-protocol) is now the
-single source of truth for the protocol's metadata requirements.
+single source of truth for the protocol's metadata requirements. For what changed field by field, see
+the [comparison with the v1 templates](https://github.com/submarine-mrv/oae-data-protocol/tree/main/protocol-v1-templates).
 
 ## The Container
 

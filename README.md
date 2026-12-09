@@ -9,7 +9,8 @@ including instrument, analysis and calibration metadata.
 
 To write a metadata file, use the [OAE Metadata Builder](https://metadata.oaedata.org). It walks
 through each section and exports JSON that validates against these schemas. The Excel templates
-from the protocol's v1.0 launch (August 25, 2025) are in [`templates/excel`](./templates/excel).
+from the protocol's v1.0 launch (August 25, 2025) are in [`protocol-v1-templates`](./protocol-v1-templates),
+along with a field-by-field comparison against the schema.
 
 ## Versioning
 
@@ -40,7 +41,7 @@ src/oae_data_protocol/schema/   LinkML schemas, the source of truth
 src/oae_data_protocol/datamodel/ generated Pydantic models
 src/docs/files/                 hand-written documentation pages
 project/                        generated JSON Schema and TypeScript
-templates/excel/                v1.0 protocol Excel templates
+protocol-v1-templates/          v1.0 protocol Excel templates and what changed since
 ontologies/                     vocabulary files for dynamic enums (NERC, QUDT)
 tests/                          tests
 ```
