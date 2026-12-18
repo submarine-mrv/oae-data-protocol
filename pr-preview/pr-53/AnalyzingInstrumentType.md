@@ -35,12 +35,12 @@ URI: [AnalyzingInstrumentType](AnalyzingInstrumentType.md)
 | acoustic_doppler_current_profiler | None | Acoustic Doppler Current Profiler (ADCP), is a type of instrument used to measure water currents in oceans, rivers, and other bodies of water. |
 | mass_spectrometers | NVS_L05:LAB16/ | Instruments used to measure the mass-to-charge ratio of ions most generally used to find the composition of a sample by generating a mass spectrum representing the masses of sample components. |
 | isotope_ratio_mass_spectrometers | NVS_L05:LAB48/ | Instruments that measure isotopic ratios using an electron ionisation source. Atoms in purified samples are ionised using a beam of electrons under vacuum. Subsequently, ions are focused into a beam by an electromagnet and then separated into individual beams based on their mass/charge ratio |
-| barometric_pressure_sensor | None | A barometric pressure sensor is a device that measures atmospheric pressure, which is the pressure exerted by the weight of the Earth's atmosphere. |
+| barometric_pressure_sensor | NVS_L22:TOOL0281/ | A generic term for a device that measures atmospheric pressure. The term is for use where details of the make, model number and measurement principle are not known. |
 | microscopes | NVS_L05:LAB05/ | Instruments that generate enlarged images of samples using the phenomena of reflection and absorption of visible light. Includes conventional and inverted instruments |
 | scanning_electron_microscopes | None | A scanning electron microscope (SEM) is a type of microscope that uses a focused beam of electrons to create high-resolution images of the surface of a specimen. |
 | flow_cytometers | NVS_L05:LAB37/ | Instruments that suspend cells in a stream of fluid past detection sensors whilst illuminating them with laser light. Used for cell counting, sorting, biomarker detection and protein engineering. |
 | edna_sampler | None | Environmental DNA (eDNA) samplers: used to collect and analyze genetic material shed by marine organisms, which can provide information about their distribution, abundance, and diversity. |
-| gas_analyzer | None | An instrument that measures the concentration of a gas, such as CO2, in a gas stream, for example a non-dispersive infrared (NDIR) analyzer measuring air equilibrated with seawater. |
+| gas_analyzer | NVS_L05:382/ | In-situ instruments that can determine the proportion of one or more gaseous components of the atmosphere. |
 | other | None |  |
 
 
@@ -257,10 +257,10 @@ permissible_values:
     meaning: NVS_L05:LAB48/
   barometric_pressure_sensor:
     text: barometric_pressure_sensor
-    description: A barometric pressure sensor is a device that measures atmospheric
-      pressure, which is the pressure exerted by the weight of the Earth's atmosphere.
-    broad_mappings:
-    - NVS_L05:102/
+    description: A generic term for a device that measures atmospheric pressure. The
+      term is for use where details of the make, model number and measurement principle
+      are not known.
+    meaning: NVS_L22:TOOL0281/
   microscopes:
     text: microscopes
     description: Instruments that generate enlarged images of samples using the phenomena
@@ -287,9 +287,9 @@ permissible_values:
       distribution, abundance, and diversity.'
   gas_analyzer:
     text: gas_analyzer
-    description: An instrument that measures the concentration of a gas, such as CO2,
-      in a gas stream, for example a non-dispersive infrared (NDIR) analyzer measuring
-      air equilibrated with seawater.
+    description: In-situ instruments that can determine the proportion of one or more
+      gaseous components of the atmosphere.
+    meaning: NVS_L05:382/
   other:
     text: other
 

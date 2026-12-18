@@ -1612,8 +1612,13 @@
 </thead>
 <tbody>
 <tr>
-<td><a href="../TemperatureSensor/">TemperatureSensor</a></td>
-<td>Temperature sensor used in continuous CO2 measurements. Accuracy and precision are reported in degrees Celsius.</td>
+<td><a href="../StandardGas/">StandardGas</a></td>
+<td>Standard gas used for CO2 calibration.</td>
+<td>no</td>
+</tr>
+<tr>
+<td><a href="../PHInstrument/">PHInstrument</a></td>
+<td>pH measurement instrument with dye-based calibration.</td>
 <td>no</td>
 </tr>
 <tr>
@@ -1622,23 +1627,8 @@
 <td>yes</td>
 </tr>
 <tr>
-<td><a href="../PHInstrument/">PHInstrument</a></td>
-<td>pH measurement instrument with dye-based calibration.</td>
-<td>no</td>
-</tr>
-<tr>
-<td><a href="../CRMInstrument/">CRMInstrument</a></td>
-<td>Instrument calibrated with Certified Reference Materials, used for DIC and TA measurements.</td>
-<td>no</td>
-</tr>
-<tr>
-<td><a href="../ContinuousStandardGas/">ContinuousStandardGas</a></td>
-<td>Standard gas used for continuous CO2 calibration, with additional traceability and count information.</td>
-<td>no</td>
-</tr>
-<tr>
-<td><a href="../PressureSensor/">PressureSensor</a></td>
-<td>Pressure sensor used in continuous CO2 measurements. Accuracy and precision are reported in hectopascals (hPa).</td>
+<td><a href="../TemperatureSensor/">TemperatureSensor</a></td>
+<td>Temperature sensor used in continuous CO2 measurements. Accuracy and precision are reported in degrees Celsius.</td>
 <td>no</td>
 </tr>
 <tr>
@@ -1652,13 +1642,23 @@
 <td>no</td>
 </tr>
 <tr>
-<td><a href="../StandardGas/">StandardGas</a></td>
-<td>Standard gas used for CO2 calibration.</td>
+<td><a href="../PressureSensor/">PressureSensor</a></td>
+<td>Pressure sensor used in continuous CO2 measurements. Accuracy and precision are reported in hectopascals (hPa).</td>
+<td>no</td>
+</tr>
+<tr>
+<td><a href="../ContinuousStandardGas/">ContinuousStandardGas</a></td>
+<td>Standard gas used for continuous CO2 calibration, with additional traceability and count information.</td>
 <td>no</td>
 </tr>
 <tr>
 <td><a href="../GenericSensor/">GenericSensor</a></td>
 <td>Generic sensor base class used in continuous CO2 measurements. Subclasses (e.g., TemperatureSensor, PressureSensor) specialize accuracy and precision units via slot_usage.</td>
+<td>no</td>
+</tr>
+<tr>
+<td><a href="../CRMInstrument/">CRMInstrument</a></td>
+<td>Instrument calibrated with Certified Reference Materials, used for DIC and TA measurements.</td>
 <td>no</td>
 </tr>
 </tbody>

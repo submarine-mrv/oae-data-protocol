@@ -50,12 +50,12 @@ Methods used to process alkalinity feedstock
 - `acoustic_doppler_current_profiler`: Acoustic Doppler Current Profiler (ADCP), is a type of instrument used to measure water currents in oceans, rivers, and other bodies of water.
 - `mass_spectrometers`: Instruments used to measure the mass-to-charge ratio of ions most generally used to find the composition of a sample by generating a mass spectrum representing the masses of sample components.
 - `isotope_ratio_mass_spectrometers`: Instruments that measure isotopic ratios using an electron ionisation source. Atoms in purified samples are ionised using a beam of electrons under vacuum. Subsequently, ions are focused into a beam by an electromagnet and then separated into individual beams based on their mass/charge ratio
-- `barometric_pressure_sensor`: A barometric pressure sensor is a device that measures atmospheric pressure, which is the pressure exerted by the weight of the Earth's atmosphere.
+- `barometric_pressure_sensor`: A generic term for a device that measures atmospheric pressure. The term is for use where details of the make, model number and measurement principle are not known.
 - `microscopes`: Instruments that generate enlarged images of samples using the phenomena of reflection and absorption of visible light. Includes conventional and inverted instruments
 - `scanning_electron_microscopes`: A scanning electron microscope (SEM) is a type of microscope that uses a focused beam of electrons to create high-resolution images of the surface of a specimen.
 - `flow_cytometers`: Instruments that suspend cells in a stream of fluid past detection sensors whilst illuminating them with laser light. Used for cell counting, sorting, biomarker detection and protein engineering.
 - `edna_sampler`: Environmental DNA (eDNA) samplers: used to collect and analyze genetic material shed by marine organisms, which can provide information about their distribution, abundance, and diversity.
-- `gas_analyzer`: An instrument that measures the concentration of a gas, such as CO2, in a gas stream, for example a non-dispersive infrared (NDIR) analyzer measuring air equilibrated with seawater.
+- `gas_analyzer`: In-situ instruments that can determine the proportion of one or more gaseous components of the atmosphere.
 - `other`
 
 ## CalibrationLocation

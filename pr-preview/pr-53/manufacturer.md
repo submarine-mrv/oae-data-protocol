@@ -23,16 +23,16 @@ URI: [oae:manufacturer](https://schema.oaedata.org/manufacturer)
 
 | Name | Description | Modifies Slot |
 | --- | --- | --- |
-| [TemperatureSensor](TemperatureSensor.md) | Temperature sensor used in continuous CO2 measurements. Accuracy and precision are reported in degrees Celsius. |  no  |
-| [CO2GasDetector](CO2GasDetector.md) | CO2 gas detector with standard gas calibration. |  yes  |
+| [StandardGas](StandardGas.md) | Standard gas used for CO2 calibration. |  no  |
 | [PHInstrument](PHInstrument.md) | pH measurement instrument with dye-based calibration. |  no  |
-| [CRMInstrument](CRMInstrument.md) | Instrument calibrated with Certified Reference Materials, used for DIC and TA measurements. |  no  |
-| [ContinuousStandardGas](ContinuousStandardGas.md) | Standard gas used for continuous CO2 calibration, with additional traceability and count information. |  no  |
-| [PressureSensor](PressureSensor.md) | Pressure sensor used in continuous CO2 measurements. Accuracy and precision are reported in hectopascals (hPa). |  no  |
+| [CO2GasDetector](CO2GasDetector.md) | CO2 gas detector with standard gas calibration. |  yes  |
+| [TemperatureSensor](TemperatureSensor.md) | Temperature sensor used in continuous CO2 measurements. Accuracy and precision are reported in degrees Celsius. |  no  |
 | [AnalyzingInstrument](AnalyzingInstrument.md) | Base class for scientific instruments used in analyzing samples for measurement. |  no  |
 | [ContinuousCO2GasDetector](ContinuousCO2GasDetector.md) | CO2 gas detector for continuous measurements, with measurement frequency. |  no  |
-| [StandardGas](StandardGas.md) | Standard gas used for CO2 calibration. |  no  |
+| [PressureSensor](PressureSensor.md) | Pressure sensor used in continuous CO2 measurements. Accuracy and precision are reported in hectopascals (hPa). |  no  |
+| [ContinuousStandardGas](ContinuousStandardGas.md) | Standard gas used for continuous CO2 calibration, with additional traceability and count information. |  no  |
 | [GenericSensor](GenericSensor.md) | Generic sensor base class used in continuous CO2 measurements. Subclasses (e.g., TemperatureSensor, PressureSensor) specialize accuracy and precision units via slot_usage. |  no  |
+| [CRMInstrument](CRMInstrument.md) | Instrument calibrated with Certified Reference Materials, used for DIC and TA measurements. |  no  |
 
 
 

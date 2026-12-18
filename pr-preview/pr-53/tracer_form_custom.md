@@ -23,8 +23,8 @@ URI: [oae:tracer_form_custom](https://schema.oaedata.org/tracer_form_custom)
 
 | Name | Description | Modifies Slot |
 | --- | --- | --- |
-| [Tracer](Tracer.md) | Additional metadata that applies to experiments where a tracer study was conducted |  no  |
 | [TracerDetails](TracerDetails.md) | An abstract class (used as a mixin, not implemented directly) for detailing the required fields that are specific to an Experiment with type "Tracer" |  no  |
+| [Tracer](Tracer.md) | Additional metadata that applies to experiments where a tracer study was conducted |  no  |
 | [InterventionWithTracer](InterventionWithTracer.md) | Additional metadata that applies to hybrid experiments where an intervention was conducted simultaneously alongside a tracer study, using the same instrumentation. |  no  |
 
 

@@ -23,8 +23,8 @@ URI: [schema:variableMeasured](http://schema.org/variableMeasured)
 
 | Name | Description | Modifies Slot |
 | --- | --- | --- |
-| [ModelOutputDataset](ModelOutputDataset.md) | A model simulation output dataset. Contains fields specific to computational model output including simulation configuration, output variables, and hardware information. |  yes  |
 | [FieldDataset](FieldDataset.md) | A field or observational dataset related to an OAE experiment. Contains fields specific to in-situ data collection such as platform information, calibration files, QC flags, and measured variables. |  yes  |
+| [ModelOutputDataset](ModelOutputDataset.md) | A model simulation output dataset. Contains fields specific to computational model output including simulation configuration, output variables, and hardware information. |  yes  |
 
 
 

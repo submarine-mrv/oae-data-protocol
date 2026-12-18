@@ -25,9 +25,9 @@ URI: [oae:instrument_type](https://schema.oaedata.org/instrument_type)
 | --- | --- | --- |
 | [CO2GasDetector](CO2GasDetector.md) | CO2 gas detector with standard gas calibration. |  yes  |
 | [PHInstrument](PHInstrument.md) | pH measurement instrument with dye-based calibration. |  no  |
-| [CRMInstrument](CRMInstrument.md) | Instrument calibrated with Certified Reference Materials, used for DIC and TA measurements. |  no  |
 | [AnalyzingInstrument](AnalyzingInstrument.md) | Base class for scientific instruments used in analyzing samples for measurement. |  no  |
 | [ContinuousCO2GasDetector](ContinuousCO2GasDetector.md) | CO2 gas detector for continuous measurements, with measurement frequency. |  no  |
+| [CRMInstrument](CRMInstrument.md) | Instrument calibrated with Certified Reference Materials, used for DIC and TA measurements. |  no  |
 
 
 

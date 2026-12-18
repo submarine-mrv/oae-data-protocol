@@ -2187,10 +2187,10 @@ enums:
         meaning: NVS_L05:LAB48/
       barometric_pressure_sensor:
         text: barometric_pressure_sensor
-        description: A barometric pressure sensor is a device that measures atmospheric
-          pressure, which is the pressure exerted by the weight of the Earth's atmosphere.
-        broad_mappings:
-        - NVS_L05:102/
+        description: A generic term for a device that measures atmospheric pressure.
+          The term is for use where details of the make, model number and measurement
+          principle are not known.
+        meaning: NVS_L22:TOOL0281/
       microscopes:
         text: microscopes
         description: Instruments that generate enlarged images of samples using the
@@ -2217,9 +2217,9 @@ enums:
           about their distribution, abundance, and diversity.'
       gas_analyzer:
         text: gas_analyzer
-        description: An instrument that measures the concentration of a gas, such
-          as CO2, in a gas stream, for example a non-dispersive infrared (NDIR) analyzer
-          measuring air equilibrated with seawater.
+        description: In-situ instruments that can determine the proportion of one
+          or more gaseous components of the atmosphere.
+        meaning: NVS_L05:382/
       other:
         text: other
   CalibrationLocation:
@@ -11208,7 +11208,7 @@ classes:
     class_uri: oae:ContinuousStandardGas
 metamodel_version: 1.7.0
 source_file: oae_data_protocol.yaml
-source_file_date: '2026-12-18T23:06:27'
+source_file_date: '2026-12-18T23:29:15'
 source_file_size: 2699
-generation_date: '2026-12-18T23:06:38'
+generation_date: '2026-12-18T23:29:25'
 
