@@ -41,7 +41,7 @@ src/oae_data_protocol/schema/   LinkML schemas, the source of truth
 src/oae_data_protocol/datamodel/ generated Pydantic models
 src/docs/files/                 hand-written documentation pages
 project/                        generated JSON Schema and TypeScript
-protocol-v1-templates/          v1.0 protocol Excel templates and what changed since
+protocol-v1-templates/          v1.0 protocol Excel templates and changelog
 ontologies/                     vocabulary files for dynamic enums (NERC, QUDT)
 tests/                          tests
 ```
