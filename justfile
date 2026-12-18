@@ -96,7 +96,7 @@ lint:
 [group('model development')]
 gen-doc: _gen-yaml && _add-artifacts
   @mkdir -p {{docdir}}
-  uv run python scripts/gen_doc.py {{gen_doc_args}} -d {{docdir}} {{source_schema_path}}
+  uv run gen-doc {{gen_doc_args}} --truncate-descriptions false -d {{docdir}} {{source_schema_path}}
   @# Rename gen-doc's class overview so it doesn't collide with the hand-written home
   mv {{docdir}}/index.md {{docdir}}/OAEDataSchema.md
   @# What each vocabulary value means, with names for the NERC URIs (gen-doc omits them).
