@@ -8,7 +8,7 @@
       
       
       
-        <link rel="canonical" href="https://schema.oaedata.org/qc_researcher/">
+        <link rel="canonical" href="https://schema.oaedata.org/pr-preview/pr-69/qc_researcher/">
       
       
       
@@ -269,9 +269,7 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -466,9 +464,7 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -737,9 +733,7 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -878,9 +872,7 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -1155,9 +1147,7 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -1366,9 +1356,7 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
         
           
           <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
@@ -1624,58 +1612,8 @@
 </thead>
 <tbody>
 <tr>
-<td><a href="../CalculatedVariable/">CalculatedVariable</a></td>
-<td>A variable that is calculated or derived from other measured variables rather than directly measured by an instrument (e.g., carbonate system parameters computed via CO2SYS). Set genesis to "calculated". The variable_type should reflect the quantity being calculated (e.g., "pH", "ta", "dic", "co2", or "other").</td>
-<td>no</td>
-</tr>
-<tr>
-<td><a href="../ContinuousMeasuredVariable/">ContinuousMeasuredVariable</a></td>
-<td>A variable measured in-situ by a continuous autonomous sensor (e.g., temperature, salinity, conductivity, pressure from a deployed sonde or underway system). Use this class for generic measured variables that do not fall under a specific category (pH, TA, DIC, CO2, sediment). For those, use the type-specific subclass instead (e.g., ContinuousPHVariable). Set variable_type to "other", genesis to "measured", and sampling to "continuous".</td>
-<td>no</td>
-</tr>
-<tr>
-<td><a href="../DiscreteSedimentVariable/">DiscreteSedimentVariable</a></td>
-<td>Measured sediment variable collected from discrete bottle samples</td>
-<td>no</td>
-</tr>
-<tr>
-<td><a href="../DiscreteMeasuredVariable/">DiscreteMeasuredVariable</a></td>
-<td>A variable measured in-situ from discrete water samples (e.g., bottle samples analyzed in a lab or shipboard). Use this class for generic measured variables that do not fall under a specific category (pH, TA, DIC, CO2, sediment, HPLC). For those, use the type-specific subclass instead (e.g., DiscretePHVariable). Set variable_type to "other", genesis to "measured", and sampling to "discrete".</td>
-<td>no</td>
-</tr>
-<tr>
-<td><a href="../DiscreteTAVariable/">DiscreteTAVariable</a></td>
-<td>Total Alkalinity (TA) measured variable from discrete bottle samples</td>
-<td>no</td>
-</tr>
-<tr>
-<td><a href="../ContinuousCO2Variable/">ContinuousCO2Variable</a></td>
-<td>CO2 continuous (sensor) measured variable (xCO2/pCO2/fCO2). Reference: OAPMetadata XSD variables.xsd - co2_continuous</td>
-<td>no</td>
-</tr>
-<tr>
-<td><a href="../ContinuousPhysiologicalVariable/">ContinuousPhysiologicalVariable</a></td>
-<td>Physiological response variable from continuous autonomous field sensors (e.g., respiration rates from deployed oxygen consumption monitors, heart rate from bio-loggers).</td>
-<td>no</td>
-</tr>
-<tr>
-<td><a href="../DiscreteDICVariable/">DiscreteDICVariable</a></td>
-<td>Dissolved Inorganic Carbon (DIC) measured variable from discrete bottle samples. Uses CRM-calibrated instrument and includes sample preservation information. Reference: OAPMetadata XSD variables.xsd - DIC_measured</td>
-<td>no</td>
-</tr>
-<tr>
 <td><a href="../ContinuousTAVariable/">ContinuousTAVariable</a></td>
 <td>Total Alkalinity (TA) measured variable from continuous autonomous sensor</td>
-<td>no</td>
-</tr>
-<tr>
-<td><a href="../ContinuousPHVariable/">ContinuousPHVariable</a></td>
-<td>pH measured variable from continuous autonomous sensor</td>
-<td>no</td>
-</tr>
-<tr>
-<td><a href="../MeasuredVariable/">MeasuredVariable</a></td>
-<td>Variable that is directly measured in-situ using instruments. Reference: OAPMetadata XSD variables.xsd - basic_measured_observation_base</td>
 <td>no</td>
 </tr>
 <tr>
@@ -1684,13 +1622,23 @@
 <td>no</td>
 </tr>
 <tr>
-<td><a href="../HPLCVariable/">HPLCVariable</a></td>
-<td>HPLC (High-Performance Liquid Chromatography) measured variable for pigment analysis. Always measured, not calculated.</td>
+<td><a href="../DiscreteDICVariable/">DiscreteDICVariable</a></td>
+<td>Dissolved Inorganic Carbon (DIC) measured variable from discrete bottle samples. Uses CRM-calibrated instrument and includes sample preservation information. Reference: OAPMetadata XSD variables.xsd - DIC_measured</td>
 <td>no</td>
 </tr>
 <tr>
-<td><a href="../DiscretePhysiologicalVariable/">DiscretePhysiologicalVariable</a></td>
-<td>Physiological response variable from discrete field samples (e.g., organism growth rates, calcification rates, gene expression from bottle or tissue samples collected in the field).</td>
+<td><a href="../ContinuousMeasuredVariable/">ContinuousMeasuredVariable</a></td>
+<td>A variable measured in-situ by a continuous autonomous sensor (e.g., temperature, salinity, conductivity, pressure from a deployed sonde or underway system). Use this class for generic measured variables that do not fall under a specific category (pH, TA, DIC, CO2, sediment). For those, use the type-specific subclass instead (e.g., ContinuousPHVariable). Set variable_type to "other", genesis to "measured", and sampling to "continuous".</td>
+<td>no</td>
+</tr>
+<tr>
+<td><a href="../CalculatedVariable/">CalculatedVariable</a></td>
+<td>A variable that is calculated or derived from other measured variables rather than directly measured by an instrument (e.g., carbonate system parameters computed via CO2SYS). Set genesis to "calculated". The variable_type should reflect the quantity being calculated (e.g., "pH", "ta", "dic", "co2", or "other").</td>
+<td>no</td>
+</tr>
+<tr>
+<td><a href="../MeasuredVariable/">MeasuredVariable</a></td>
+<td>Variable that is directly measured in-situ using instruments. Reference: OAPMetadata XSD variables.xsd - basic_measured_observation_base</td>
 <td>no</td>
 </tr>
 <tr>
@@ -1699,8 +1647,28 @@
 <td>no</td>
 </tr>
 <tr>
-<td><a href="../DiscreteCO2Variable/">DiscreteCO2Variable</a></td>
-<td>CO2 discrete (bottle) measured variable (pCO2/fCO2). Reference: OAPMetadata XSD variables.xsd - co2_discrete</td>
+<td><a href="../DiscretePhysiologicalVariable/">DiscretePhysiologicalVariable</a></td>
+<td>Physiological response variable from discrete field samples (e.g., organism growth rates, calcification rates, gene expression from bottle or tissue samples collected in the field).</td>
+<td>no</td>
+</tr>
+<tr>
+<td><a href="../DiscreteTAVariable/">DiscreteTAVariable</a></td>
+<td>Total Alkalinity (TA) measured variable from discrete bottle samples</td>
+<td>no</td>
+</tr>
+<tr>
+<td><a href="../HPLCVariable/">HPLCVariable</a></td>
+<td>HPLC (High-Performance Liquid Chromatography) measured variable for pigment analysis. Always measured, not calculated.</td>
+<td>no</td>
+</tr>
+<tr>
+<td><a href="../ContinuousPhysiologicalVariable/">ContinuousPhysiologicalVariable</a></td>
+<td>Physiological response variable from continuous autonomous field sensors (e.g., respiration rates from deployed oxygen consumption monitors, heart rate from bio-loggers).</td>
+<td>no</td>
+</tr>
+<tr>
+<td><a href="../DiscreteMeasuredVariable/">DiscreteMeasuredVariable</a></td>
+<td>A variable measured in-situ from discrete water samples (e.g., bottle samples analyzed in a lab or shipboard). Use this class for generic measured variables that do not fall under a specific category (pH, TA, DIC, CO2, sediment, HPLC). For those, use the type-specific subclass instead (e.g., DiscretePHVariable). Set variable_type to "other", genesis to "measured", and sampling to "discrete".</td>
 <td>no</td>
 </tr>
 <tr>
@@ -1709,8 +1677,28 @@
 <td>no</td>
 </tr>
 <tr>
+<td><a href="../DiscreteCO2Variable/">DiscreteCO2Variable</a></td>
+<td>CO2 discrete (bottle) measured variable (pCO2/fCO2). Reference: OAPMetadata XSD variables.xsd - co2_discrete</td>
+<td>no</td>
+</tr>
+<tr>
+<td><a href="../ContinuousPHVariable/">ContinuousPHVariable</a></td>
+<td>pH measured variable from continuous autonomous sensor</td>
+<td>no</td>
+</tr>
+<tr>
 <td><a href="../DiscretePHVariable/">DiscretePHVariable</a></td>
 <td>pH measured variable with dye-based spectrophotometric measurement. Reference: OAPMetadata XSD variables.xsd - pH_measured</td>
+<td>no</td>
+</tr>
+<tr>
+<td><a href="../DiscreteSedimentVariable/">DiscreteSedimentVariable</a></td>
+<td>Measured sediment variable collected from discrete bottle samples</td>
+<td>no</td>
+</tr>
+<tr>
+<td><a href="../ContinuousCO2Variable/">ContinuousCO2Variable</a></td>
+<td>CO2 continuous (sensor) measured variable (xCO2/pCO2/fCO2). Reference: OAPMetadata XSD variables.xsd - co2_continuous</td>
 <td>no</td>
 </tr>
 </tbody>
@@ -1810,7 +1798,7 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.indexes", "content.tabs.link", "header.autohide", "navigation.expand", "navigation.instant", "navigation.instant.progress", "navigation.tracking", "search.suggest", "content.code.copy"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.indexes", "content.tabs.link", "header.autohide", "navigation.instant", "navigation.instant.progress", "navigation.tracking", "search.suggest", "content.code.copy"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
@@ -1818,6 +1806,10 @@
         <script src="https://unpkg.com/tablesort@5.3.0/dist/tablesort.min.js"></script>
       
         <script src="../javascripts/tablesort.js"></script>
+      
+        <script src="../javascripts/tablewrap.js"></script>
+      
+        <script src="../javascripts/nav.js"></script>
       
     
   </body>
