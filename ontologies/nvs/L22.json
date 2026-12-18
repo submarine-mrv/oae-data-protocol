@@ -1,5 +1,12 @@
 [
  {
+  "code": "TOOL0281",
+  "uri": "http://vocab.nerc.ac.uk/collection/L22/current/TOOL0281/",
+  "label": "Barometer",
+  "definition": "A generic term for a device that measures atmospheric pressure. The term is for use where details of the make, model number and measurement principle are not known.",
+  "deprecated": false
+ },
+ {
   "code": "TOOL1292",
   "uri": "http://vocab.nerc.ac.uk/collection/L22/current/TOOL1292/",
   "label": "Satlantic {Sea-Bird} SeaFET V1 pH sensor",

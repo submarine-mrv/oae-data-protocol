@@ -472,11 +472,10 @@ enums:
           ionised using a beam of electrons under vacuum. Subsequently, ions are focused into a beam by an electromagnet
           and then separated into individual beams based on their mass/charge ratio
       barometric_pressure_sensor:
-        broad_mappings:
-          - NVS_L05:102/
+        meaning: NVS_L22:TOOL0281/
         description: >-
-          A barometric pressure sensor is a device that measures atmospheric pressure, which is the pressure exerted
-          by the weight of the Earth's atmosphere.
+          A generic term for a device that measures atmospheric pressure. The term is for use where details of the
+          make, model number and measurement principle are not known.
       microscopes:
         meaning: NVS_L05:LAB05/
         description: >-

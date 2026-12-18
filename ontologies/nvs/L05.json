@@ -1,12 +1,5 @@
 [
  {
-  "code": "102",
-  "uri": "http://vocab.nerc.ac.uk/collection/L05/current/102/",
-  "label": "meteorological packages",
-  "definition": "Instrument that makes routine meteorological measurements on the atmosphere, typically air pressure, temperature and humidity.",
-  "deprecated": false
- },
- {
   "code": "113",
   "uri": "http://vocab.nerc.ac.uk/collection/L05/current/113/",
   "label": "fluorometers",
