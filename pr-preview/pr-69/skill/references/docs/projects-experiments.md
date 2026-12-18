@@ -6,6 +6,13 @@ A **[Project](https://schema.oaedata.org/Project.md)** is an OAE field trial, mo
 doing the work, where and when. A metadata file has exactly one project, and every experiment and
 dataset in it carries that project's `project_id`.
 
+If your project has no ID yet, make one up by combining the lead organizer's surname and first initial
+(or the company), a date and the location, for example `EbbCarbon_20241010_PortAngelesWA`. An
+[experiment ID](https://schema.oaedata.org/experiment_id.md) is the [project ID](https://schema.oaedata.org/project_id.md), the experiment type and a
+two-digit number, for example `EbbCarbon_20241010_PortAngelesWA_Baseline_01`. Any unique ID works,
+as long as it uses only letters, numbers, `-` and `_`, starts with a letter or number, and is at most 64
+characters; see [Cross-linking data sets with common identifiers](https://www.carbontosea.org/oae-data-protocol/1-0-0/#cross-linking-data-sets-with-common-identifiers) in the protocol.
+
 ## Experiments
 
 An **[Experiment](https://schema.oaedata.org/Experiment.md)** is one activity within a project, such as a baseline monitoring

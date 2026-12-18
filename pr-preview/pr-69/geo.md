@@ -23,9 +23,9 @@ URI: [oae:geo](https://schema.oaedata.org/geo)
 
 | Name | Description | Modifies Slot |
 | --- | --- | --- |
+| [Place](Place.md) | A geospatial area of interest, defined by a bounding box, polygon/line, or a point designated as a pair of geo-coordinates. |  no  |
 | [SpatialCoverage](SpatialCoverage.md) | A bounding box defined by latitude and longitude coordinates. |  yes  |
 | [DosingLocation](DosingLocation.md) | A specific location of dosing for an OAE intervention and/or tracer study. Can be a point, line, or bounding box |  no  |
-| [Place](Place.md) | A geospatial area of interest, defined by a bounding box, polygon/line, or a point designated as a pair of geo-coordinates. |  no  |
 
 
 

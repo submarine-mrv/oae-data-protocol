@@ -1,7 +1,7 @@
 name: OAEDataSchema
 title: OAE Data Protocol - Technical Documentation
 id: https://schema.oaedata.org/OAEDataSchema
-version: 0.7.0
+version: 0.8.0
 imports:
 - linkml:types
 - core
@@ -10818,7 +10818,7 @@ classes:
     class_uri: oae:ContinuousStandardGas
 metamodel_version: 1.7.0
 source_file: oae_data_protocol.yaml
-source_file_date: '2026-12-18T17:57:48'
+source_file_date: '2026-12-18T21:31:38'
 source_file_size: 2630
-generation_date: '2026-12-18T17:57:58'
+generation_date: '2026-12-18T21:31:47'
 
