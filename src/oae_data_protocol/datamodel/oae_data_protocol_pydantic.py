@@ -1865,7 +1865,7 @@ class PHCalibration(Calibration):
     calibration_temperature: Optional[str] = Field(default=None, title="Calibration temperature", description="""Temperature at which calibration was performed.""", json_schema_extra = { "linkml_meta": {'alias': 'calibration_temperature',
          'domain_of': ['PHCalibration', 'DiscreteCO2Calibration']} })
     standard_used: PHCalibrationStandard = Field(default=..., title="Standard used", description="""Type of standard used to calibrate the pH measurement.""", json_schema_extra = { "linkml_meta": {'alias': 'standard_used', 'domain_of': ['PHCalibration']} })
-    standard_used_custom: Optional[str] = Field(default=None, title="Standard used (custom)", description="""Name of the standard used, when it is not in the list.""", json_schema_extra = { "linkml_meta": {'alias': 'standard_used_custom', 'domain_of': ['PHCalibration']} })
+    standard_used_custom: Optional[str] = Field(default=None, title="Standard used (Custom)", description="""Name of the standard used, when it is not in the list.""", json_schema_extra = { "linkml_meta": {'alias': 'standard_used_custom', 'domain_of': ['PHCalibration']} })
     standard_type_and_production: Optional[str] = Field(default=None, title="Standard type and production", description="""Details on the standard (e.g., type of dye used) and how or where it was produced.""", json_schema_extra = { "linkml_meta": {'alias': 'standard_type_and_production', 'domain_of': ['PHCalibration']} })
     ph_of_standards: Optional[str] = Field(default=None, title="pH of standards", description="""pH values of the calibration standards used.""", json_schema_extra = { "linkml_meta": {'alias': 'ph_of_standards', 'domain_of': ['PHCalibration']} })
     calibration_location: Optional[CalibrationLocation] = Field(default=None, title="Calibration location", description="""Factory calibration, lab calibration, or field calibration.""", json_schema_extra = { "linkml_meta": {'alias': 'calibration_location', 'domain_of': ['Calibration']} })
@@ -1893,7 +1893,7 @@ class DyeCalibration(PHCalibration):
     standard_used: Literal["dye"] = Field(default=..., title="Standard used", description="""Type of standard used to calibrate the pH measurement.""", json_schema_extra = { "linkml_meta": {'alias': 'standard_used',
          'domain_of': ['PHCalibration'],
          'equals_string_in': ['dye']} })
-    standard_used_custom: Optional[str] = Field(default=None, title="Standard used (custom)", description="""Name of the standard used, when it is not in the list.""", json_schema_extra = { "linkml_meta": {'alias': 'standard_used_custom', 'domain_of': ['PHCalibration']} })
+    standard_used_custom: Optional[str] = Field(default=None, title="Standard used (Custom)", description="""Name of the standard used, when it is not in the list.""", json_schema_extra = { "linkml_meta": {'alias': 'standard_used_custom', 'domain_of': ['PHCalibration']} })
     standard_type_and_production: Optional[str] = Field(default=None, title="Standard type and production", description="""Details on the standard (e.g., type of dye used) and how or where it was produced.""", json_schema_extra = { "linkml_meta": {'alias': 'standard_type_and_production', 'domain_of': ['PHCalibration']} })
     ph_of_standards: Optional[str] = Field(default=None, title="pH of standards", description="""pH values of the calibration standards used.""", json_schema_extra = { "linkml_meta": {'alias': 'ph_of_standards', 'domain_of': ['PHCalibration']} })
     calibration_location: Optional[CalibrationLocation] = Field(default=None, title="Calibration location", description="""Factory calibration, lab calibration, or field calibration.""", json_schema_extra = { "linkml_meta": {'alias': 'calibration_location', 'domain_of': ['Calibration']} })
@@ -1993,7 +1993,7 @@ class AnalyzingInstrument(ConfiguredBaseModel):
          'domain_of': ['StandardGas', 'AnalyzingInstrument', 'GenericSensor']} })
     model: Optional[str] = Field(default=None, title="Model", description="""Model number or name of the instrument.""", json_schema_extra = { "linkml_meta": {'alias': 'model', 'domain_of': ['AnalyzingInstrument', 'GenericSensor']} })
     instrument_type: AnalyzingInstrumentType = Field(default=..., title="Instrument type", description="""Type of instrument used to analyze samples or measure continuously.""", json_schema_extra = { "linkml_meta": {'alias': 'instrument_type', 'domain_of': ['AnalyzingInstrument']} })
-    instrument_type_custom: Optional[str] = Field(default=None, title="Instrument type (custom)", json_schema_extra = { "linkml_meta": {'alias': 'instrument_type_custom', 'domain_of': ['AnalyzingInstrument']} })
+    instrument_type_custom: Optional[str] = Field(default=None, title="Instrument type (Custom)", json_schema_extra = { "linkml_meta": {'alias': 'instrument_type_custom', 'domain_of': ['AnalyzingInstrument']} })
     serial_number: Optional[str] = Field(default=None, title="Serial number", description="""Serial number of the instrument.""", json_schema_extra = { "linkml_meta": {'alias': 'serial_number',
          'domain_of': ['AnalyzingInstrument', 'GenericSensor']} })
     precision: Optional[str] = Field(default=None, title="Precision", description="""Precision of the instrument measurements.""", json_schema_extra = { "linkml_meta": {'alias': 'precision', 'domain_of': ['AnalyzingInstrument', 'GenericSensor']} })
@@ -2025,7 +2025,7 @@ class PHInstrument(AnalyzingInstrument):
          'domain_of': ['StandardGas', 'AnalyzingInstrument', 'GenericSensor']} })
     model: Optional[str] = Field(default=None, title="Model", description="""Model number or name of the instrument.""", json_schema_extra = { "linkml_meta": {'alias': 'model', 'domain_of': ['AnalyzingInstrument', 'GenericSensor']} })
     instrument_type: AnalyzingInstrumentType = Field(default=..., title="Instrument type", description="""Type of instrument used to analyze samples or measure continuously.""", json_schema_extra = { "linkml_meta": {'alias': 'instrument_type', 'domain_of': ['AnalyzingInstrument']} })
-    instrument_type_custom: Optional[str] = Field(default=None, title="Instrument type (custom)", json_schema_extra = { "linkml_meta": {'alias': 'instrument_type_custom', 'domain_of': ['AnalyzingInstrument']} })
+    instrument_type_custom: Optional[str] = Field(default=None, title="Instrument type (Custom)", json_schema_extra = { "linkml_meta": {'alias': 'instrument_type_custom', 'domain_of': ['AnalyzingInstrument']} })
     serial_number: Optional[str] = Field(default=None, title="Serial number", description="""Serial number of the instrument.""", json_schema_extra = { "linkml_meta": {'alias': 'serial_number',
          'domain_of': ['AnalyzingInstrument', 'GenericSensor']} })
     precision: Optional[str] = Field(default=None, title="Precision", description="""Precision of the instrument measurements.""", json_schema_extra = { "linkml_meta": {'alias': 'precision', 'domain_of': ['AnalyzingInstrument', 'GenericSensor']} })
@@ -2049,7 +2049,7 @@ class CRMInstrument(AnalyzingInstrument):
          'domain_of': ['StandardGas', 'AnalyzingInstrument', 'GenericSensor']} })
     model: Optional[str] = Field(default=None, title="Model", description="""Model number or name of the instrument.""", json_schema_extra = { "linkml_meta": {'alias': 'model', 'domain_of': ['AnalyzingInstrument', 'GenericSensor']} })
     instrument_type: AnalyzingInstrumentType = Field(default=..., title="Instrument type", description="""Type of instrument used to analyze samples or measure continuously.""", json_schema_extra = { "linkml_meta": {'alias': 'instrument_type', 'domain_of': ['AnalyzingInstrument']} })
-    instrument_type_custom: Optional[str] = Field(default=None, title="Instrument type (custom)", json_schema_extra = { "linkml_meta": {'alias': 'instrument_type_custom', 'domain_of': ['AnalyzingInstrument']} })
+    instrument_type_custom: Optional[str] = Field(default=None, title="Instrument type (Custom)", json_schema_extra = { "linkml_meta": {'alias': 'instrument_type_custom', 'domain_of': ['AnalyzingInstrument']} })
     serial_number: Optional[str] = Field(default=None, title="Serial number", description="""Serial number of the instrument.""", json_schema_extra = { "linkml_meta": {'alias': 'serial_number',
          'domain_of': ['AnalyzingInstrument', 'GenericSensor']} })
     precision: Optional[str] = Field(default=None, title="Precision", description="""Precision of the instrument measurements.""", json_schema_extra = { "linkml_meta": {'alias': 'precision', 'domain_of': ['AnalyzingInstrument', 'GenericSensor']} })
@@ -2088,7 +2088,7 @@ class CO2GasDetector(AnalyzingInstrument):
     instrument_type: Literal["gas_analyzer"] = Field(default=..., title="Instrument type", description="""Type of instrument used to analyze samples or measure continuously.""", json_schema_extra = { "linkml_meta": {'alias': 'instrument_type',
          'domain_of': ['AnalyzingInstrument'],
          'equals_string': 'gas_analyzer'} })
-    instrument_type_custom: Optional[str] = Field(default=None, title="Instrument type (custom)", json_schema_extra = { "linkml_meta": {'alias': 'instrument_type_custom', 'domain_of': ['AnalyzingInstrument']} })
+    instrument_type_custom: Optional[str] = Field(default=None, title="Instrument type (Custom)", json_schema_extra = { "linkml_meta": {'alias': 'instrument_type_custom', 'domain_of': ['AnalyzingInstrument']} })
     serial_number: Optional[str] = Field(default=None, title="Serial number", description="""Serial number of the instrument.""", json_schema_extra = { "linkml_meta": {'alias': 'serial_number',
          'domain_of': ['AnalyzingInstrument', 'GenericSensor']} })
     precision: Optional[str] = Field(default=None, title="Precision", description="""Precision of the instrument measurements.""", json_schema_extra = { "linkml_meta": {'alias': 'precision', 'domain_of': ['AnalyzingInstrument', 'GenericSensor']} })
@@ -2119,7 +2119,7 @@ class ContinuousCO2GasDetector(CO2GasDetector):
     instrument_type: Literal["gas_analyzer"] = Field(default=..., title="Instrument type", description="""Type of instrument used to analyze samples or measure continuously.""", json_schema_extra = { "linkml_meta": {'alias': 'instrument_type',
          'domain_of': ['AnalyzingInstrument'],
          'equals_string': 'gas_analyzer'} })
-    instrument_type_custom: Optional[str] = Field(default=None, title="Instrument type (custom)", json_schema_extra = { "linkml_meta": {'alias': 'instrument_type_custom', 'domain_of': ['AnalyzingInstrument']} })
+    instrument_type_custom: Optional[str] = Field(default=None, title="Instrument type (Custom)", json_schema_extra = { "linkml_meta": {'alias': 'instrument_type_custom', 'domain_of': ['AnalyzingInstrument']} })
     serial_number: Optional[str] = Field(default=None, title="Serial number", description="""Serial number of the instrument.""", json_schema_extra = { "linkml_meta": {'alias': 'serial_number',
          'domain_of': ['AnalyzingInstrument', 'GenericSensor']} })
     precision: Optional[str] = Field(default=None, title="Precision", description="""Precision of the instrument measurements.""", json_schema_extra = { "linkml_meta": {'alias': 'precision', 'domain_of': ['AnalyzingInstrument', 'GenericSensor']} })
@@ -2326,7 +2326,7 @@ class SocioeconomicVariable(InSituVariable):
 
     quantitative_or_qualitative: QuantitativeQualitative = Field(default=..., title="Quantitative or Qualitative", description="""Whether this variable captures quantitative (numerical) or qualitative (categorical/textual) data.""", json_schema_extra = { "linkml_meta": {'alias': 'quantitative_or_qualitative', 'domain_of': ['SocioeconomicVariable']} })
     social_study_type: Optional[SocialStudyType] = Field(default=None, title="Social Study Type", description="""The type of social science study this variable comes from.""", json_schema_extra = { "linkml_meta": {'alias': 'social_study_type', 'domain_of': ['SocioeconomicVariable']} })
-    social_study_type_custom: Optional[str] = Field(default=None, title="Social Study Type (custom)", description="""Custom study type description when \"other\" is selected.""", json_schema_extra = { "linkml_meta": {'alias': 'social_study_type_custom', 'domain_of': ['SocioeconomicVariable']} })
+    social_study_type_custom: Optional[str] = Field(default=None, title="Social Study Type (Custom)", description="""Custom study type description when \"other\" is selected.""", json_schema_extra = { "linkml_meta": {'alias': 'social_study_type_custom', 'domain_of': ['SocioeconomicVariable']} })
     social_study_site_characterization: Optional[str] = Field(default=None, title="Study Site Characterization", description="""Time period and location description for the social study (e.g., \"2023-2024, coastal communities in Maine, USA\").""", json_schema_extra = { "linkml_meta": {'alias': 'social_study_site_characterization',
          'domain_of': ['SocioeconomicVariable']} })
     genesis: GenesisType = Field(default=..., json_schema_extra = { "linkml_meta": {'alias': 'genesis', 'domain_of': ['InSituVariable']} })
@@ -2466,7 +2466,7 @@ class MeasuredPhysiologicalFields(ConfiguredBaseModel):
          'domain_of': ['MeasuredPhysiologicalFields']} })
     taxonomic_code_system: Optional[TaxonomicCodeSystem] = Field(default=None, title="Taxonomic Code System", description="""Which taxonomic code system the identification code refers to.""", json_schema_extra = { "linkml_meta": {'alias': 'taxonomic_code_system', 'domain_of': ['MeasuredPhysiologicalFields']} })
     life_stage: Optional[LifeStage] = Field(default=None, title="Life Stage", description="""Life stage of the organism at time of measurement.""", json_schema_extra = { "linkml_meta": {'alias': 'life_stage', 'domain_of': ['MeasuredPhysiologicalFields']} })
-    life_stage_custom: Optional[str] = Field(default=None, title="Life Stage (custom)", description="""Custom life stage description when \"other\" is selected.""", json_schema_extra = { "linkml_meta": {'alias': 'life_stage_custom', 'domain_of': ['MeasuredPhysiologicalFields']} })
+    life_stage_custom: Optional[str] = Field(default=None, title="Life Stage (Custom)", description="""Custom life stage description when \"other\" is selected.""", json_schema_extra = { "linkml_meta": {'alias': 'life_stage_custom', 'domain_of': ['MeasuredPhysiologicalFields']} })
 
 
 class MeasuredCO2Fields(ConfiguredBaseModel):
@@ -2528,7 +2528,7 @@ class MeasuredVariable(QCFields, InSituVariable):
     observation_type: ObservationType = Field(default=..., title="Observation Type", json_schema_extra = { "linkml_meta": {'alias': 'observation_type', 'domain_of': ['MeasuredVariable']} })
     sampling: SamplingType = Field(default=..., json_schema_extra = { "linkml_meta": {'alias': 'sampling', 'domain_of': ['MeasuredVariable']} })
     sampling_instrument_type: SamplingInstrumentType = Field(default=..., title="Sampling instrument type", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type', 'domain_of': ['MeasuredVariable']} })
-    sampling_instrument_type_custom: Optional[str] = Field(default=None, title="Sampling instrument type (custom)", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type_custom', 'domain_of': ['MeasuredVariable']} })
+    sampling_instrument_type_custom: Optional[str] = Field(default=None, title="Sampling instrument type (Custom)", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type_custom', 'domain_of': ['MeasuredVariable']} })
     qc_steps_taken: str = Field(default=..., title="QC steps taken", description="""Describe what QC steps have been taken to improve the quality of the data (e.g., DOI, software and settings used, outlier removal, etc.).
 If quality control procedures are described in a separate document uploaded with the data, provide the name of the document here.""", json_schema_extra = { "linkml_meta": {'alias': 'qc_steps_taken', 'domain_of': ['QCFields']} })
     uncertainty: str = Field(default=..., title="Uncertainty", description="""It is recommended to provide uncertainty for each data point in the data file. Else provide a single value representative of the dataset.
@@ -2572,7 +2572,7 @@ class DiscreteMeasuredVariable(MeasuredVariable):
          'domain_of': ['MeasuredVariable'],
          'equals_string': 'discrete'} })
     sampling_instrument_type: SamplingInstrumentType = Field(default=..., title="Sampling instrument type", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type', 'domain_of': ['MeasuredVariable']} })
-    sampling_instrument_type_custom: Optional[str] = Field(default=None, title="Sampling instrument type (custom)", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type_custom', 'domain_of': ['MeasuredVariable']} })
+    sampling_instrument_type_custom: Optional[str] = Field(default=None, title="Sampling instrument type (Custom)", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type_custom', 'domain_of': ['MeasuredVariable']} })
     qc_steps_taken: str = Field(default=..., title="QC steps taken", description="""Describe what QC steps have been taken to improve the quality of the data (e.g., DOI, software and settings used, outlier removal, etc.).
 If quality control procedures are described in a separate document uploaded with the data, provide the name of the document here.""", json_schema_extra = { "linkml_meta": {'alias': 'qc_steps_taken', 'domain_of': ['QCFields']} })
     uncertainty: str = Field(default=..., title="Uncertainty", description="""It is recommended to provide uncertainty for each data point in the data file. Else provide a single value representative of the dataset.
@@ -2620,7 +2620,7 @@ class ContinuousMeasuredVariable(MeasuredVariable):
          'domain_of': ['MeasuredVariable'],
          'equals_string': 'continuous'} })
     sampling_instrument_type: SamplingInstrumentType = Field(default=..., title="Sampling instrument type", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type', 'domain_of': ['MeasuredVariable']} })
-    sampling_instrument_type_custom: Optional[str] = Field(default=None, title="Sampling instrument type (custom)", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type_custom', 'domain_of': ['MeasuredVariable']} })
+    sampling_instrument_type_custom: Optional[str] = Field(default=None, title="Sampling instrument type (Custom)", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type_custom', 'domain_of': ['MeasuredVariable']} })
     qc_steps_taken: str = Field(default=..., title="QC steps taken", description="""Describe what QC steps have been taken to improve the quality of the data (e.g., DOI, software and settings used, outlier removal, etc.).
 If quality control procedures are described in a separate document uploaded with the data, provide the name of the document here.""", json_schema_extra = { "linkml_meta": {'alias': 'qc_steps_taken', 'domain_of': ['QCFields']} })
     uncertainty: str = Field(default=..., title="Uncertainty", description="""It is recommended to provide uncertainty for each data point in the data file. Else provide a single value representative of the dataset.
@@ -2712,7 +2712,7 @@ For more details, refer to Newton J.A., Feely R. A., Jewett E. B., Williamson P.
          'domain_of': ['MeasuredVariable'],
          'equals_string': 'continuous'} })
     sampling_instrument_type: SamplingInstrumentType = Field(default=..., title="Sampling instrument type", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type', 'domain_of': ['MeasuredVariable']} })
-    sampling_instrument_type_custom: Optional[str] = Field(default=None, title="Sampling instrument type (custom)", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type_custom', 'domain_of': ['MeasuredVariable']} })
+    sampling_instrument_type_custom: Optional[str] = Field(default=None, title="Sampling instrument type (Custom)", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type_custom', 'domain_of': ['MeasuredVariable']} })
     qc_steps_taken: str = Field(default=..., title="QC steps taken", description="""Describe what QC steps have been taken to improve the quality of the data (e.g., DOI, software and settings used, outlier removal, etc.).
 If quality control procedures are described in a separate document uploaded with the data, provide the name of the document here.""", json_schema_extra = { "linkml_meta": {'alias': 'qc_steps_taken', 'domain_of': ['QCFields']} })
     uncertainty: str = Field(default=..., title="Uncertainty", description="""It is recommended to provide uncertainty for each data point in the data file. Else provide a single value representative of the dataset.
@@ -2774,7 +2774,7 @@ For more details, refer to Newton J.A., Feely R. A., Jewett E. B., Williamson P.
          'domain_of': ['MeasuredVariable'],
          'equals_string': 'discrete'} })
     sampling_instrument_type: SamplingInstrumentType = Field(default=..., title="Sampling instrument type", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type', 'domain_of': ['MeasuredVariable']} })
-    sampling_instrument_type_custom: Optional[str] = Field(default=None, title="Sampling instrument type (custom)", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type_custom', 'domain_of': ['MeasuredVariable']} })
+    sampling_instrument_type_custom: Optional[str] = Field(default=None, title="Sampling instrument type (Custom)", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type_custom', 'domain_of': ['MeasuredVariable']} })
     qc_steps_taken: str = Field(default=..., title="QC steps taken", description="""Describe what QC steps have been taken to improve the quality of the data (e.g., DOI, software and settings used, outlier removal, etc.).
 If quality control procedures are described in a separate document uploaded with the data, provide the name of the document here.""", json_schema_extra = { "linkml_meta": {'alias': 'qc_steps_taken', 'domain_of': ['QCFields']} })
     uncertainty: str = Field(default=..., title="Uncertainty", description="""It is recommended to provide uncertainty for each data point in the data file. Else provide a single value representative of the dataset.
@@ -2831,7 +2831,7 @@ For more details, refer to Newton J.A., Feely R. A., Jewett E. B., Williamson P.
          'domain_of': ['MeasuredVariable'],
          'equals_string': 'continuous'} })
     sampling_instrument_type: SamplingInstrumentType = Field(default=..., title="Sampling instrument type", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type', 'domain_of': ['MeasuredVariable']} })
-    sampling_instrument_type_custom: Optional[str] = Field(default=None, title="Sampling instrument type (custom)", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type_custom', 'domain_of': ['MeasuredVariable']} })
+    sampling_instrument_type_custom: Optional[str] = Field(default=None, title="Sampling instrument type (Custom)", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type_custom', 'domain_of': ['MeasuredVariable']} })
     qc_steps_taken: str = Field(default=..., title="QC steps taken", description="""Describe what QC steps have been taken to improve the quality of the data (e.g., DOI, software and settings used, outlier removal, etc.).
 If quality control procedures are described in a separate document uploaded with the data, provide the name of the document here.""", json_schema_extra = { "linkml_meta": {'alias': 'qc_steps_taken', 'domain_of': ['QCFields']} })
     uncertainty: str = Field(default=..., title="Uncertainty", description="""It is recommended to provide uncertainty for each data point in the data file. Else provide a single value representative of the dataset.
@@ -2896,7 +2896,7 @@ For more details, refer to Newton J.A., Feely R. A., Jewett E. B., Williamson P.
          'domain_of': ['MeasuredVariable'],
          'equals_string': 'discrete'} })
     sampling_instrument_type: SamplingInstrumentType = Field(default=..., title="Sampling instrument type", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type', 'domain_of': ['MeasuredVariable']} })
-    sampling_instrument_type_custom: Optional[str] = Field(default=None, title="Sampling instrument type (custom)", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type_custom', 'domain_of': ['MeasuredVariable']} })
+    sampling_instrument_type_custom: Optional[str] = Field(default=None, title="Sampling instrument type (Custom)", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type_custom', 'domain_of': ['MeasuredVariable']} })
     qc_steps_taken: str = Field(default=..., title="QC steps taken", description="""Describe what QC steps have been taken to improve the quality of the data (e.g., DOI, software and settings used, outlier removal, etc.).
 If quality control procedures are described in a separate document uploaded with the data, provide the name of the document here.""", json_schema_extra = { "linkml_meta": {'alias': 'qc_steps_taken', 'domain_of': ['QCFields']} })
     uncertainty: str = Field(default=..., title="Uncertainty", description="""It is recommended to provide uncertainty for each data point in the data file. Else provide a single value representative of the dataset.
@@ -2953,7 +2953,7 @@ For more details, refer to Newton J.A., Feely R. A., Jewett E. B., Williamson P.
          'domain_of': ['MeasuredVariable'],
          'equals_string': 'continuous'} })
     sampling_instrument_type: SamplingInstrumentType = Field(default=..., title="Sampling instrument type", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type', 'domain_of': ['MeasuredVariable']} })
-    sampling_instrument_type_custom: Optional[str] = Field(default=None, title="Sampling instrument type (custom)", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type_custom', 'domain_of': ['MeasuredVariable']} })
+    sampling_instrument_type_custom: Optional[str] = Field(default=None, title="Sampling instrument type (Custom)", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type_custom', 'domain_of': ['MeasuredVariable']} })
     qc_steps_taken: str = Field(default=..., title="QC steps taken", description="""Describe what QC steps have been taken to improve the quality of the data (e.g., DOI, software and settings used, outlier removal, etc.).
 If quality control procedures are described in a separate document uploaded with the data, provide the name of the document here.""", json_schema_extra = { "linkml_meta": {'alias': 'qc_steps_taken', 'domain_of': ['QCFields']} })
     uncertainty: str = Field(default=..., title="Uncertainty", description="""It is recommended to provide uncertainty for each data point in the data file. Else provide a single value representative of the dataset.
@@ -3015,7 +3015,7 @@ For more details, refer to Newton J.A., Feely R. A., Jewett E. B., Williamson P.
          'domain_of': ['MeasuredVariable'],
          'equals_string': 'discrete'} })
     sampling_instrument_type: SamplingInstrumentType = Field(default=..., title="Sampling instrument type", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type', 'domain_of': ['MeasuredVariable']} })
-    sampling_instrument_type_custom: Optional[str] = Field(default=None, title="Sampling instrument type (custom)", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type_custom', 'domain_of': ['MeasuredVariable']} })
+    sampling_instrument_type_custom: Optional[str] = Field(default=None, title="Sampling instrument type (Custom)", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type_custom', 'domain_of': ['MeasuredVariable']} })
     qc_steps_taken: str = Field(default=..., title="QC steps taken", description="""Describe what QC steps have been taken to improve the quality of the data (e.g., DOI, software and settings used, outlier removal, etc.).
 If quality control procedures are described in a separate document uploaded with the data, provide the name of the document here.""", json_schema_extra = { "linkml_meta": {'alias': 'qc_steps_taken', 'domain_of': ['QCFields']} })
     uncertainty: str = Field(default=..., title="Uncertainty", description="""It is recommended to provide uncertainty for each data point in the data file. Else provide a single value representative of the dataset.
@@ -3068,7 +3068,7 @@ class ContinuousSedimentVariable(ContinuousMeasuredVariable, MeasuredSedimentFie
          'domain_of': ['MeasuredVariable'],
          'equals_string': 'continuous'} })
     sampling_instrument_type: SamplingInstrumentType = Field(default=..., title="Sampling instrument type", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type', 'domain_of': ['MeasuredVariable']} })
-    sampling_instrument_type_custom: Optional[str] = Field(default=None, title="Sampling instrument type (custom)", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type_custom', 'domain_of': ['MeasuredVariable']} })
+    sampling_instrument_type_custom: Optional[str] = Field(default=None, title="Sampling instrument type (Custom)", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type_custom', 'domain_of': ['MeasuredVariable']} })
     qc_steps_taken: str = Field(default=..., title="QC steps taken", description="""Describe what QC steps have been taken to improve the quality of the data (e.g., DOI, software and settings used, outlier removal, etc.).
 If quality control procedures are described in a separate document uploaded with the data, provide the name of the document here.""", json_schema_extra = { "linkml_meta": {'alias': 'qc_steps_taken', 'domain_of': ['QCFields']} })
     uncertainty: str = Field(default=..., title="Uncertainty", description="""It is recommended to provide uncertainty for each data point in the data file. Else provide a single value representative of the dataset.
@@ -3119,7 +3119,7 @@ class DiscreteSedimentVariable(DiscreteMeasuredVariable, MeasuredSedimentFields)
          'domain_of': ['MeasuredVariable'],
          'equals_string': 'discrete'} })
     sampling_instrument_type: SamplingInstrumentType = Field(default=..., title="Sampling instrument type", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type', 'domain_of': ['MeasuredVariable']} })
-    sampling_instrument_type_custom: Optional[str] = Field(default=None, title="Sampling instrument type (custom)", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type_custom', 'domain_of': ['MeasuredVariable']} })
+    sampling_instrument_type_custom: Optional[str] = Field(default=None, title="Sampling instrument type (Custom)", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type_custom', 'domain_of': ['MeasuredVariable']} })
     qc_steps_taken: str = Field(default=..., title="QC steps taken", description="""Describe what QC steps have been taken to improve the quality of the data (e.g., DOI, software and settings used, outlier removal, etc.).
 If quality control procedures are described in a separate document uploaded with the data, provide the name of the document here.""", json_schema_extra = { "linkml_meta": {'alias': 'qc_steps_taken', 'domain_of': ['QCFields']} })
     uncertainty: str = Field(default=..., title="Uncertainty", description="""It is recommended to provide uncertainty for each data point in the data file. Else provide a single value representative of the dataset.
@@ -3186,7 +3186,7 @@ For more details, refer to Newton J.A., Feely R. A., Jewett E. B., Williamson P.
          'domain_of': ['MeasuredVariable'],
          'equals_string': 'discrete'} })
     sampling_instrument_type: SamplingInstrumentType = Field(default=..., title="Sampling instrument type", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type', 'domain_of': ['MeasuredVariable']} })
-    sampling_instrument_type_custom: Optional[str] = Field(default=None, title="Sampling instrument type (custom)", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type_custom', 'domain_of': ['MeasuredVariable']} })
+    sampling_instrument_type_custom: Optional[str] = Field(default=None, title="Sampling instrument type (Custom)", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type_custom', 'domain_of': ['MeasuredVariable']} })
     qc_steps_taken: str = Field(default=..., title="QC steps taken", description="""Describe what QC steps have been taken to improve the quality of the data (e.g., DOI, software and settings used, outlier removal, etc.).
 If quality control procedures are described in a separate document uploaded with the data, provide the name of the document here.""", json_schema_extra = { "linkml_meta": {'alias': 'qc_steps_taken', 'domain_of': ['QCFields']} })
     uncertainty: str = Field(default=..., title="Uncertainty", description="""It is recommended to provide uncertainty for each data point in the data file. Else provide a single value representative of the dataset.
@@ -3263,7 +3263,7 @@ For more details, refer to Newton J.A., Feely R. A., Jewett E. B., Williamson P.
          'domain_of': ['MeasuredVariable'],
          'equals_string': 'continuous'} })
     sampling_instrument_type: SamplingInstrumentType = Field(default=..., title="Sampling instrument type", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type', 'domain_of': ['MeasuredVariable']} })
-    sampling_instrument_type_custom: Optional[str] = Field(default=None, title="Sampling instrument type (custom)", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type_custom', 'domain_of': ['MeasuredVariable']} })
+    sampling_instrument_type_custom: Optional[str] = Field(default=None, title="Sampling instrument type (Custom)", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type_custom', 'domain_of': ['MeasuredVariable']} })
     qc_steps_taken: str = Field(default=..., title="QC steps taken", description="""Describe what QC steps have been taken to improve the quality of the data (e.g., DOI, software and settings used, outlier removal, etc.).
 If quality control procedures are described in a separate document uploaded with the data, provide the name of the document here.""", json_schema_extra = { "linkml_meta": {'alias': 'qc_steps_taken', 'domain_of': ['QCFields']} })
     uncertainty: str = Field(default=..., title="Uncertainty", description="""It is recommended to provide uncertainty for each data point in the data file. Else provide a single value representative of the dataset.
@@ -3309,7 +3309,7 @@ class HPLCVariable(DiscreteMeasuredVariable):
          'domain_of': ['MeasuredVariable'],
          'equals_string': 'discrete'} })
     sampling_instrument_type: SamplingInstrumentType = Field(default=..., title="Sampling instrument type", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type', 'domain_of': ['MeasuredVariable']} })
-    sampling_instrument_type_custom: Optional[str] = Field(default=None, title="Sampling instrument type (custom)", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type_custom', 'domain_of': ['MeasuredVariable']} })
+    sampling_instrument_type_custom: Optional[str] = Field(default=None, title="Sampling instrument type (Custom)", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type_custom', 'domain_of': ['MeasuredVariable']} })
     qc_steps_taken: str = Field(default=..., title="QC steps taken", description="""Describe what QC steps have been taken to improve the quality of the data (e.g., DOI, software and settings used, outlier removal, etc.).
 If quality control procedures are described in a separate document uploaded with the data, provide the name of the document here.""", json_schema_extra = { "linkml_meta": {'alias': 'qc_steps_taken', 'domain_of': ['QCFields']} })
     uncertainty: str = Field(default=..., title="Uncertainty", description="""It is recommended to provide uncertainty for each data point in the data file. Else provide a single value representative of the dataset.
@@ -3350,7 +3350,7 @@ class DiscretePhysiologicalVariable(DiscreteMeasuredVariable, MeasuredPhysiologi
          'domain_of': ['MeasuredPhysiologicalFields']} })
     taxonomic_code_system: Optional[TaxonomicCodeSystem] = Field(default=None, title="Taxonomic Code System", description="""Which taxonomic code system the identification code refers to.""", json_schema_extra = { "linkml_meta": {'alias': 'taxonomic_code_system', 'domain_of': ['MeasuredPhysiologicalFields']} })
     life_stage: Optional[LifeStage] = Field(default=None, title="Life Stage", description="""Life stage of the organism at time of measurement.""", json_schema_extra = { "linkml_meta": {'alias': 'life_stage', 'domain_of': ['MeasuredPhysiologicalFields']} })
-    life_stage_custom: Optional[str] = Field(default=None, title="Life Stage (custom)", description="""Custom life stage description when \"other\" is selected.""", json_schema_extra = { "linkml_meta": {'alias': 'life_stage_custom', 'domain_of': ['MeasuredPhysiologicalFields']} })
+    life_stage_custom: Optional[str] = Field(default=None, title="Life Stage (Custom)", description="""Custom life stage description when \"other\" is selected.""", json_schema_extra = { "linkml_meta": {'alias': 'life_stage_custom', 'domain_of': ['MeasuredPhysiologicalFields']} })
     analyzing_instrument: AnalyzingInstrument = Field(default=..., title="Analyzing instrument", description="""Instrument used to analyze the water samples or measure the water body continuously. Instrument includes calibration information.""", json_schema_extra = { "linkml_meta": {'alias': 'analyzing_instrument', 'domain_of': ['MeasuredVariable']} })
     sampling_method: str = Field(default=..., title="Sampling Method", description="""Method used to collect samples.""", json_schema_extra = { "linkml_meta": {'alias': 'sampling_method', 'domain_of': ['MeasuredVariable']} })
     field_replicate_information: Optional[str] = Field(default=None, title="Field replicate information", description="""Repetition of sample collection and measurement, e.g., triplicate samples.""", json_schema_extra = { "linkml_meta": {'alias': 'field_replicate_information', 'domain_of': ['MeasuredVariable']} })
@@ -3360,7 +3360,7 @@ class DiscretePhysiologicalVariable(DiscreteMeasuredVariable, MeasuredPhysiologi
          'domain_of': ['MeasuredVariable'],
          'equals_string': 'discrete'} })
     sampling_instrument_type: SamplingInstrumentType = Field(default=..., title="Sampling instrument type", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type', 'domain_of': ['MeasuredVariable']} })
-    sampling_instrument_type_custom: Optional[str] = Field(default=None, title="Sampling instrument type (custom)", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type_custom', 'domain_of': ['MeasuredVariable']} })
+    sampling_instrument_type_custom: Optional[str] = Field(default=None, title="Sampling instrument type (Custom)", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type_custom', 'domain_of': ['MeasuredVariable']} })
     qc_steps_taken: str = Field(default=..., title="QC steps taken", description="""Describe what QC steps have been taken to improve the quality of the data (e.g., DOI, software and settings used, outlier removal, etc.).
 If quality control procedures are described in a separate document uploaded with the data, provide the name of the document here.""", json_schema_extra = { "linkml_meta": {'alias': 'qc_steps_taken', 'domain_of': ['QCFields']} })
     uncertainty: str = Field(default=..., title="Uncertainty", description="""It is recommended to provide uncertainty for each data point in the data file. Else provide a single value representative of the dataset.
@@ -3403,7 +3403,7 @@ class ContinuousPhysiologicalVariable(ContinuousMeasuredVariable, MeasuredPhysio
          'domain_of': ['MeasuredPhysiologicalFields']} })
     taxonomic_code_system: Optional[TaxonomicCodeSystem] = Field(default=None, title="Taxonomic Code System", description="""Which taxonomic code system the identification code refers to.""", json_schema_extra = { "linkml_meta": {'alias': 'taxonomic_code_system', 'domain_of': ['MeasuredPhysiologicalFields']} })
     life_stage: Optional[LifeStage] = Field(default=None, title="Life Stage", description="""Life stage of the organism at time of measurement.""", json_schema_extra = { "linkml_meta": {'alias': 'life_stage', 'domain_of': ['MeasuredPhysiologicalFields']} })
-    life_stage_custom: Optional[str] = Field(default=None, title="Life Stage (custom)", description="""Custom life stage description when \"other\" is selected.""", json_schema_extra = { "linkml_meta": {'alias': 'life_stage_custom', 'domain_of': ['MeasuredPhysiologicalFields']} })
+    life_stage_custom: Optional[str] = Field(default=None, title="Life Stage (Custom)", description="""Custom life stage description when \"other\" is selected.""", json_schema_extra = { "linkml_meta": {'alias': 'life_stage_custom', 'domain_of': ['MeasuredPhysiologicalFields']} })
     raw_data_calculation_method: str = Field(default=..., title="Method to calculate reported values from raw data", description="""The method used to calculate reported values from raw sensor data.""", json_schema_extra = { "linkml_meta": {'alias': 'raw_data_calculation_method',
          'domain_of': ['ContinuousMeasuredVariable']} })
     calculation_software_version: Optional[str] = Field(default=None, title="Software version for the calculation", description="""Version of the software used to calculate reported values from raw values.""", json_schema_extra = { "linkml_meta": {'alias': 'calculation_software_version',
@@ -3417,7 +3417,7 @@ class ContinuousPhysiologicalVariable(ContinuousMeasuredVariable, MeasuredPhysio
          'domain_of': ['MeasuredVariable'],
          'equals_string': 'continuous'} })
     sampling_instrument_type: SamplingInstrumentType = Field(default=..., title="Sampling instrument type", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type', 'domain_of': ['MeasuredVariable']} })
-    sampling_instrument_type_custom: Optional[str] = Field(default=None, title="Sampling instrument type (custom)", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type_custom', 'domain_of': ['MeasuredVariable']} })
+    sampling_instrument_type_custom: Optional[str] = Field(default=None, title="Sampling instrument type (Custom)", json_schema_extra = { "linkml_meta": {'alias': 'sampling_instrument_type_custom', 'domain_of': ['MeasuredVariable']} })
     qc_steps_taken: str = Field(default=..., title="QC steps taken", description="""Describe what QC steps have been taken to improve the quality of the data (e.g., DOI, software and settings used, outlier removal, etc.).
 If quality control procedures are described in a separate document uploaded with the data, provide the name of the document here.""", json_schema_extra = { "linkml_meta": {'alias': 'qc_steps_taken', 'domain_of': ['QCFields']} })
     uncertainty: str = Field(default=..., title="Uncertainty", description="""It is recommended to provide uncertainty for each data point in the data file. Else provide a single value representative of the dataset.
@@ -3987,7 +3987,7 @@ Associated links to data, DOIs, or publications can be noted here, but should be
                        'ModelComponent'],
          'slot_uri': 'schema:description'} })
     model_component_type: ModelComponentType = Field(default=..., title="Model Component Type", description="""The type of model component (physics, BGC/ecosystem, or other).""", json_schema_extra = { "linkml_meta": {'alias': 'model_component_type', 'domain_of': ['ModelComponent']} })
-    model_component_type_custom: Optional[str] = Field(default=None, title="Model Component Type (custom)", json_schema_extra = { "linkml_meta": {'alias': 'model_component_type_custom', 'domain_of': ['ModelComponent']} })
+    model_component_type_custom: Optional[str] = Field(default=None, title="Model Component Type (Custom)", json_schema_extra = { "linkml_meta": {'alias': 'model_component_type_custom', 'domain_of': ['ModelComponent']} })
     name: str = Field(default=..., title="Component Name", description="""Name of the model component (e.g., ROMS, MARBL, Oceananigans).""", json_schema_extra = { "linkml_meta": {'alias': 'name',
          'domain_of': ['Organization',
                        'Project',
