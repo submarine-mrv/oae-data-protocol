@@ -272,8 +272,8 @@ enums:
         broad_mappings:
           - NVS_L05:30/
         description: >-
-          A device that collects an in-situ discrete water sample from any depth and returns it to the surface without
-          contamination by the waters through which it passes, such as a water bottle.
+          A Niskin bottle is a type of sampling device used in oceanography to collect water samples at different
+          depths. It is named after the inventor, Shale Niskin, who developed the device in the 1960s.
       flow_through_system:
         meaning: NVS_L05:31/
         description: >-
@@ -469,8 +469,8 @@ enums:
         broad_mappings:
           - NVS_L05:102/
         description: >-
-          Instrument that makes routine meteorological measurements on the atmosphere, typically air pressure,
-          temperature and humidity
+          A barometric pressure sensor is a device that measures atmospheric pressure, which is the pressure exerted
+          by the weight of the Earth's atmosphere.
       microscopes:
         meaning: NVS_L05:LAB05/
         description: >-

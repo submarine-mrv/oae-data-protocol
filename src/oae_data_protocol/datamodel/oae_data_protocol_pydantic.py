@@ -675,7 +675,7 @@ class PHCalibrationStandard(str, Enum):
 class SamplingInstrumentType(str, Enum):
     # A CTD rosette consists of a metal frame that houses a collection of sensors and water sampling bottles (e.g., Niskin)
     ctd_rosette = "ctd_rosette"
-    # A device that collects an in-situ discrete water sample from any depth and returns it to the surface without contamination by the waters through which it passes, such as a water bottle.
+    # A Niskin bottle is a type of sampling device used in oceanography to collect water samples at different depths. It is named after the inventor, Shale Niskin, who developed the device in the 1960s.
     niskin_bottle = "niskin_bottle"
     # A device that continuously supplies a flow of water either to an analytical instrument, over a sensor or from which samples may be drawn.
     flow_through_system = "flow_through_system"
@@ -749,7 +749,7 @@ class AnalyzingInstrumentType(str, Enum):
     mass_spectrometers = "mass_spectrometers"
     # Instruments that measure isotopic ratios using an electron ionisation source. Atoms in purified samples are ionised using a beam of electrons under vacuum. Subsequently, ions are focused into a beam by an electromagnet and then separated into individual beams based on their mass/charge ratio
     isotope_ratio_mass_spectrometers = "isotope_ratio_mass_spectrometers"
-    # Instrument that makes routine meteorological measurements on the atmosphere, typically air pressure, temperature and humidity
+    # A barometric pressure sensor is a device that measures atmospheric pressure, which is the pressure exerted by the weight of the Earth's atmosphere.
     barometric_pressure_sensor = "barometric_pressure_sensor"
     # Instruments that generate enlarged images of samples using the phenomena of reflection and absorption of visible light. Includes conventional and inverted instruments
     microscopes = "microscopes"
