@@ -280,6 +280,8 @@ enums:
           A device that continuously supplies a flow of water either to an analytical instrument, over a sensor or from
           which samples may be drawn.
       flask_for_discrete_co2_measurement:
+        broad_mappings:
+          - NVS_L05:30/
         description: >-
           Such flasks are typically made of glass and have a capacity of around one liter. Seawater
           samples are collected from a specific depth using a Niskin bottle or other sampling device
@@ -332,12 +334,16 @@ enums:
           Instruments that measure the salinity of a collected water sample based on its electrical conductivity or
           optical properties.
       dic_analyzers_based_on_coulometers:
+        broad_mappings:
+          - NVS_L05:86/
         description: >-
           DIC coulometers are widely used in oceanographic research to measure the concentration of dissolved inorganic
           carbon in seawater samples. They are often coupled with computer-controlled automated dynamic headspace
           analyzers that extracts total carbon dioxide from seawater using Single-Operator Multiparameter Metabolic
           Analyzers (SOMMAs).
       dic_analyzers_based_on_co2_gas_detectors:
+        broad_mappings:
+          - NVS_L05:86/
         description: >-
           DIC analyzers based on a CO2 gas detector including Non-dispersive infrared absorption (NDIR)
           (e.g., Licor LI-850), Cavity Enhanced Absorption Spectroscopy (e.g., Licor's LI-7815), and
@@ -385,6 +391,8 @@ enums:
           Instruments measuring the relative absorption of electromagnetic radiation of different wavelengths in the
           near infra-red, visible and ultraviolet wavebands by samples.
       handheld_ph_spectrophotometer:
+        broad_mappings:
+          - NVS_L05:LAB20/
         description: >-
           One example of a handheld pH spectrophotometer is the "pHyter". Refer to Pardis et al.
           (2022) for more details.
@@ -492,7 +500,7 @@ enums:
           Environmental DNA (eDNA) samplers: used to collect and analyze genetic material shed by marine organisms,
           which can provide information about their distribution, abundance, and diversity.
       gas_analyzer:
-        # TODO: Add description and URI (in meaning metaslot)
         description: >-
-          TBD
+          An instrument that measures the concentration of a gas, such as CO2, in a gas stream, for example a
+          non-dispersive infrared (NDIR) analyzer measuring air equilibrated with seawater.
       other:
