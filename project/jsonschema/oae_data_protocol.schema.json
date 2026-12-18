@@ -2151,6 +2151,7 @@
                 },
                 "data_access_link": {
                     "description": "URL to access this dataset, if it is already archived or published elsewhere. DOIs are preferred if available (e.g., https://doi.org/10.25921/xxxx-xxx). Required for open access, optional otherwise.",
+                    "format": "uri",
                     "pattern": "^https?://.+",
                     "title": "Data Access Link",
                     "type": "string"
@@ -2201,6 +2202,7 @@
                 },
                 "license": {
                     "description": "Link a Dataset to its license to document legal constraints by adding a schema:license property. The guide recommends providing a URL that unambiguously identifies a specific version of the license used, but for many licenses it is hard to determine what that URL should be. Thus, we recommend that the license URL be drawn from the [SPDX license list](https://spdx.org/licenses/), which provides a curated list of licenses and their properties that is well maintained. For each SPDX entry, SPDX provides a canonical URL for the license (e.g., http://spdx.org/licenses/CC0-1.0), a unique licenseId (e.g., CC0-1.0), and other metadata about the license.",
+                    "format": "uri",
                     "title": "License",
                     "type": "string"
                 },
@@ -3587,6 +3589,52 @@
             "title": "DosingDeliveryType",
             "type": "string"
         },
+        "DosingDetails": {
+            "additionalProperties": false,
+            "description": "An abstract class (used as a mixin, not implemented directly) for detailing the required fields that are specific to an Experiment with active dosing (e.g. type \"Tracer\", \"Intervention\", or \"InterventionWithDosing\")",
+            "properties": {
+                "dosing_delivery_type": {
+                    "$ref": "#/$defs/DosingDeliveryType",
+                    "description": "Type of dosing delivery method. See Controlled Vocabularies for definitions.",
+                    "title": "Dosing Delivery Type"
+                },
+                "dosing_depth": {
+                    "description": "Depth in meters. If this is variable, please include the schedule of depth changes and depths, or as a vector in meters with the data.",
+                    "title": "Dosing Depth",
+                    "type": "string"
+                },
+                "dosing_description": {
+                    "description": "Please be descriptive. Information about the dosing mechanism must be included (outflow from pipe, diffuser, doser, manual placement)\nE.g., outflow from existing facility pipe directly to ocean, manual riverine introduction, coastal distribution at three separate 30 meter long sections, pier-based diffuser to intercoastal bay, distributed from stationary barge 10 miles offshore.",
+                    "title": "Dosing Description",
+                    "type": "string"
+                },
+                "dosing_dispersal_hydrologic_location": {
+                    "$ref": "#/$defs/HydrologicLocation",
+                    "description": "Descriptive dosing location",
+                    "title": "Dosing Dispersal Hydrologic Location"
+                },
+                "dosing_location": {
+                    "$ref": "#/$defs/DosingLocation",
+                    "description": "Provide latitude and longitude in decimal degrees. Depending on your method of dispersal, this information may be provided as a point source, vector, or bounding box. If provided as a vector, the latitude and longitude values should be included in the dosing data file.",
+                    "title": "Dosing Location"
+                },
+                "dosing_regimen": {
+                    "description": "A human readable summary description of the dosing regimen / frequency. Exact details must be provided in the corresponding dosing file with exact timestamps for dosing on/off schedule.",
+                    "title": "Dosing Regimen",
+                    "type": "string"
+                }
+            },
+            "required": [
+                "dosing_delivery_type",
+                "dosing_location",
+                "dosing_dispersal_hydrologic_location",
+                "dosing_depth",
+                "dosing_regimen",
+                "dosing_description"
+            ],
+            "title": "DosingDetails",
+            "type": "object"
+        },
         "DosingLocation": {
             "additionalProperties": false,
             "description": "A specific location of dosing for an OAE intervention and/or tracer study. Can be a point, line, or bounding box",
@@ -3778,10 +3826,7 @@
                         "$ref": "#/$defs/PublicComment"
                     },
                     "title": "Public Comments",
-                    "type": [
-                        "array",
-                        "null"
-                    ]
+                    "type": "array"
                 },
                 "spatial_coverage": {
                     "$ref": "#/$defs/SpatialCoverage",
@@ -3838,13 +3883,11 @@
                 "related_links": {
                     "description": "Links to websites or documents related to the external research project.",
                     "items": {
+                        "format": "uri",
                         "type": "string"
                     },
                     "title": "Related Links",
-                    "type": [
-                        "array",
-                        "null"
-                    ]
+                    "type": "array"
                 },
                 "spatial_coverage": {
                     "$ref": "#/$defs/SpatialCoverage",
@@ -3944,10 +3987,7 @@
                         "type": "string"
                     },
                     "title": "Calibration Files (required if providing sensor data)",
-                    "type": [
-                        "array",
-                        "null"
-                    ]
+                    "type": "array"
                 },
                 "data_access_date": {
                     "description": "The date by when this dataset will be openly available on a public repository. Only used when data_accessibility is scheduled_access; leave empty otherwise.",
@@ -3957,6 +3997,7 @@
                 },
                 "data_access_link": {
                     "description": "URL to access this dataset, if it is already archived or published elsewhere. DOIs are preferred if available (e.g., https://doi.org/10.25921/xxxx-xxx). Required for open access, optional otherwise.",
+                    "format": "uri",
                     "pattern": "^https?://.+",
                     "title": "Data Access Link",
                     "type": "string"
@@ -4012,6 +4053,7 @@
                 },
                 "license": {
                     "description": "Link a Dataset to its license to document legal constraints by adding a schema:license property. The guide recommends providing a URL that unambiguously identifies a specific version of the license used, but for many licenses it is hard to determine what that URL should be. Thus, we recommend that the license URL be drawn from the [SPDX license list](https://spdx.org/licenses/), which provides a curated list of licenses and their properties that is well maintained. For each SPDX entry, SPDX provides a canonical URL for the license (e.g., http://spdx.org/licenses/CC0-1.0), a unique licenseId (e.g., CC0-1.0), and other metadata about the license.",
+                    "format": "uri",
                     "title": "License",
                     "type": "string"
                 },
@@ -4102,10 +4144,7 @@
                         ]
                     },
                     "title": "Variables",
-                    "type": [
-                        "array",
-                        "null"
-                    ]
+                    "type": "array"
                 }
             },
             "required": [
@@ -4122,6 +4161,51 @@
                 "data_accessibility"
             ],
             "title": "FieldDataset",
+            "type": "object"
+        },
+        "FieldVariable": {
+            "additionalProperties": false,
+            "description": "Abstract root for every variable that can appear in a FieldDataset \u2014 measured, calculated or contextual. Exists so FieldDataset.variables can range over exactly these classes: ranging over Variable would also admit ModelOutputVariable, which belongs only to a ModelOutputDataset.",
+            "properties": {
+                "dataset_variable_name": {
+                    "description": "The name for the variable as it is identified in the dataset data file. This could be the column header in a CSV or the variable name in a NetCDF file. Standard common recommended column header names can be found in protocol documentation [here](https://www.carbontosea.org/oae-data-protocol/1-0-0/#column-header-name).",
+                    "title": "Dataset variable name",
+                    "type": "string"
+                },
+                "long_name": {
+                    "description": "Full descriptive name of the variable.",
+                    "title": "Variable full name",
+                    "type": "string"
+                },
+                "schema_class": {
+                    "description": "The schema class name for this variable (e.g., \"DiscretePHVariable\"). Auto-populated by the metadata builder.",
+                    "enum": [
+                        "FieldVariable"
+                    ],
+                    "type": "string"
+                },
+                "standard_identifier": {
+                    "$ref": "#/$defs/VocabularyItemReference",
+                    "description": "A term from a community vocabulary that identifies this variable. CF standard names (NERC P07) are recommended."
+                },
+                "units": {
+                    "description": "Unit of measurement for this variable.",
+                    "title": "Unit",
+                    "type": "string"
+                },
+                "variable_type": {
+                    "$ref": "#/$defs/VariableType",
+                    "description": "High-level classification of the variable. Determines which standard identifiers are available and, combined with genesis and sampling, which schema class to use.",
+                    "title": "Variable Type"
+                }
+            },
+            "required": [
+                "variable_type",
+                "schema_class",
+                "dataset_variable_name",
+                "long_name"
+            ],
+            "title": "FieldVariable",
             "type": "object"
         },
         "GenericSensor": {
@@ -4496,10 +4580,7 @@
                         "$ref": "#/$defs/NamedLink"
                     },
                     "title": "Meteorological and Tidal Data",
-                    "type": [
-                        "array",
-                        "null"
-                    ]
+                    "type": "array"
                 },
                 "name": {
                     "description": "Common name for experiment.",
@@ -4512,10 +4593,7 @@
                         "$ref": "#/$defs/Permit"
                     },
                     "title": "Permits",
-                    "type": [
-                        "array",
-                        "null"
-                    ]
+                    "type": "array"
                 },
                 "project_id": {
                     "description": "The project to which the submitted data belong. A unique project identifier that can be used to link project data across data submissions, and link baseline data to intervention data, for example.\nIf no Project ID has been assigned, one may be generated by combining: lead organizer surname and first initial or company, a unique date, and location.\nAny method that creates a unique ID that will link all project data is acceptable.\nLetters, numbers, hyphens (`-`) and underscores (`_`) only, starting with a letter or number, up to 64 characters.",
@@ -4529,10 +4607,7 @@
                         "$ref": "#/$defs/PublicComment"
                     },
                     "title": "Public Comments",
-                    "type": [
-                        "array",
-                        "null"
-                    ]
+                    "type": "array"
                 },
                 "spatial_coverage": {
                     "$ref": "#/$defs/SpatialCoverage",
@@ -4562,6 +4637,81 @@
                 "start_datetime"
             ],
             "title": "InSituExperiment",
+            "type": "object"
+        },
+        "InSituVariable": {
+            "additionalProperties": false,
+            "description": "Base class for project-acquired variables (measured or calculated in-situ). Reference: OAPMetadata XSD variables.xsd - insitu_variable",
+            "properties": {
+                "dataset_variable_name": {
+                    "description": "The name for the variable as it is identified in the dataset data file. This could be the column header in a CSV or the variable name in a NetCDF file. Standard common recommended column header names can be found in protocol documentation [here](https://www.carbontosea.org/oae-data-protocol/1-0-0/#column-header-name).",
+                    "title": "Dataset variable name",
+                    "type": "string"
+                },
+                "dataset_variable_name_qc_flag": {
+                    "description": "If applicable, the column header name used for the quality control flag corresponding to this variable.",
+                    "title": "Dataset variable name (Quality Flag)",
+                    "type": "string"
+                },
+                "dataset_variable_name_raw": {
+                    "description": "If applicable, the column header name used for the raw data corresponding to this variable.",
+                    "title": "Dataset variable name (raw)",
+                    "type": "string"
+                },
+                "genesis": {
+                    "$ref": "#/$defs/GenesisType"
+                },
+                "long_name": {
+                    "description": "Full descriptive name of the variable.",
+                    "title": "Variable full name",
+                    "type": "string"
+                },
+                "measurement_researcher": {
+                    "$ref": "#/$defs/Person",
+                    "description": "The name of the PI whose research team measured or derived this parameter.",
+                    "title": "Researcher who measured the variable"
+                },
+                "method_reference": {
+                    "description": "Citation for the method used.",
+                    "title": "Method Reference",
+                    "type": "string"
+                },
+                "other_detailed_information": {
+                    "description": "Any additional information about this variable.",
+                    "title": "Other Detailed Information",
+                    "type": "string"
+                },
+                "schema_class": {
+                    "description": "The schema class name for this variable (e.g., \"DiscretePHVariable\"). Auto-populated by the metadata builder.",
+                    "enum": [
+                        "InSituVariable"
+                    ],
+                    "type": "string"
+                },
+                "standard_identifier": {
+                    "$ref": "#/$defs/VocabularyItemReference",
+                    "description": "A term from a community vocabulary that identifies this variable. CF standard names (NERC P07) are recommended."
+                },
+                "units": {
+                    "description": "Unit of measurement for this variable.",
+                    "title": "Unit",
+                    "type": "string"
+                },
+                "variable_type": {
+                    "$ref": "#/$defs/VariableType",
+                    "description": "High-level classification of the variable. Determines which standard identifiers are available and, combined with genesis and sampling, which schema class to use.",
+                    "title": "Variable Type"
+                }
+            },
+            "required": [
+                "genesis",
+                "units",
+                "variable_type",
+                "schema_class",
+                "dataset_variable_name",
+                "long_name"
+            ],
+            "title": "InSituVariable",
             "type": "object"
         },
         "Intervention": {
@@ -4734,10 +4884,7 @@
                         "$ref": "#/$defs/NamedLink"
                     },
                     "title": "Meteorological and Tidal Data",
-                    "type": [
-                        "array",
-                        "null"
-                    ]
+                    "type": "array"
                 },
                 "name": {
                     "description": "Common name for experiment.",
@@ -4750,10 +4897,7 @@
                         "$ref": "#/$defs/Permit"
                     },
                     "title": "Permits",
-                    "type": [
-                        "array",
-                        "null"
-                    ]
+                    "type": "array"
                 },
                 "project_id": {
                     "description": "The project to which the submitted data belong. A unique project identifier that can be used to link project data across data submissions, and link baseline data to intervention data, for example.\nIf no Project ID has been assigned, one may be generated by combining: lead organizer surname and first initial or company, a unique date, and location.\nAny method that creates a unique ID that will link all project data is acceptable.\nLetters, numbers, hyphens (`-`) and underscores (`_`) only, starting with a letter or number, up to 64 characters.",
@@ -4767,10 +4911,7 @@
                         "$ref": "#/$defs/PublicComment"
                     },
                     "title": "Public Comments",
-                    "type": [
-                        "array",
-                        "null"
-                    ]
+                    "type": "array"
                 },
                 "spatial_coverage": {
                     "$ref": "#/$defs/SpatialCoverage",
@@ -4813,6 +4954,68 @@
                 "start_datetime"
             ],
             "title": "Intervention",
+            "type": "object"
+        },
+        "InterventionDetails": {
+            "additionalProperties": false,
+            "description": "An abstract class (used as a mixin, not implemented directly) for detailing the required fields that are specific to an Experiment with type \"Intervention\"",
+            "properties": {
+                "alkalinity_dosing_effluent_density": {
+                    "$ref": "#/$defs/DosingConcentration",
+                    "description": "Fixed density or provide link/source to effluent density data if applicable. Please include whether density is directly measured or a derived value. If this is a variable included with your data, please note so here as 'alkalinity dosing effluent density is provided as a variable' and use 'dosing_effluent_density' for your column header name.",
+                    "title": "Alkalinity Dosing Effluent Density"
+                },
+                "alkalinity_feedstock": {
+                    "$ref": "#/$defs/FeedstockType",
+                    "description": "Examples may include: olivine, potassium hydroxide, magnesium hydroxide, lime, portlandite, calcium carbonate, anorthite, dolomite, periclase, brucite, magnesite, forsterite, sodium hydroxide, natrite, nahcolite, akermanite, akermanite, alunoakermanite, etc.\nSee Controlled Vocabularies section for selected examples (this list is not exhaustive, you may need to include your unique feedstock).",
+                    "title": "Alkalinity Feedstock"
+                },
+                "alkalinity_feedstock_co2_removal_potential": {
+                    "description": "Maximum CO\u2082 removal potential of a feedstock material. We recommend using an adjusted version of the Steinour equation (Gunning et al., 2010), which uses bulk elemental oxide composition to estimate the maximum CO\u2082 removal potential of a feedstock material. The calculation output is in the form of kg of CO\u2082 per tonne of feedstock and represents the quantitative hypothetical potential of the material to capture CO\u2082 as bicarbonate or carbonate. See Isometric's CO2 removal potential module for details.",
+                    "title": "Alkalinity Feedstock CO\u2082 Removal Potential",
+                    "type": "number"
+                },
+                "alkalinity_feedstock_custom": {
+                    "description": "Custom description of alkalinity feedstock when using a feedstock type not listed in the controlled vocabulary.",
+                    "title": "Alkalinity Feedstock (Custom)",
+                    "type": "string"
+                },
+                "alkalinity_feedstock_description": {
+                    "description": "Information such as feedstock source, characteristics, impurities, dilution prior to dosing, and concentration. For feedstock other than NaOH: trace metal composition and particulate grain size. Any variable information must be provided in the dosing data file, in this case include the data file and column header names here provided as variables. See [Intervention Data](https://www.carbontosea.org/oae-data-protocol/1-0-0/#intervention-data) for details.",
+                    "title": "Alkalinity Feedstock Description",
+                    "type": "string"
+                },
+                "alkalinity_feedstock_form": {
+                    "$ref": "#/$defs/AlkalinityFeedstockForm",
+                    "description": "The phase upon delivery to the ocean. See Controlled Vocabularies section for definitions.",
+                    "title": "Alkalinity Feedstock Form"
+                },
+                "alkalinity_feedstock_processing": {
+                    "$ref": "#/$defs/AlkalinityFeedstockProcessing",
+                    "description": "Method(s) used to process the alkalinity feedstock. See Controlled Vocabularies section for definitions.",
+                    "title": "Alkalinity Feedstock Processing"
+                },
+                "alkalinity_feedstock_processing_custom": {
+                    "description": "Custom description of alkalinity feedstock processing method when 'other' is selected in alkalinity_feedstock_processing.",
+                    "title": "Alkalinity Feedstock Processing (Custom)",
+                    "type": "string"
+                },
+                "equilibration": {
+                    "$ref": "#/$defs/EquilibrationStatus",
+                    "description": "Whether the feedstock was pre-equilibrated or unequilibrated",
+                    "title": "Equilibration"
+                }
+            },
+            "required": [
+                "alkalinity_feedstock_processing",
+                "alkalinity_feedstock_form",
+                "alkalinity_feedstock",
+                "alkalinity_feedstock_co2_removal_potential",
+                "alkalinity_feedstock_description",
+                "equilibration",
+                "alkalinity_dosing_effluent_density"
+            ],
+            "title": "InterventionDetails",
             "type": "object"
         },
         "InterventionWithTracer": {
@@ -5005,10 +5208,7 @@
                         "$ref": "#/$defs/NamedLink"
                     },
                     "title": "Meteorological and Tidal Data",
-                    "type": [
-                        "array",
-                        "null"
-                    ]
+                    "type": "array"
                 },
                 "name": {
                     "description": "Common name for experiment.",
@@ -5021,10 +5221,7 @@
                         "$ref": "#/$defs/Permit"
                     },
                     "title": "Permits",
-                    "type": [
-                        "array",
-                        "null"
-                    ]
+                    "type": "array"
                 },
                 "project_id": {
                     "description": "The project to which the submitted data belong. A unique project identifier that can be used to link project data across data submissions, and link baseline data to intervention data, for example.\nIf no Project ID has been assigned, one may be generated by combining: lead organizer surname and first initial or company, a unique date, and location.\nAny method that creates a unique ID that will link all project data is acceptable.\nLetters, numbers, hyphens (`-`) and underscores (`_`) only, starting with a letter or number, up to 64 characters.",
@@ -5038,10 +5235,7 @@
                         "$ref": "#/$defs/PublicComment"
                     },
                     "title": "Public Comments",
-                    "type": [
-                        "array",
-                        "null"
-                    ]
+                    "type": "array"
                 },
                 "spatial_coverage": {
                     "$ref": "#/$defs/SpatialCoverage",
@@ -5182,6 +5376,307 @@
             "title": "MassConcentrationUnit",
             "type": "string"
         },
+        "MeasuredCO2Fields": {
+            "additionalProperties": false,
+            "description": "Fields applied to all measured CO2 variable types (discrete and continuous)",
+            "properties": {
+                "appropriate_use_quality": {
+                    "$ref": "#/$defs/AppropriateUseQuality",
+                    "description": "Climate quality is defined as measurements of quality sufficient to assess long term trends with a defined level of confidence. Weather quality is defined as measurements of quality sufficient to identify relative spatial patterns and short term variation.\nFor more details, refer to Newton J.A., Feely R. A., Jewett E. B., Williamson P. & Mathis J., 2015. Global Ocean Acidification Observing Network: Requirements and Governance Plan. Second Edition, GOA-ON, http://www.goa-on.org/docs/GOA-ON_plan_print.pdf.",
+                    "title": "Weather or climate quality"
+                },
+                "pco2_reported_temperature": {
+                    "description": "In Celsius. The input could be a constant temperature value, or something like, in-situ temperature, temperature of analysis, etc.",
+                    "title": "Temperature at which pCO2 was reported",
+                    "type": "string"
+                },
+                "temperature_correction_method": {
+                    "description": "How the temperature effect was corrected.",
+                    "title": "Temperature correction method",
+                    "type": "string"
+                },
+                "water_vapor_correction_method": {
+                    "description": "How the water vapor pressure inside the equilibrator was determined.",
+                    "title": "Water vapor correction method",
+                    "type": "string"
+                }
+            },
+            "required": [
+                "pco2_reported_temperature"
+            ],
+            "title": "MeasuredCO2Fields",
+            "type": "object"
+        },
+        "MeasuredDICFields": {
+            "additionalProperties": false,
+            "description": "Fields applied to all measured DIC variable types (discrete and continuous)",
+            "properties": {
+                "appropriate_use_quality": {
+                    "$ref": "#/$defs/AppropriateUseQuality",
+                    "description": "Climate quality is defined as measurements of quality sufficient to assess long term trends with a defined level of confidence. Weather quality is defined as measurements of quality sufficient to identify relative spatial patterns and short term variation.\nFor more details, refer to Newton J.A., Feely R. A., Jewett E. B., Williamson P. & Mathis J., 2015. Global Ocean Acidification Observing Network: Requirements and Governance Plan. Second Edition, GOA-ON, http://www.goa-on.org/docs/GOA-ON_plan_print.pdf.",
+                    "title": "Weather or climate quality"
+                },
+                "concentration_basis": {
+                    "$ref": "#/$defs/ConcentrationBasis",
+                    "description": "Whether measurements are expressed per unit volume or per unit mass (for DIC, TA, etc.)",
+                    "title": "Per-volume vs per-mass based units"
+                }
+            },
+            "required": [
+                "concentration_basis"
+            ],
+            "title": "MeasuredDICFields",
+            "type": "object"
+        },
+        "MeasuredPHFields": {
+            "additionalProperties": false,
+            "description": "Fields applied to all measured pH variable types (discrete and continuous)",
+            "properties": {
+                "appropriate_use_quality": {
+                    "$ref": "#/$defs/AppropriateUseQuality",
+                    "description": "Climate quality is defined as measurements of quality sufficient to assess long term trends with a defined level of confidence. Weather quality is defined as measurements of quality sufficient to identify relative spatial patterns and short term variation.\nFor more details, refer to Newton J.A., Feely R. A., Jewett E. B., Williamson P. & Mathis J., 2015. Global Ocean Acidification Observing Network: Requirements and Governance Plan. Second Edition, GOA-ON, http://www.goa-on.org/docs/GOA-ON_plan_print.pdf.",
+                    "title": "Weather or climate quality"
+                }
+            },
+            "title": "MeasuredPHFields",
+            "type": "object"
+        },
+        "MeasuredPhysiologicalFields": {
+            "additionalProperties": false,
+            "description": "Fields applied to all measured physiological variable types (discrete and continuous). Captures biological subject identification and experimental design information for organism response field studies.",
+            "properties": {
+                "biological_subject": {
+                    "description": "Taxonomy (species, genus, or community) being studied (e.g., Crassostrea gigas, coral reef community).",
+                    "title": "Biological Subject",
+                    "type": "string"
+                },
+                "life_stage": {
+                    "$ref": "#/$defs/LifeStage",
+                    "description": "Life stage of the organism at time of measurement.",
+                    "title": "Life Stage"
+                },
+                "life_stage_custom": {
+                    "description": "Custom life stage description when \"other\" is selected.",
+                    "title": "Life Stage (custom)",
+                    "type": "string"
+                },
+                "species_identification_code": {
+                    "description": "Species reference code from a taxonomic database (e.g., WoRMS AphiaID 140656, ITIS TSN 79861).",
+                    "title": "Species Identification Code",
+                    "type": "string"
+                },
+                "taxonomic_code_system": {
+                    "$ref": "#/$defs/TaxonomicCodeSystem",
+                    "description": "Which taxonomic code system the identification code refers to.",
+                    "title": "Taxonomic Code System"
+                }
+            },
+            "required": [
+                "biological_subject"
+            ],
+            "title": "MeasuredPhysiologicalFields",
+            "type": "object"
+        },
+        "MeasuredSedimentFields": {
+            "additionalProperties": false,
+            "description": "Fields applied to all measured sediment variable types (discrete and continuous)",
+            "properties": {
+                "sediment_sampling_depth": {
+                    "description": "Depth that sediment was collected below sediment surface. If provided as a variable (recommended), please list the column header name here.",
+                    "title": "Sediment Sampling Depth",
+                    "type": "string"
+                },
+                "sediment_sampling_water_depth": {
+                    "description": "Water depth where sediment was collected. If provided as a variable (recommended), please list the column header name here.",
+                    "title": "Sediment Sampling Water Depth",
+                    "type": "string"
+                },
+                "sediment_type": {
+                    "description": "e.g., mud, sand, etc.",
+                    "title": "Sediment Type",
+                    "type": "string"
+                }
+            },
+            "required": [
+                "sediment_type",
+                "sediment_sampling_depth",
+                "sediment_sampling_water_depth"
+            ],
+            "title": "MeasuredSedimentFields",
+            "type": "object"
+        },
+        "MeasuredTAFields": {
+            "additionalProperties": false,
+            "description": "Fields applied to all measured TA variable types (discrete and continuous)",
+            "properties": {
+                "appropriate_use_quality": {
+                    "$ref": "#/$defs/AppropriateUseQuality",
+                    "description": "Climate quality is defined as measurements of quality sufficient to assess long term trends with a defined level of confidence. Weather quality is defined as measurements of quality sufficient to identify relative spatial patterns and short term variation.\nFor more details, refer to Newton J.A., Feely R. A., Jewett E. B., Williamson P. & Mathis J., 2015. Global Ocean Acidification Observing Network: Requirements and Governance Plan. Second Edition, GOA-ON, http://www.goa-on.org/docs/GOA-ON_plan_print.pdf.",
+                    "title": "Weather or climate quality"
+                },
+                "concentration_basis": {
+                    "$ref": "#/$defs/ConcentrationBasis",
+                    "description": "Whether measurements are expressed per unit volume or per unit mass (for DIC, TA, etc.)",
+                    "title": "Per-volume vs per-mass based units"
+                }
+            },
+            "required": [
+                "concentration_basis"
+            ],
+            "title": "MeasuredTAFields",
+            "type": "object"
+        },
+        "MeasuredVariable": {
+            "additionalProperties": false,
+            "description": "Variable that is directly measured in-situ using instruments. Reference: OAPMetadata XSD variables.xsd - basic_measured_observation_base",
+            "properties": {
+                "analyzing_instrument": {
+                    "$ref": "#/$defs/AnalyzingInstrument",
+                    "description": "Instrument used to analyze the water samples or measure the water body continuously. Instrument includes calibration information.",
+                    "title": "Analyzing instrument"
+                },
+                "analyzing_method": {
+                    "description": "Additional information describing how the sample was analyzed. DOIs provided as applicable.",
+                    "title": "Analyzing Method",
+                    "type": "string"
+                },
+                "dataset_variable_name": {
+                    "description": "The name for the variable as it is identified in the dataset data file. This could be the column header in a CSV or the variable name in a NetCDF file. Standard common recommended column header names can be found in protocol documentation [here](https://www.carbontosea.org/oae-data-protocol/1-0-0/#column-header-name).",
+                    "title": "Dataset variable name",
+                    "type": "string"
+                },
+                "dataset_variable_name_qc_flag": {
+                    "description": "If applicable, the column header name used for the quality control flag corresponding to this variable.",
+                    "title": "Dataset variable name (Quality Flag)",
+                    "type": "string"
+                },
+                "dataset_variable_name_raw": {
+                    "description": "If applicable, the column header name used for the raw data corresponding to this variable.",
+                    "title": "Dataset variable name (raw)",
+                    "type": "string"
+                },
+                "field_replicate_information": {
+                    "description": "Repetition of sample collection and measurement, e.g., triplicate samples.",
+                    "title": "Field replicate information",
+                    "type": "string"
+                },
+                "genesis": {
+                    "const": "measured",
+                    "type": "string"
+                },
+                "long_name": {
+                    "description": "Full descriptive name of the variable.",
+                    "title": "Variable full name",
+                    "type": "string"
+                },
+                "measurement_researcher": {
+                    "$ref": "#/$defs/Person",
+                    "description": "The name of the PI whose research team measured or derived this parameter.",
+                    "title": "Researcher who measured the variable"
+                },
+                "method_reference": {
+                    "description": "Citation for the method used.",
+                    "title": "Method Reference",
+                    "type": "string"
+                },
+                "missing_value_indicators": {
+                    "description": "The indicator used to represent missing values in the data file, e.g., -999, NaN, etc.",
+                    "title": "Missing value indicators",
+                    "type": "string"
+                },
+                "observation_type": {
+                    "$ref": "#/$defs/ObservationType",
+                    "title": "Observation Type"
+                },
+                "other_detailed_information": {
+                    "description": "Any additional information about this variable.",
+                    "title": "Other Detailed Information",
+                    "type": "string"
+                },
+                "qc_researcher": {
+                    "description": "The name of the PI whose research team QCed this parameter.",
+                    "title": "Researcher who QCed this variable",
+                    "type": "string"
+                },
+                "qc_researcher_institution": {
+                    "description": "The institution of the PI whose research team QCed this parameter.",
+                    "title": "QC Researcher Institution",
+                    "type": "string"
+                },
+                "qc_steps_taken": {
+                    "description": "Describe what QC steps have been taken to improve the quality of the data (e.g., DOI, software and settings used, outlier removal, etc.).\nIf quality control procedures are described in a separate document uploaded with the data, provide the name of the document here.",
+                    "title": "QC steps taken",
+                    "type": "string"
+                },
+                "sampling": {
+                    "$ref": "#/$defs/SamplingType"
+                },
+                "sampling_instrument_type": {
+                    "$ref": "#/$defs/SamplingInstrumentType",
+                    "title": "Sampling instrument type"
+                },
+                "sampling_instrument_type_custom": {
+                    "title": "Sampling instrument type (custom)",
+                    "type": "string"
+                },
+                "sampling_method": {
+                    "description": "Method used to collect samples.",
+                    "title": "Sampling Method",
+                    "type": "string"
+                },
+                "schema_class": {
+                    "description": "The schema class name for this variable (e.g., \"DiscretePHVariable\"). Auto-populated by the metadata builder.",
+                    "enum": [
+                        "MeasuredVariable"
+                    ],
+                    "type": "string"
+                },
+                "standard_identifier": {
+                    "$ref": "#/$defs/VocabularyItemReference",
+                    "description": "A term from a community vocabulary that identifies this variable. CF standard names (NERC P07) are recommended."
+                },
+                "uncertainty": {
+                    "description": "It is recommended to provide uncertainty for each data point in the data file. Else provide a single value representative of the dataset.\nIf uncertainty is provided as a variable, please list the column header name here.",
+                    "title": "Uncertainty",
+                    "type": "string"
+                },
+                "uncertainty_definition": {
+                    "description": "A description of the uncertainties involved in this method.",
+                    "title": "How was the uncertainty defined",
+                    "type": "string"
+                },
+                "units": {
+                    "description": "Unit of measurement for this variable.",
+                    "title": "Unit",
+                    "type": "string"
+                },
+                "variable_type": {
+                    "$ref": "#/$defs/VariableType",
+                    "description": "High-level classification of the variable. Determines which standard identifiers are available and, combined with genesis and sampling, which schema class to use.",
+                    "title": "Variable Type"
+                }
+            },
+            "required": [
+                "analyzing_instrument",
+                "sampling_method",
+                "analyzing_method",
+                "observation_type",
+                "sampling",
+                "sampling_instrument_type",
+                "qc_steps_taken",
+                "uncertainty",
+                "uncertainty_definition",
+                "missing_value_indicators",
+                "genesis",
+                "units",
+                "variable_type",
+                "schema_class",
+                "dataset_variable_name",
+                "long_name"
+            ],
+            "title": "MeasuredVariable",
+            "type": "object"
+        },
         "Model": {
             "additionalProperties": false,
             "description": "A computational model experiment related to OAE.",
@@ -5225,10 +5720,7 @@
                         "$ref": "#/$defs/ModelGrid"
                     },
                     "title": "Grid Details",
-                    "type": [
-                        "array",
-                        "null"
-                    ]
+                    "type": "array"
                 },
                 "model_components": {
                     "description": "Components of the model (e.g., physics, biogeochemistry).",
@@ -5236,21 +5728,16 @@
                         "$ref": "#/$defs/ModelComponent"
                     },
                     "title": "Model Components",
-                    "type": [
-                        "array",
-                        "null"
-                    ]
+                    "type": "array"
                 },
                 "model_configuration": {
                     "description": "Links to model configuration files or documentation.",
                     "items": {
+                        "format": "uri",
                         "type": "string"
                     },
                     "title": "Model Configuration",
-                    "type": [
-                        "array",
-                        "null"
-                    ]
+                    "type": "array"
                 },
                 "name": {
                     "description": "Common name for experiment.",
@@ -5269,10 +5756,7 @@
                         "$ref": "#/$defs/PublicComment"
                     },
                     "title": "Public Comments",
-                    "type": [
-                        "array",
-                        "null"
-                    ]
+                    "type": "array"
                 },
                 "spatial_coverage": {
                     "$ref": "#/$defs/SpatialCoverage",
@@ -5325,6 +5809,7 @@
             "properties": {
                 "codebase": {
                     "description": "Link to model code repository.",
+                    "format": "uri",
                     "title": "Codebase",
                     "type": "string"
                 },
@@ -5350,13 +5835,11 @@
                 "references": {
                     "description": "Links or DOIs to any reference(s) relevant to the model components/development, specific model configuration, model validation etc.",
                     "items": {
+                        "format": "uri",
                         "type": "string"
                     },
                     "title": "References",
-                    "type": [
-                        "array",
-                        "null"
-                    ]
+                    "type": "array"
                 },
                 "version": {
                     "description": "Release version of the model component.",
@@ -5482,10 +5965,7 @@
                         "$ref": "#/$defs/NamedLink"
                     },
                     "title": "Atmospheric Forcing",
-                    "type": [
-                        "array",
-                        "null"
-                    ]
+                    "type": "array"
                 },
                 "bathymetry": {
                     "description": "Bathymetry data source(s).",
@@ -5493,10 +5973,7 @@
                         "$ref": "#/$defs/NamedLink"
                     },
                     "title": "Bathymetry",
-                    "type": [
-                        "array",
-                        "null"
-                    ]
+                    "type": "array"
                 },
                 "boundary_conditions": {
                     "description": "Boundary condition data source(s).",
@@ -5504,10 +5981,7 @@
                         "$ref": "#/$defs/NamedLink"
                     },
                     "title": "Boundary Conditions",
-                    "type": [
-                        "array",
-                        "null"
-                    ]
+                    "type": "array"
                 },
                 "initial_conditions": {
                     "description": "Initial condition data source(s).",
@@ -5515,10 +5989,7 @@
                         "$ref": "#/$defs/NamedLink"
                     },
                     "title": "Initial Conditions",
-                    "type": [
-                        "array",
-                        "null"
-                    ]
+                    "type": "array"
                 },
                 "processing_code": {
                     "description": "If applicable, link to any code for processing of raw forcing and input data listed in the fields above.",
@@ -5526,10 +5997,7 @@
                         "$ref": "#/$defs/NamedLink"
                     },
                     "title": "Processing code",
-                    "type": [
-                        "array",
-                        "null"
-                    ]
+                    "type": "array"
                 },
                 "processing_of_input_data": {
                     "description": "Narrative description of any processing applied to input data before use in the model.",
@@ -5542,10 +6010,7 @@
                         "$ref": "#/$defs/NamedLink"
                     },
                     "title": "River/Sediment Flux Details",
-                    "type": [
-                        "array",
-                        "null"
-                    ]
+                    "type": "array"
                 },
                 "tidal_forcing": {
                     "description": "Tidal forcing data source(s).",
@@ -5553,10 +6018,7 @@
                         "$ref": "#/$defs/NamedLink"
                     },
                     "title": "Tidal Forcing",
-                    "type": [
-                        "array",
-                        "null"
-                    ]
+                    "type": "array"
                 }
             },
             "title": "ModelInputDetails",
@@ -5568,7 +6030,10 @@
                 {
                     "if": {
                         "properties": {
-                            "simulation_type": {}
+                            "simulation_type": {
+                                "items": {},
+                                "type": "array"
+                            }
                         },
                         "required": [
                             "simulation_type"
@@ -5639,6 +6104,7 @@
                 },
                 "data_access_link": {
                     "description": "URL to access this dataset, if it is already archived or published elsewhere. DOIs are preferred if available (e.g., https://doi.org/10.25921/xxxx-xxx). Required for open access, optional otherwise.",
+                    "format": "uri",
                     "pattern": "^https?://.+",
                     "title": "Data Access Link",
                     "type": "string"
@@ -5700,6 +6166,7 @@
                 },
                 "license": {
                     "description": "Link a Dataset to its license to document legal constraints by adding a schema:license property. The guide recommends providing a URL that unambiguously identifies a specific version of the license used, but for many licenses it is hard to determine what that URL should be. Thus, we recommend that the license URL be drawn from the [SPDX license list](https://spdx.org/licenses/), which provides a curated list of licenses and their properties that is well maintained. For each SPDX entry, SPDX provides a canonical URL for the license (e.g., http://spdx.org/licenses/CC0-1.0), a unique licenseId (e.g., CC0-1.0), and other metadata about the license.",
+                    "format": "uri",
                     "title": "License",
                     "type": "string"
                 },
@@ -5745,10 +6212,7 @@
                         "$ref": "#/$defs/ModelOutputVariable"
                     },
                     "title": "Variables",
-                    "type": [
-                        "array",
-                        "null"
-                    ]
+                    "type": "array"
                 }
             },
             "required": [
@@ -5875,6 +6339,7 @@
                 },
                 "url": {
                     "description": "The URL of the linked resource.",
+                    "format": "uri",
                     "title": "URL",
                     "type": "string"
                 }
@@ -6405,10 +6870,7 @@
                         "$ref": "#/$defs/MonetaryGrant"
                     },
                     "title": "Funding Info",
-                    "type": [
-                        "array",
-                        "null"
-                    ]
+                    "type": "array"
                 },
                 "mcdr_pathway": {
                     "$ref": "#/$defs/MCDRPathway",
@@ -6431,10 +6893,7 @@
                         "$ref": "#/$defs/ExternalProject"
                     },
                     "title": "Previous or Ongoing Co-located Research",
-                    "type": [
-                        "array",
-                        "null"
-                    ]
+                    "type": "array"
                 },
                 "project_id": {
                     "description": "The project to which the submitted data belong. A unique project identifier that can be used to link project data across data submissions, and link baseline data to intervention data, for example.\nIf no Project ID has been assigned, one may be generated by combining: lead organizer surname and first initial or company, a unique date, and location.\nAny method that creates a unique ID that will link all project data is acceptable.\nLetters, numbers, hyphens (`-`) and underscores (`_`) only, starting with a letter or number, up to 64 characters.",
@@ -6456,10 +6915,7 @@
                         "$ref": "#/$defs/SeaNames"
                     },
                     "title": "Sea Names",
-                    "type": [
-                        "array",
-                        "null"
-                    ]
+                    "type": "array"
                 },
                 "social_context_site_description": {
                     "description": "Details may include:\n  - Commercial, recreational, ecological, and cultural uses of study site\n  - Industrial site history\n  - Demographics of site area\n  - Notable events that may impact local sentiment to mCDR (for example: site had significant toxic spill in past decade, local positive support for offshore wind farming, frequent HAB site) -Ecologically protected species, economically significant operations in the marine environment\n  - In study areas with nearby state or federal jurisdiction borders, potential conflicts with other countries or permits from foreign governments should be described.\n  - Links to relevant social science surveys, engaged community groups, etc.",
@@ -6525,6 +6981,7 @@
                 },
                 "url": {
                     "description": "Link or DOI to access the public comment document.",
+                    "format": "uri",
                     "title": "URL",
                     "type": "string"
                 }
@@ -6546,6 +7003,44 @@
             ],
             "title": "PublicCommentType",
             "type": "string"
+        },
+        "QCFields": {
+            "additionalProperties": false,
+            "description": "Quality control fields applicable to measured and calculated variables. Not applied to socioeconomic variables.",
+            "properties": {
+                "missing_value_indicators": {
+                    "description": "The indicator used to represent missing values in the data file, e.g., -999, NaN, etc.",
+                    "title": "Missing value indicators",
+                    "type": "string"
+                },
+                "qc_researcher": {
+                    "description": "The name of the PI whose research team QCed this parameter.",
+                    "title": "Researcher who QCed this variable",
+                    "type": "string"
+                },
+                "qc_researcher_institution": {
+                    "description": "The institution of the PI whose research team QCed this parameter.",
+                    "title": "QC Researcher Institution",
+                    "type": "string"
+                },
+                "qc_steps_taken": {
+                    "description": "Describe what QC steps have been taken to improve the quality of the data (e.g., DOI, software and settings used, outlier removal, etc.).\nIf quality control procedures are described in a separate document uploaded with the data, provide the name of the document here.",
+                    "title": "QC steps taken",
+                    "type": "string"
+                },
+                "uncertainty": {
+                    "description": "It is recommended to provide uncertainty for each data point in the data file. Else provide a single value representative of the dataset.\nIf uncertainty is provided as a variable, please list the column header name here.",
+                    "title": "Uncertainty",
+                    "type": "string"
+                },
+                "uncertainty_definition": {
+                    "description": "A description of the uncertainties involved in this method.",
+                    "title": "How was the uncertainty defined",
+                    "type": "string"
+                }
+            },
+            "title": "QCFields",
+            "type": "object"
         },
         "QuantitativeQualitative": {
             "description": "Whether the socioeconomic data is quantitative or qualitative.",
@@ -7078,10 +7573,7 @@
                         "$ref": "#/$defs/NamedLink"
                     },
                     "title": "Meteorological and Tidal Data",
-                    "type": [
-                        "array",
-                        "null"
-                    ]
+                    "type": "array"
                 },
                 "name": {
                     "description": "Common name for experiment.",
@@ -7094,10 +7586,7 @@
                         "$ref": "#/$defs/Permit"
                     },
                     "title": "Permits",
-                    "type": [
-                        "array",
-                        "null"
-                    ]
+                    "type": "array"
                 },
                 "project_id": {
                     "description": "The project to which the submitted data belong. A unique project identifier that can be used to link project data across data submissions, and link baseline data to intervention data, for example.\nIf no Project ID has been assigned, one may be generated by combining: lead organizer surname and first initial or company, a unique date, and location.\nAny method that creates a unique ID that will link all project data is acceptable.\nLetters, numbers, hyphens (`-`) and underscores (`_`) only, starting with a letter or number, up to 64 characters.",
@@ -7111,10 +7600,7 @@
                         "$ref": "#/$defs/PublicComment"
                     },
                     "title": "Public Comments",
-                    "type": [
-                        "array",
-                        "null"
-                    ]
+                    "type": "array"
                 },
                 "spatial_coverage": {
                     "$ref": "#/$defs/SpatialCoverage",
@@ -7183,6 +7669,39 @@
             "title": "Tracer",
             "type": "object"
         },
+        "TracerDetails": {
+            "additionalProperties": false,
+            "description": "An abstract class (used as a mixin, not implemented directly) for detailing the required fields that are specific to an Experiment with type \"Tracer\"",
+            "properties": {
+                "tracer_concentration": {
+                    "$ref": "#/$defs/DosingConcentration",
+                    "description": "Fixed concentration or provide link/source to tracer concentration separately in the dosing file. Please include whether concentration is directly measured or a derived value. If this is a variable included with your data, please note so here as 'tracer concentration provided as a variable' and use 'tracer_concentration' for your column header name.",
+                    "title": "Tracer Concentration"
+                },
+                "tracer_details": {
+                    "description": "state the kind of tracer used (e.g. rhodamine, or a specific gas)",
+                    "title": "Tracer Details",
+                    "type": "string"
+                },
+                "tracer_form": {
+                    "$ref": "#/$defs/TracerForm",
+                    "description": "The form of tracer upon delivery to the ocean (e.g. gas or dye-release)",
+                    "title": "Tracer Form"
+                },
+                "tracer_form_custom": {
+                    "description": "If \"other\" was selected for Tracer Form, please specify the custom tracer form here.",
+                    "title": "Tracer Form (Custom)",
+                    "type": "string"
+                }
+            },
+            "required": [
+                "tracer_form",
+                "tracer_details",
+                "tracer_concentration"
+            ],
+            "title": "TracerDetails",
+            "type": "object"
+        },
         "TracerForm": {
             "description": "Forms of tracer used in tracer studies",
             "enum": [
@@ -7192,6 +7711,51 @@
             ],
             "title": "TracerForm",
             "type": "string"
+        },
+        "Variable": {
+            "additionalProperties": false,
+            "description": "Abstract root for all variable types (including non-measured)",
+            "properties": {
+                "dataset_variable_name": {
+                    "description": "The name for the variable as it is identified in the dataset data file. This could be the column header in a CSV or the variable name in a NetCDF file. Standard common recommended column header names can be found in protocol documentation [here](https://www.carbontosea.org/oae-data-protocol/1-0-0/#column-header-name).",
+                    "title": "Dataset variable name",
+                    "type": "string"
+                },
+                "long_name": {
+                    "description": "Full descriptive name of the variable.",
+                    "title": "Variable full name",
+                    "type": "string"
+                },
+                "schema_class": {
+                    "description": "The schema class name for this variable (e.g., \"DiscretePHVariable\"). Auto-populated by the metadata builder.",
+                    "enum": [
+                        "Variable"
+                    ],
+                    "type": "string"
+                },
+                "standard_identifier": {
+                    "$ref": "#/$defs/VocabularyItemReference",
+                    "description": "A term from a community vocabulary that identifies this variable. CF standard names (NERC P07) are recommended."
+                },
+                "units": {
+                    "description": "Unit of measurement for this variable.",
+                    "title": "Unit",
+                    "type": "string"
+                },
+                "variable_type": {
+                    "$ref": "#/$defs/VariableType",
+                    "description": "High-level classification of the variable. Determines which standard identifiers are available and, combined with genesis and sampling, which schema class to use.",
+                    "title": "Variable Type"
+                }
+            },
+            "required": [
+                "variable_type",
+                "schema_class",
+                "dataset_variable_name",
+                "long_name"
+            ],
+            "title": "Variable",
+            "type": "object"
         },
         "VariableType": {
             "description": "High-level classification of the variable. Determines which schema class to use in combination with genesis (measured/calculated) and sampling (discrete/continuous).",
@@ -7270,7 +7834,7 @@
     "$schema": "https://json-schema.org/draft/2019-09/schema",
     "additionalProperties": false,
     "description": "",
-    "metamodel_version": "1.7.0",
+    "metamodel_version": "1.12.0",
     "properties": {
         "datasets": {
             "items": {
