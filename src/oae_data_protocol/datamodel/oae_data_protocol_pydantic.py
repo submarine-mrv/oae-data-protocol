@@ -122,7 +122,7 @@ class DatasetType(str, Enum):
     cast = "cast"
     # Any other types of measurements from water samples collected at discrete depths (e.g., nutrients)
     bottle = "bottle"
-    # Continuous data (e.g., shipboard, underway flow through system)
+    # Continuous measurements from seawater pumped through instruments, either on a moving vessel (underway system) or at a fixed site (e.g., pier, intake or outfall).
     flow_thru = "flow_thru"
     # For laboratory measured pigment data (e.g. fluorometry, spectrophotometry, HPLC)
     pigment = "pigment"
@@ -154,8 +154,6 @@ class DatasetType(str, Enum):
     socioeconomic = "socioeconomic"
     # For measurements captured via net (e.g., zooplankton via MOCNESS)
     net_tow = "net_tow"
-    # Data collected continuously from a moving platform (e.g., ship underway system sampling surface seawater during transit).
-    underway = "underway"
     # For data types not included in the controlled vocabulary. Please fill in a the `dataset_type_custom` field with a more specific name for the custom mCDR data type.
     other = "other"
 

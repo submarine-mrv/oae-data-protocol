@@ -2251,7 +2251,6 @@
                 "model_output",
                 "socioeconomic",
                 "net_tow",
-                "underway",
                 "other"
             ],
             "title": "DatasetType",
