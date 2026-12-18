@@ -498,7 +498,7 @@ enums:
           Environmental DNA (eDNA) samplers: used to collect and analyze genetic material shed by marine organisms,
           which can provide information about their distribution, abundance, and diversity.
       gas_analyzer:
+        meaning: NVS_L05:382/
         description: >-
-          An instrument that measures the concentration of a gas, such as CO2, in a gas stream, for example a
-          non-dispersive infrared (NDIR) analyzer measuring air equilibrated with seawater.
+          In-situ instruments that can determine the proportion of one or more gaseous components of the atmosphere.
       other:

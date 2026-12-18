@@ -658,7 +658,7 @@ export enum AnalyzingInstrumentType {
     flow_cytometers = "flow_cytometers",
     /** Environmental DNA (eDNA) samplers: used to collect and analyze genetic material shed by marine organisms, which can provide information about their distribution, abundance, and diversity. */
     edna_sampler = "edna_sampler",
-    /** An instrument that measures the concentration of a gas, such as CO2, in a gas stream, for example a non-dispersive infrared (NDIR) analyzer measuring air equilibrated with seawater. */
+    /** In-situ instruments that can determine the proportion of one or more gaseous components of the atmosphere. */
     gas_analyzer = "gas_analyzer",
     other = "other",
 };

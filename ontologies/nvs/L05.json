@@ -91,6 +91,13 @@
   "deprecated": false
  },
  {
+  "code": "382",
+  "uri": "http://vocab.nerc.ac.uk/collection/L05/current/382/",
+  "label": "atmospheric gas analysers",
+  "definition": "In-situ instruments that can determine the proportion of one or more gaseous components of the atmosphere.",
+  "deprecated": false
+ },
+ {
   "code": "86",
   "uri": "http://vocab.nerc.ac.uk/collection/L05/current/86/",
   "label": "inorganic carbon analysers",
