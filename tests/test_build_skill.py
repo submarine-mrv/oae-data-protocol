@@ -73,10 +73,10 @@ def test_enum_value_meanings_come_from_the_schema(skill):
     assert f"- `static_point_source`: {' '.join(meaning.split())}" in vocabulary(skill, "DosingDeliveryType")
 
 
-def test_vocabulary_uris_get_their_labels(skill):
-    rows = re.findall(r"^- `(http[^`]+)`: (.+)$", vocabulary(skill, "SeaNames"), re.M)
+def test_vocabulary_keys_get_their_titles(skill):
+    rows = re.findall(r"^- `([a-z0-9_]+)`: (.+)$", vocabulary(skill, "SeaNames"), re.M)
     assert len(rows) == len(ENUMS["SeaNames"].permissible_values)
-    assert ("http://vocab.nerc.ac.uk/collection/C16/current/23/", "North Atlantic Ocean") in rows
+    assert ("north_atlantic_ocean", "North Atlantic Ocean") in rows
 
 
 def test_enums_with_no_meanings_are_left_out(skill):

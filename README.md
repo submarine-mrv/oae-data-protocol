@@ -32,6 +32,8 @@ The schemas are written in [LinkML](https://linkml.io). Generated files are comm
 - `project/jsonschema/oae_data_protocol.schema.json`: JSON Schema, for validating metadata files
   and used by the Metadata Builder
 - `project/typescript/`: TypeScript types
+- `project/enum_names.json`: display names of enum values, as `{EnumName: {key: title}}`. The JSON
+  Schema lists only the keys.
 - `src/oae_data_protocol/datamodel/`: Pydantic models
 
 ## Repository layout
@@ -42,7 +44,7 @@ src/oae_data_protocol/datamodel/ generated Pydantic models
 src/docs/files/                 hand-written documentation pages
 project/                        generated JSON Schema and TypeScript
 protocol-v1-templates/          v1.0 protocol Excel templates and changelog
-ontologies/                     vocabulary files for dynamic enums (NERC, QUDT)
+ontologies/                     NERC snapshots and the QUDT unit vocabulary
 tests/                          tests
 ```
 
@@ -64,7 +66,9 @@ just gen-all
 | `just gen-all` | Regenerate JSON Schema, TypeScript and Pydantic models |
 | `just test` | Validate the schema and run the tests |
 | `just lint` | LinkML lint |
-| `just enums` | Expand dynamic enums from the NERC and QUDT vocabularies |
+| `just vocab-sync` | Regenerate the NERC-backed enums from `nvs-vocabs.yaml` and the snapshots |
+| `just vocab-fetch` | Refresh the NERC snapshots in `ontologies/nvs/` |
+| `just enums` | Expand the QUDT unit enum |
 | `just testdoc` | Build the docs and serve them locally |
 | `just` | List every command |
 

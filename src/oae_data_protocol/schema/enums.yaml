@@ -58,10 +58,6 @@ enums:
         description: "Information (quantitative or qualitative) from socioeconomic studies"
       net_tow:
         description: "For measurements captured via net (e.g., zooplankton via MOCNESS)"
-      underway:
-        description: >-
-          Data collected continuously from a moving platform (e.g., ship underway
-          system sampling surface seawater during transit).
       other:
         description: >-
           For data types not included in the controlled vocabulary. Give a more specific name for the data type in
@@ -222,7 +218,7 @@ enums:
         meaning: PUBCHEM:14778
         description: "Lime (CaO) used as an alkalinity source."
       portlandite:
-        meaning: PUBCHEM:Portlandite
+        meaning: PUBCHEM:6093208
         description: "Portlandite (Ca(OH)₂) used as an alkalinity source."
       calcium_carbonate:
         meaning: PUBCHEM:10112

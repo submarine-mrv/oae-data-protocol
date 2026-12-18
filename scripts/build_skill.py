@@ -23,8 +23,6 @@ DOCS = ROOT / "src" / "docs" / "files"
 SCHEMA_YAML = ROOT / "src" / "oae_data_protocol" / "schema" / "oae_data_protocol.yaml"
 JSON_SCHEMA = ROOT / "project" / "jsonschema" / "oae_data_protocol.schema.json"
 SITE = "https://schema.oaedata.org/"
-# Vocabulary enums hold bare URIs; their labels come from the fetched vocabularies.
-VOCABULARIES = [ROOT / "ontologies" / "sea_names.ttl", ROOT / "ontologies" / "platform_types.ttl"]
 
 # Hand-written docs pages the skill reads, and the name each gets in references/docs/.
 DOC_PAGES = {
@@ -39,9 +37,8 @@ VOCABULARY_PAGE = "vocabulary-values.md"
 VOCABULARY_INTRO = """\
 # Vocabulary Values
 
-What each value means, for the vocabularies whose values need explaining, and the names behind the
-sea-name and platform-type URIs. Generated from the schema and the NERC vocabularies. A vocabulary
-that is not listed has self-explanatory values; see its own page.
+What each value means, for the vocabularies whose values need explaining. Generated from the
+schema. A vocabulary that is not listed has self-explanatory values; see its own page.
 """
 
 
@@ -49,38 +46,21 @@ def one_line(text):
     return " ".join((text or "").split())
 
 
-def vocabulary_labels():
-    """URI -> English skos:prefLabel, from the vocabulary files in ontologies/."""
-    from rdflib import Graph
-    from rdflib.namespace import SKOS
-
-    labels = {}
-    for path in VOCABULARIES:
-        graph = Graph().parse(path, format="turtle")
-        for subject, _, label in graph.triples((None, SKOS.prefLabel, None)):
-            if getattr(label, "language", None) in (None, "en"):
-                labels[str(subject)] = str(label)
-    return labels
-
-
 def vocabulary_page(schema_yaml=SCHEMA_YAML):
     """Markdown listing every enum that has a meaning for at least one value."""
     enums = SchemaView(str(schema_yaml)).all_enums()
-    labels = vocabulary_labels()
 
-    def meaning(value, pv):
-        return one_line(pv.description or pv.title or labels.get(value))
+    def meaning(pv):
+        return one_line(pv.description or pv.title)
 
     lines = [VOCABULARY_INTRO]
     for name in sorted(enums):
-        rows = [(meaning(value, pv), value) for value, pv in enums[name].permissible_values.items()]
+        rows = [(meaning(pv), value) for value, pv in enums[name].permissible_values.items()]
         if not any(text for text, _ in rows):
             continue
         lines += [f"## {name}", ""]
         if enums[name].description:
             lines += [one_line(enums[name].description), ""]
-        if all(value.startswith("http") for _, value in rows):
-            rows.sort()
         lines += [f"- `{value}`: {text}" if text else f"- `{value}`" for text, value in rows]
         lines.append("")
     return "\n".join(lines).rstrip("\n") + "\n"

@@ -12,6 +12,7 @@ project/*
 # Tracked generated artifacts: consumed by oae-metadata-builder (`make schema`) and docs
 !project/jsonschema/
 !project/typescript/
+!project/enum_names.json
 
 # macOS
 .DS_Store
