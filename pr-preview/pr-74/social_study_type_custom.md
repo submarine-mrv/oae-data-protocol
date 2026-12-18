@@ -3,7 +3,7 @@ search:
   boost: 5.0
 ---
 
-# Slot: Social Study Type (custom) (social_study_type_custom) 
+# Slot: Social Study Type (Custom) (social_study_type_custom) 
 
 
 _Custom study type description when "other" is selected._
@@ -87,7 +87,7 @@ URI: [oae:social_study_type_custom](https://schema.oaedata.org/social_study_type
 ```yaml
 name: social_study_type_custom
 description: Custom study type description when "other" is selected.
-title: Social Study Type (custom)
+title: Social Study Type (Custom)
 from_schema: https://schema.oaedata.org/OAEDataSchema
 rank: 1000
 owner: SocioeconomicVariable

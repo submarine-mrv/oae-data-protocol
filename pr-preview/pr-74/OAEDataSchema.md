@@ -186,6 +186,7 @@ Name: OAEDataSchema
 | [equilibrator_type](equilibrator_type.md) | Type of the equilibrator for the CO2 measurement. |
 | [experiment_id](experiment_id.md) | The experiment to which the data belong. Any naming convention that produces a unique ID is usable. The recommended naming convention is:<br>Project ID + Experiment type + Optional numerical indicator to differentiate between various experiments of the same type for a project. A two digit consecutive number beginning with 01<br>Letters, numbers, hyphens (`-`) and underscores (`_`) only, starting with a letter or number, up to 64 characters. |
 | [experiment_leads](experiment_leads.md) | Provide details for each experiment lead / principal investigator (PI) including: Name, institutional information (name, address), phone, email, ID type (e.g., ORCID, etc), researcher ID, and role. |
+| [experiment_type_custom](experiment_type_custom.md) | A short label or description of the experiment type, for experiments whose `experiment_types` include "other". |
 | [experiment_types](experiment_types.md) | The type(s) of mCDR experiment conducted. See Controlled Vocabularies section for definitions. |
 | [experiments](experiments.md) |  |
 | [fair_use_data_request](fair_use_data_request.md) | A statement from the data producer regarding how this dataset should be used. |

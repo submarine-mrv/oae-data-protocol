@@ -56,7 +56,7 @@ graph TD
 | **Tracer Study** | [Tracer](https://schema.oaedata.org/Tracer.md) | Dye or gas tracer deployment |
 | **Intervention + Tracer** | [InterventionWithTracer](https://schema.oaedata.org/InterventionWithTracer.md) | Combined intervention with tracer (same dosing mechanism) |
 | **Model** | [Model](https://schema.oaedata.org/Model.md) | Computational simulation |
-| **Other** | [InSituExperiment](https://schema.oaedata.org/InSituExperiment.md) | Experiment type not covered above |
+| **Other** | [InSituExperiment](https://schema.oaedata.org/InSituExperiment.md) | Experiment type not covered above; name it in `experiment_type_custom` |
 
 !!! note "When to use Intervention + Tracer"
     Only use the combined type when the alkalinity dosing and tracer dosing share the same underlying dosing mechanism or regimen. If they use separate delivery systems or schedules, create two separate experiments — one Intervention and one Tracer Study.

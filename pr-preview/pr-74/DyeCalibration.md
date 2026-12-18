@@ -265,7 +265,7 @@ attributes:
   standard_used_custom:
     name: standard_used_custom
     description: Name of the standard used, when it is not in the list.
-    title: Standard used (custom)
+    title: Standard used (Custom)
     from_schema: Calibration
     rank: 1000
     owner: DyeCalibration

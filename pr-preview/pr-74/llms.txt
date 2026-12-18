@@ -5,83 +5,83 @@
 
 ## Drafting metadata
 
-- [Setting up the skill](https://schema.oaedata.org/skill/install.md): how to help a researcher choose between using the
+- [Setting up the skill](https://schema.oaedata.org/pr-preview/pr-74/skill/install.md): how to help a researcher choose between using the
   skill by link, saving it in the Claude or ChatGPT app, and installing it in Claude Code.
-- [oae-metadata skill](https://schema.oaedata.org/skill/SKILL.md): step-by-step instructions for drafting an OAE metadata
+- [oae-metadata skill](https://schema.oaedata.org/pr-preview/pr-74/skill/SKILL.md): step-by-step instructions for drafting an OAE metadata
   file from project documents and data files. Its reference files and validator are in the same folder.
-- [JSON Schema](https://schema.oaedata.org/skill/assets/oae_data_protocol.schema.json): the schema a metadata file must follow.
-- [Validator](https://schema.oaedata.org/skill/scripts/validate.py): `python3 validate.py file.json`, standard library only.
-- [The skill as a zip](https://schema.oaedata.org/oae-metadata.zip)
-- [The skill as a Claude plugin file](https://schema.oaedata.org/oae-metadata.plugin)
+- [JSON Schema](https://schema.oaedata.org/pr-preview/pr-74/skill/assets/oae_data_protocol.schema.json): the schema a metadata file must follow.
+- [Validator](https://schema.oaedata.org/pr-preview/pr-74/skill/scripts/validate.py): `python3 validate.py file.json`, standard library only.
+- [The skill as a zip](https://schema.oaedata.org/pr-preview/pr-74/oae-metadata.zip)
+- [The skill as a Claude plugin file](https://schema.oaedata.org/pr-preview/pr-74/oae-metadata.plugin)
 
 Every file in the skill folder:
 
-- https://schema.oaedata.org/skill/SKILL.md
-- https://schema.oaedata.org/skill/assets/oae_data_protocol.schema.json
-- https://schema.oaedata.org/skill/install.md
-- https://schema.oaedata.org/skill/references/builder-handoff.md
-- https://schema.oaedata.org/skill/references/docs/datasets.md
-- https://schema.oaedata.org/skill/references/docs/instruments-calibration.md
-- https://schema.oaedata.org/skill/references/docs/metadata-format.md
-- https://schema.oaedata.org/skill/references/docs/projects-experiments.md
-- https://schema.oaedata.org/skill/references/docs/variables.md
-- https://schema.oaedata.org/skill/references/docs/vocabulary-values.md
-- https://schema.oaedata.org/skill/references/oap-xml-mapping.md
-- https://schema.oaedata.org/skill/references/report-format.md
-- https://schema.oaedata.org/skill/scripts/validate.py
-- https://schema.oaedata.org/skill/version.txt
+- https://schema.oaedata.org/pr-preview/pr-74/skill/SKILL.md
+- https://schema.oaedata.org/pr-preview/pr-74/skill/assets/oae_data_protocol.schema.json
+- https://schema.oaedata.org/pr-preview/pr-74/skill/install.md
+- https://schema.oaedata.org/pr-preview/pr-74/skill/references/builder-handoff.md
+- https://schema.oaedata.org/pr-preview/pr-74/skill/references/docs/datasets.md
+- https://schema.oaedata.org/pr-preview/pr-74/skill/references/docs/instruments-calibration.md
+- https://schema.oaedata.org/pr-preview/pr-74/skill/references/docs/metadata-format.md
+- https://schema.oaedata.org/pr-preview/pr-74/skill/references/docs/projects-experiments.md
+- https://schema.oaedata.org/pr-preview/pr-74/skill/references/docs/variables.md
+- https://schema.oaedata.org/pr-preview/pr-74/skill/references/docs/vocabulary-values.md
+- https://schema.oaedata.org/pr-preview/pr-74/skill/references/oap-xml-mapping.md
+- https://schema.oaedata.org/pr-preview/pr-74/skill/references/report-format.md
+- https://schema.oaedata.org/pr-preview/pr-74/skill/scripts/validate.py
+- https://schema.oaedata.org/pr-preview/pr-74/skill/version.txt
 
 ## Documentation
 
-- [Home](https://schema.oaedata.org/index.md)
+- [Home](https://schema.oaedata.org/pr-preview/pr-74/index.md)
 
 ## Getting Started
 
-- [Getting Started](https://schema.oaedata.org/getting-started/index.md)
-- [Metadata File Format](https://schema.oaedata.org/metadata-format.md)
-- [Metadata Builder](https://schema.oaedata.org/metadata-builder.md)
-- [Drafting Metadata with AI](https://schema.oaedata.org/ai-skill.md)
-- [Contributing](https://schema.oaedata.org/contributing.md)
+- [Getting Started](https://schema.oaedata.org/pr-preview/pr-74/getting-started/index.md)
+- [Metadata File Format](https://schema.oaedata.org/pr-preview/pr-74/metadata-format.md)
+- [Metadata Builder](https://schema.oaedata.org/pr-preview/pr-74/metadata-builder.md)
+- [Drafting Metadata with AI](https://schema.oaedata.org/pr-preview/pr-74/ai-skill.md)
+- [Contributing](https://schema.oaedata.org/pr-preview/pr-74/contributing.md)
 
 ## Projects & Experiments
 
-- [Projects & Experiments](https://schema.oaedata.org/projects-experiments/index.md)
-- [Project](https://schema.oaedata.org/Project.md)
-- [Experiment](https://schema.oaedata.org/Experiment.md)
-- [InSituExperiment](https://schema.oaedata.org/InSituExperiment.md)
-- [Intervention](https://schema.oaedata.org/Intervention.md)
-- [Tracer](https://schema.oaedata.org/Tracer.md)
-- [InterventionWithTracer](https://schema.oaedata.org/InterventionWithTracer.md)
-- [Model](https://schema.oaedata.org/Model.md)
+- [Projects & Experiments](https://schema.oaedata.org/pr-preview/pr-74/projects-experiments/index.md)
+- [Project](https://schema.oaedata.org/pr-preview/pr-74/Project.md)
+- [Experiment](https://schema.oaedata.org/pr-preview/pr-74/Experiment.md)
+- [InSituExperiment](https://schema.oaedata.org/pr-preview/pr-74/InSituExperiment.md)
+- [Intervention](https://schema.oaedata.org/pr-preview/pr-74/Intervention.md)
+- [Tracer](https://schema.oaedata.org/pr-preview/pr-74/Tracer.md)
+- [InterventionWithTracer](https://schema.oaedata.org/pr-preview/pr-74/InterventionWithTracer.md)
+- [Model](https://schema.oaedata.org/pr-preview/pr-74/Model.md)
 
 ## Datasets
 
-- [Datasets](https://schema.oaedata.org/Datasets/index.md)
-- [FieldDataset](https://schema.oaedata.org/FieldDataset.md)
-- [ModelOutputDataset](https://schema.oaedata.org/ModelOutputDataset.md)
+- [Datasets](https://schema.oaedata.org/pr-preview/pr-74/Datasets/index.md)
+- [FieldDataset](https://schema.oaedata.org/pr-preview/pr-74/FieldDataset.md)
+- [ModelOutputDataset](https://schema.oaedata.org/pr-preview/pr-74/ModelOutputDataset.md)
 
 ## Variables
 
-- [Variables](https://schema.oaedata.org/Variables/index.md)
-- [Variable](https://schema.oaedata.org/Variable.md)
-- [InSituVariable](https://schema.oaedata.org/InSituVariable.md)
-- [MeasuredVariable](https://schema.oaedata.org/MeasuredVariable.md)
-- [DiscreteMeasuredVariable](https://schema.oaedata.org/DiscreteMeasuredVariable.md)
-- [ContinuousMeasuredVariable](https://schema.oaedata.org/ContinuousMeasuredVariable.md)
-- [CalculatedVariable](https://schema.oaedata.org/CalculatedVariable.md)
-- [NonMeasuredVariable](https://schema.oaedata.org/NonMeasuredVariable.md)
+- [Variables](https://schema.oaedata.org/pr-preview/pr-74/Variables/index.md)
+- [Variable](https://schema.oaedata.org/pr-preview/pr-74/Variable.md)
+- [InSituVariable](https://schema.oaedata.org/pr-preview/pr-74/InSituVariable.md)
+- [MeasuredVariable](https://schema.oaedata.org/pr-preview/pr-74/MeasuredVariable.md)
+- [DiscreteMeasuredVariable](https://schema.oaedata.org/pr-preview/pr-74/DiscreteMeasuredVariable.md)
+- [ContinuousMeasuredVariable](https://schema.oaedata.org/pr-preview/pr-74/ContinuousMeasuredVariable.md)
+- [CalculatedVariable](https://schema.oaedata.org/pr-preview/pr-74/CalculatedVariable.md)
+- [NonMeasuredVariable](https://schema.oaedata.org/pr-preview/pr-74/NonMeasuredVariable.md)
 
 ## Instruments & Calibration
 
-- [Instruments & Calibration](https://schema.oaedata.org/instruments-calibration/index.md)
-- [AnalyzingInstrument](https://schema.oaedata.org/AnalyzingInstrument.md)
-- [PHInstrument](https://schema.oaedata.org/PHInstrument.md)
-- [CRMInstrument](https://schema.oaedata.org/CRMInstrument.md)
-- [CO2GasDetector](https://schema.oaedata.org/CO2GasDetector.md)
-- [Calibration](https://schema.oaedata.org/Calibration.md)
+- [Instruments & Calibration](https://schema.oaedata.org/pr-preview/pr-74/instruments-calibration/index.md)
+- [AnalyzingInstrument](https://schema.oaedata.org/pr-preview/pr-74/AnalyzingInstrument.md)
+- [PHInstrument](https://schema.oaedata.org/pr-preview/pr-74/PHInstrument.md)
+- [CRMInstrument](https://schema.oaedata.org/pr-preview/pr-74/CRMInstrument.md)
+- [CO2GasDetector](https://schema.oaedata.org/pr-preview/pr-74/CO2GasDetector.md)
+- [Calibration](https://schema.oaedata.org/pr-preview/pr-74/Calibration.md)
 
 ## Controlled Vocabularies
 
-- [Controlled Vocabularies](https://schema.oaedata.org/vocabularies.md)
-- [Vocabulary Values](https://schema.oaedata.org/vocabulary-values.md)
-- [Full Schema Index](https://schema.oaedata.org/OAEDataSchema.md)
+- [Controlled Vocabularies](https://schema.oaedata.org/pr-preview/pr-74/vocabularies.md)
+- [Vocabulary Values](https://schema.oaedata.org/pr-preview/pr-74/vocabulary-values.md)
+- [Full Schema Index](https://schema.oaedata.org/pr-preview/pr-74/OAEDataSchema.md)

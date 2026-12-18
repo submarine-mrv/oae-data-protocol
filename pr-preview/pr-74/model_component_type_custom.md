@@ -3,7 +3,7 @@ search:
   boost: 5.0
 ---
 
-# Slot: Model Component Type (custom) (model_component_type_custom) 
+# Slot: Model Component Type (Custom) (model_component_type_custom) 
 
 <div data-search-exclude markdown="1">
 
@@ -81,7 +81,7 @@ URI: [oae:model_component_type_custom](https://schema.oaedata.org/model_componen
 <details>
 ```yaml
 name: model_component_type_custom
-title: Model Component Type (custom)
+title: Model Component Type (Custom)
 from_schema: https://schema.oaedata.org/OAEDataSchema
 rank: 1000
 owner: ModelComponent

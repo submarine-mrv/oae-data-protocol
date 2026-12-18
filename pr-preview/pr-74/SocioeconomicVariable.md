@@ -223,7 +223,7 @@ attributes:
   social_study_type_custom:
     name: social_study_type_custom
     description: Custom study type description when "other" is selected.
-    title: Social Study Type (custom)
+    title: Social Study Type (Custom)
     from_schema: Variable
     rank: 1000
     domain_of:
@@ -285,7 +285,7 @@ attributes:
   social_study_type_custom:
     name: social_study_type_custom
     description: Custom study type description when "other" is selected.
-    title: Social Study Type (custom)
+    title: Social Study Type (Custom)
     from_schema: Variable
     rank: 1000
     owner: SocioeconomicVariable

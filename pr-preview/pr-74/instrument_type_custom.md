@@ -3,7 +3,7 @@ search:
   boost: 5.0
 ---
 
-# Slot: Instrument type (custom) (instrument_type_custom) 
+# Slot: Instrument type (Custom) (instrument_type_custom) 
 
 <div data-search-exclude markdown="1">
 
@@ -85,7 +85,7 @@ URI: [oae:instrument_type_custom](https://schema.oaedata.org/instrument_type_cus
 <details>
 ```yaml
 name: instrument_type_custom
-title: Instrument type (custom)
+title: Instrument type (Custom)
 from_schema: https://schema.oaedata.org/OAEDataSchema
 rank: 1000
 owner: AnalyzingInstrument

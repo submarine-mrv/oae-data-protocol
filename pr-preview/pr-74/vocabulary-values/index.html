@@ -8,7 +8,7 @@
       
       
       
-        <link rel="canonical" href="https://schema.oaedata.org/vocabulary-values/">
+        <link rel="canonical" href="https://schema.oaedata.org/pr-preview/pr-74/vocabulary-values/">
       
       
         <link rel="prev" href="../vocabularies/">
@@ -273,9 +273,7 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -470,9 +468,7 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -741,9 +737,7 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -882,9 +876,7 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -1159,9 +1151,7 @@
       
         
         
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
         
           
           <div class="md-nav__link md-nav__container">
@@ -2292,7 +2282,7 @@ that is not listed has self-explanatory values; see its own page.</p>
 <li><code>dosing</code>: Variables such as dosing_onoff, dosing_rate, and flow_rate should be included here.</li>
 <li><code>cast</code>: Vertical profiles (e.g., optical packages, CTD)</li>
 <li><code>bottle</code>: Any other types of measurements from water samples collected at discrete depths (e.g., nutrients)</li>
-<li><code>flow_thru</code>: Continuous data (e.g., shipboard, underway flow through system)</li>
+<li><code>flow_thru</code>: Continuous measurements from seawater pumped through instruments, either on a moving vessel (underway system) or at a fixed site (e.g., pier, intake or outfall). Use platform type to record whether the platform was moving</li>
 <li><code>pigment</code>: For laboratory measured pigment data (e.g. fluorometry, spectrophotometry, HPLC)</li>
 <li><code>marine_snow_catcher</code>: For various types of marine snow catcher data</li>
 <li><code>mooring</code>: Moored and buoy data</li>
@@ -2309,13 +2299,13 @@ that is not listed has self-explanatory values; see its own page.</p>
 <li><code>socioeconomic</code>: Information (quantitative or qualitative) from socioeconomic studies</li>
 <li><code>net_tow</code>: For measurements captured via net (e.g., zooplankton via MOCNESS)</li>
 <li><code>underway</code>: Data collected continuously from a moving platform (e.g., ship underway system sampling surface seawater during transit).</li>
-<li><code>other</code>: For data types not included in the controlled vocabulary. Please fill in a the <code>dataset_type_custom</code> field with a more specific name for the custom mCDR data type.</li>
+<li><code>other</code>: For data types not included in the controlled vocabulary. Give a more specific name for the data type in <code>dataset_type_custom</code>.</li>
 </ul>
 <h2 id="dosingdeliverytype">DosingDeliveryType</h2>
 <p>Types of dosing delivery methods</p>
 <ul>
-<li><code>static_point_source</code>: A single dosing location that does not move, such as an outfall pipe from a static platform. The dosing rate may change over time.</li>
-<li><code>variable_point_source</code>: A dosing location that moves: a single location at each time step, such as an outflow from a mobile platform such as a ship or surface vessel. "Variable" refers to the location, not the dosing rate.</li>
+<li><code>static_point_source</code>: A single dosing location such as an outflow from a static platform with a pipe.</li>
+<li><code>variable_point_source</code>: A mobile dosing regimen described by a single location at each time step, such as an outflow from a mobile platform such as a ship or surface vessel.</li>
 <li><code>static_distributed</code>: A set location or locations of dosing that is not a point source, such as a distributed area over the seafloor or a diffusor.</li>
 <li><code>variable_distributed</code>: A distributed dosing area that varies in time, such as manually placed alkaline material over different areas at different times.</li>
 </ul>
@@ -2328,12 +2318,12 @@ that is not listed has self-explanatory values; see its own page.</p>
 <h2 id="experimenttype">ExperimentType</h2>
 <p>Types of mCDR experiments</p>
 <ul>
-<li><code>baseline</code>: Baseline measurements taken before any intervention</li>
-<li><code>control</code>: Control experiment without intervention for comparison</li>
-<li><code>intervention</code>: Experiment with active OAE intervention</li>
-<li><code>tracer_study</code>: Tracer study experiment (eg- dye or gas tracer study)</li>
-<li><code>model</code>: Model-based experiment or simulation</li>
-<li><code>other</code>: Other experiment type not covered by standard categories</li>
+<li><code>baseline</code>: Baseline refers to the initial set of data or observations describing the environmental or experimental conditions before or independently of an intervention. This baseline field data serve as a reference point for comparing intervention measurements, allowing for the assessment of the effectiveness and impacts of the interventions over time, such as changes in ocean alkalinity, CO₂ absorption, or ecosystem health.</li>
+<li><code>control</code>: A control site refers to a designated area in proximity to an intervention site, with shared characteristic waters, but that remains unaffected by the intervention, serving as a ‘control’ for comparison during and following intervention. The purpose of a control site is to isolate and account for natural variability in oceanographic conditions, biogeochemical processes, and carbon fluxes, enabling the evaluation of changes directly attributable to intervention activities.</li>
+<li><code>intervention</code>: An intervention refers to the intentional action or process applied to the ocean to alter its chemical or physical properties in order to enhance its capacity for carbon dioxide removal. This could include adding alkaline substances to the water or implementing other methods aimed at increasing ocean alkalinity and improving the ocean's ability to absorb and store atmospheric CO₂.</li>
+<li><code>tracer_study</code>: A tracer study refers to the deliberate release of a substance that can be easily measured, such as a fluorescent dye (e.g., rhodamine) or an inert gas (e.g., SF₆), to track how water moves, mixes and dilutes at a site. Tracer studies are often conducted before or alongside an intervention to predict or follow where added alkalinity travels and to guide monitoring design. A tracer study and an intervention can be documented as one experiment only when they share the same delivery mechanism and dosing regimen.</li>
+<li><code>model</code>: Model refers to the results or data generated by numerical or computational models.</li>
+<li><code>other</code>: Novel or undefined experiments (such as specific socioeconomic experiments) should use ‘other’. Give a label or description of the experiment type in <code>experiment_type_custom</code>.</li>
 </ul>
 <h2 id="feedstocktype">FeedstockType</h2>
 <p>Types of materials used for alkalinity addition, as sourced from NCEI's OCADS controlled vocabulary: https://www.ncei.noaa.gov/access/ocean-carbon-acidification-data-system/vocabularies/alkalinization-types.html</p>
@@ -2711,7 +2701,7 @@ that is not listed has self-explanatory values; see its own page.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.indexes", "content.tabs.link", "header.autohide", "navigation.expand", "navigation.instant", "navigation.instant.progress", "navigation.tracking", "search.suggest", "content.code.copy"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.indexes", "content.tabs.link", "header.autohide", "navigation.instant", "navigation.instant.progress", "navigation.tracking", "search.suggest", "content.code.copy"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
@@ -2719,6 +2709,10 @@ that is not listed has self-explanatory values; see its own page.</p>
         <script src="https://unpkg.com/tablesort@5.3.0/dist/tablesort.min.js"></script>
       
         <script src="../javascripts/tablesort.js"></script>
+      
+        <script src="../javascripts/tablewrap.js"></script>
+      
+        <script src="../javascripts/nav.js"></script>
       
     
   </body>

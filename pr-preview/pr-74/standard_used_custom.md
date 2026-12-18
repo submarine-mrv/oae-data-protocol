@@ -3,7 +3,7 @@ search:
   boost: 5.0
 ---
 
-# Slot: Standard used (custom) (standard_used_custom) 
+# Slot: Standard used (Custom) (standard_used_custom) 
 
 
 _Name of the standard used, when it is not in the list._
@@ -88,7 +88,7 @@ URI: [oae:standard_used_custom](https://schema.oaedata.org/standard_used_custom)
 ```yaml
 name: standard_used_custom
 description: Name of the standard used, when it is not in the list.
-title: Standard used (custom)
+title: Standard used (Custom)
 from_schema: https://schema.oaedata.org/OAEDataSchema
 rank: 1000
 owner: PHCalibration

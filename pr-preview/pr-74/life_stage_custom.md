@@ -3,7 +3,7 @@ search:
   boost: 5.0
 ---
 
-# Slot: Life Stage (custom) (life_stage_custom) 
+# Slot: Life Stage (Custom) (life_stage_custom) 
 
 
 _Custom life stage description when "other" is selected._
@@ -89,7 +89,7 @@ URI: [oae:life_stage_custom](https://schema.oaedata.org/life_stage_custom)
 ```yaml
 name: life_stage_custom
 description: Custom life stage description when "other" is selected.
-title: Life Stage (custom)
+title: Life Stage (Custom)
 from_schema: https://schema.oaedata.org/OAEDataSchema
 rank: 1000
 owner: MeasuredPhysiologicalFields

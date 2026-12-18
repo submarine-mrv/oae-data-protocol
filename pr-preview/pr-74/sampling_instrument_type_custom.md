@@ -3,7 +3,7 @@ search:
   boost: 5.0
 ---
 
-# Slot: Sampling instrument type (custom) (sampling_instrument_type_custom) 
+# Slot: Sampling instrument type (Custom) (sampling_instrument_type_custom) 
 
 <div data-search-exclude markdown="1">
 
@@ -96,7 +96,7 @@ URI: [oae:sampling_instrument_type_custom](https://schema.oaedata.org/sampling_i
 <details>
 ```yaml
 name: sampling_instrument_type_custom
-title: Sampling instrument type (custom)
+title: Sampling instrument type (Custom)
 from_schema: https://schema.oaedata.org/OAEDataSchema
 rank: 1000
 owner: MeasuredVariable

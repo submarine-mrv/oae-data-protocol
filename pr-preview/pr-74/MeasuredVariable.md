@@ -335,7 +335,7 @@ attributes:
     required: true
   sampling_instrument_type_custom:
     name: sampling_instrument_type_custom
-    title: Sampling instrument type (custom)
+    title: Sampling instrument type (Custom)
     from_schema: Variable
     rank: 1000
     domain_of:
@@ -440,7 +440,7 @@ attributes:
     required: true
   sampling_instrument_type_custom:
     name: sampling_instrument_type_custom
-    title: Sampling instrument type (custom)
+    title: Sampling instrument type (Custom)
     from_schema: Variable
     rank: 1000
     owner: MeasuredVariable

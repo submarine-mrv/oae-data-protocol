@@ -343,6 +343,9 @@
          "@type": "@id",
          "@id": "experiment_leads"
       },
+      "experiment_type_custom": {
+         "@id": "experiment_type_custom"
+      },
       "experiment_types": {
          "@context": {
             "text": "skos:notation",

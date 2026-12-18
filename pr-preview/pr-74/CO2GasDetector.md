@@ -317,7 +317,7 @@ attributes:
     equals_string: gas_analyzer
   instrument_type_custom:
     name: instrument_type_custom
-    title: Instrument type (custom)
+    title: Instrument type (Custom)
     from_schema: Instrument
     rank: 1000
     owner: CO2GasDetector
