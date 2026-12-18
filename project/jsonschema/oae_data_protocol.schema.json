@@ -77,7 +77,6 @@
             "description": "",
             "enum": [
                 "ctd_sensor",
-                "flow_through_system",
                 "thermosalinograph",
                 "salinometer_for_discrete_salinity_measurement",
                 "dic_analyzers_based_on_coulometers",
@@ -6620,7 +6619,6 @@
         "SamplingInstrumentType": {
             "description": "",
             "enum": [
-                "ctd_rosette",
                 "niskin_bottle",
                 "flow_through_system",
                 "flask_for_discrete_co2_measurement",

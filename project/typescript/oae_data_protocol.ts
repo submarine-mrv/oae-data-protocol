@@ -571,8 +571,6 @@ export enum PHCalibrationStandard {
 
 export enum SamplingInstrumentType {
     
-    /** A CTD rosette consists of a metal frame that houses a collection of sensors and water sampling bottles (e.g., Niskin) */
-    ctd_rosette = "ctd_rosette",
     /** A Niskin bottle is a type of sampling device used in oceanography to collect water samples at different depths. It is named after the inventor, Shale Niskin, who developed the device in the 1960s. */
     niskin_bottle = "niskin_bottle",
     /** A device that continuously supplies a flow of water either to an analytical instrument, over a sensor or from which samples may be drawn. */
@@ -596,8 +594,6 @@ export enum AnalyzingInstrumentType {
     
     /** A reusable instrument that always simultaneously measures conductivity and temperature (for salinity) and pressure (for depth). */
     ctd_sensor = "ctd_sensor",
-    /** A device that continuously supplies a flow of water either to an analytical instrument, over a sensor or from which samples may be drawn. */
-    flow_through_system = "flow_through_system",
     /** Temperature and conductivity sensors mounted on a sea-surface platform continuously measuring a surface water supply. */
     thermosalinograph = "thermosalinograph",
     /** Instruments that measure the salinity of a collected water sample based on its electrical conductivity or optical properties. */

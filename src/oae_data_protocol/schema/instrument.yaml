@@ -264,10 +264,6 @@ slots:
 enums:
   SamplingInstrumentType:
     permissible_values:
-      ctd_rosette:
-        description: >-
-          A CTD rosette consists of a metal frame that houses a collection of sensors and water sampling bottles
-          (e.g., Niskin)
       niskin_bottle:
         broad_mappings:
           - NVS_L05:30/
@@ -316,11 +312,6 @@ enums:
         description: >-
           A reusable instrument that always simultaneously measures conductivity and temperature (for salinity) and
           pressure (for depth).
-      flow_through_system:
-        meaning: NVS_L05:31/
-        description: >-
-          A device that continuously supplies a flow of water either to an analytical instrument, over a sensor or from
-          which samples may be drawn.
       thermosalinograph:
         meaning: NVS_L05:133/
         description: >-
