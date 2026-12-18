@@ -96,10 +96,10 @@ lint:
 [group('model development')]
 gen-doc: _gen-yaml && _add-artifacts
   @mkdir -p {{docdir}}
-  uv run gen-doc {{gen_doc_args}} -d {{docdir}} {{source_schema_path}}
+  uv run python scripts/gen_doc.py {{gen_doc_args}} -d {{docdir}} {{source_schema_path}}
   @# Rename gen-doc's class overview so it doesn't collide with the hand-written home
   mv {{docdir}}/index.md {{docdir}}/OAEDataSchema.md
-  @# What each vocabulary value means, with names for the NERC URIs (gen-doc truncates or omits them).
+  @# What each vocabulary value means, with names for the NERC URIs (gen-doc omits them).
   uv run python scripts/build_skill.py --vocabulary-page {{docdir}}/vocabulary-values.md
   @# Overlay hand-written explainer pages from src/docs/files/ (custom index pages,
   @# stylesheets, images, CNAME for GitHub Pages custom domain).

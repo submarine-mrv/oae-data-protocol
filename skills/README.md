@@ -12,9 +12,11 @@ between sources. The researcher imports the JSON into the Metadata Builder, fini
 exports the final file. The skill never fills a required field its sources don't support; missing
 values go in the report.
 
-It asks one thing the files can't answer: whether the project is new or already exists in the
-Metadata Builder. Everything else is drafted first and reported after. An interview mode was
-considered and left for later.
+Before drafting, it has the researcher state a plan: which of project, experiment and dataset metadata
+they want, what each experiment and dataset is in a few words, the project and experiment IDs, and
+which files belong to each item. It shows the plan back as a table for the researcher to confirm. It never picks the experiments or makes up an ID itself. One project's
+documents gave drafts with 3 to 12 experiments when it did. A request that states the whole plan is
+drafted without questions.
 
 ## Layout
 
@@ -114,6 +116,11 @@ outside this repo. The method:
 With only the schema, drafts validated but filled required fields with invented values (coordinates,
 removal potentials, QC steps) in every run. With the skill, they did not.
 
+The plan step is tested in conversation. A second model plays the researcher from a fact sheet (what
+they want, the IDs, one file held back until asked) and talks to the AI tool until the draft is written.
+Scripts then check that the draft holds exactly the listed experiments, validates, invents nothing, and
+that nothing was drafted before the plan was stated.
+
 ## Not done yet
 
 - Results on models other than Claude Sonnet, and on other AI tools. [Inspect AI](https://inspect.aisi.org.uk/)
@@ -122,4 +129,3 @@ removal potentials, QC steps) in every run. With the skill, they did not.
 - NetCDF input.
 - Updating part of an existing experiment or dataset. The Metadata Builder's import replaces an
   experiment whole and always adds datasets.
-- An interview mode that resolves gaps with the researcher before the draft is written.
