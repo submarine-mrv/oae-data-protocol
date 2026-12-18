@@ -1,6 +1,6 @@
 
 
-# Slot: Life Stage (custom) (life_stage_custom)
+# Slot: Life Stage (Custom) (life_stage_custom)
 
 
 _Custom life stage description when "other" is selected._
@@ -23,8 +23,8 @@ URI: [oae:life_stage_custom](https://schema.oaedata.org/life_stage_custom)
 
 | Name | Description | Modifies Slot |
 | --- | --- | --- |
-| [DiscretePhysiologicalVariable](DiscretePhysiologicalVariable.md) | Physiological response variable from discrete field samples (e.g., organism growth rates, calcification rates, gene expression from bottle or tissue samples collected in the field). |  no  |
 | [ContinuousPhysiologicalVariable](ContinuousPhysiologicalVariable.md) | Physiological response variable from continuous autonomous field sensors (e.g., respiration rates from deployed oxygen consumption monitors, heart rate from bio-loggers). |  no  |
+| [DiscretePhysiologicalVariable](DiscretePhysiologicalVariable.md) | Physiological response variable from discrete field samples (e.g., organism growth rates, calcification rates, gene expression from bottle or tissue samples collected in the field). |  no  |
 | [MeasuredPhysiologicalFields](MeasuredPhysiologicalFields.md) | Fields applied to all measured physiological variable types (discrete and continuous). Captures biological subject identification and experimental design information for organism response field studies. |  no  |
 
 
@@ -73,7 +73,7 @@ URI: [oae:life_stage_custom](https://schema.oaedata.org/life_stage_custom)
 ```yaml
 name: life_stage_custom
 description: Custom life stage description when "other" is selected.
-title: Life Stage (custom)
+title: Life Stage (Custom)
 from_schema: https://schema.oaedata.org/OAEDataSchema
 rank: 1000
 alias: life_stage_custom

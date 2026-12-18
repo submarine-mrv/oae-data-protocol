@@ -159,7 +159,7 @@ attributes:
     required: true
   model_component_type_custom:
     name: model_component_type_custom
-    title: Model Component Type (custom)
+    title: Model Component Type (Custom)
     from_schema: Model
     rank: 1000
     domain_of:
@@ -276,7 +276,7 @@ attributes:
     required: true
   model_component_type_custom:
     name: model_component_type_custom
-    title: Model Component Type (custom)
+    title: Model Component Type (Custom)
     from_schema: Model
     rank: 1000
     alias: model_component_type_custom

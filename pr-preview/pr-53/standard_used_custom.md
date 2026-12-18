@@ -1,6 +1,6 @@
 
 
-# Slot: Standard used (custom) (standard_used_custom)
+# Slot: Standard used (Custom) (standard_used_custom)
 
 
 _Name of the standard used, when it is not in the list._
@@ -23,8 +23,8 @@ URI: [oae:standard_used_custom](https://schema.oaedata.org/standard_used_custom)
 
 | Name | Description | Modifies Slot |
 | --- | --- | --- |
-| [DyeCalibration](DyeCalibration.md) | pH instrument calibration with an indicator dye standard. |  no  |
 | [PHCalibration](PHCalibration.md) | pH instrument calibration. Use this class directly for TRIS or other standards, and DyeCalibration when standard_used is dye. |  no  |
+| [DyeCalibration](DyeCalibration.md) | pH instrument calibration with an indicator dye standard. |  no  |
 
 
 
@@ -72,7 +72,7 @@ URI: [oae:standard_used_custom](https://schema.oaedata.org/standard_used_custom)
 ```yaml
 name: standard_used_custom
 description: Name of the standard used, when it is not in the list.
-title: Standard used (custom)
+title: Standard used (Custom)
 from_schema: https://schema.oaedata.org/OAEDataSchema
 rank: 1000
 alias: standard_used_custom

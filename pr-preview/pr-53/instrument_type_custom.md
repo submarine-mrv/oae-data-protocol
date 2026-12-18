@@ -1,6 +1,6 @@
 
 
-# Slot: Instrument type (custom) (instrument_type_custom)
+# Slot: Instrument type (Custom) (instrument_type_custom)
 
 
 
@@ -18,11 +18,11 @@ URI: [oae:instrument_type_custom](https://schema.oaedata.org/instrument_type_cus
 
 | Name | Description | Modifies Slot |
 | --- | --- | --- |
-| [AnalyzingInstrument](AnalyzingInstrument.md) | Base class for scientific instruments used in analyzing samples for measurement. |  no  |
 | [CO2GasDetector](CO2GasDetector.md) | CO2 gas detector with standard gas calibration. |  no  |
 | [PHInstrument](PHInstrument.md) | pH measurement instrument with dye-based calibration. |  no  |
-| [ContinuousCO2GasDetector](ContinuousCO2GasDetector.md) | CO2 gas detector for continuous measurements, with measurement frequency. |  no  |
 | [CRMInstrument](CRMInstrument.md) | Instrument calibrated with Certified Reference Materials, used for DIC and TA measurements. |  no  |
+| [AnalyzingInstrument](AnalyzingInstrument.md) | Base class for scientific instruments used in analyzing samples for measurement. |  no  |
+| [ContinuousCO2GasDetector](ContinuousCO2GasDetector.md) | CO2 gas detector for continuous measurements, with measurement frequency. |  no  |
 
 
 
@@ -69,7 +69,7 @@ URI: [oae:instrument_type_custom](https://schema.oaedata.org/instrument_type_cus
 <details>
 ```yaml
 name: instrument_type_custom
-title: Instrument type (custom)
+title: Instrument type (Custom)
 from_schema: https://schema.oaedata.org/OAEDataSchema
 rank: 1000
 alias: instrument_type_custom

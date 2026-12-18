@@ -23,12 +23,12 @@ URI: [oae:experiment_type_custom](https://schema.oaedata.org/experiment_type_cus
 
 | Name | Description | Modifies Slot |
 | --- | --- | --- |
-| [Tracer](Tracer.md) | Additional metadata that applies to experiments where a tracer study was conducted |  no  |
-| [InSituExperiment](InSituExperiment.md) | Experiment metadata for in-situ studies (interventions, tracer studies, etc.). Contains fields specific to field-based experiments that don't apply to model experiments. |  no  |
-| [Model](Model.md) | A computational model experiment related to OAE. |  no  |
-| [Intervention](Intervention.md) | Additional metadata that applies to experiments where an intervention, such as an alkalinity addition, was conducted. |  no  |
-| [InterventionWithTracer](InterventionWithTracer.md) | Additional metadata that applies to hybrid experiments where an intervention was conducted simultaneously alongside a tracer study, using the same instrumentation. |  no  |
 | [Experiment](Experiment.md) | Abstract base class for all experiment types. Contains fields common to both in-situ and model experiments. |  no  |
+| [InterventionWithTracer](InterventionWithTracer.md) | Additional metadata that applies to hybrid experiments where an intervention was conducted simultaneously alongside a tracer study, using the same instrumentation. |  no  |
+| [Intervention](Intervention.md) | Additional metadata that applies to experiments where an intervention, such as an alkalinity addition, was conducted. |  no  |
+| [Tracer](Tracer.md) | Additional metadata that applies to experiments where a tracer study was conducted |  no  |
+| [Model](Model.md) | A computational model experiment related to OAE. |  no  |
+| [InSituExperiment](InSituExperiment.md) | Experiment metadata for in-situ studies (interventions, tracer studies, etc.). Contains fields specific to field-based experiments that don't apply to model experiments. |  no  |
 
 
 

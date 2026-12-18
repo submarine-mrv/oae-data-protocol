@@ -40,7 +40,7 @@ URI: [AnalyzingInstrumentType](AnalyzingInstrumentType.md)
 | scanning_electron_microscopes | None | A scanning electron microscope (SEM) is a type of microscope that uses a focused beam of electrons to create high-resolution images of the surface of a specimen. |
 | flow_cytometers | NVS_L05:LAB37/ | Instruments that suspend cells in a stream of fluid past detection sensors whilst illuminating them with laser light. Used for cell counting, sorting, biomarker detection and protein engineering. |
 | edna_sampler | None | Environmental DNA (eDNA) samplers: used to collect and analyze genetic material shed by marine organisms, which can provide information about their distribution, abundance, and diversity. |
-| gas_analyzer | None | TBD |
+| gas_analyzer | None | An instrument that measures the concentration of a gas, such as CO2, in a gas stream, for example a non-dispersive infrared (NDIR) analyzer measuring air equilibrated with seawater. |
 | other | None |  |
 
 
@@ -110,12 +110,16 @@ permissible_values:
       often coupled with computer-controlled automated dynamic headspace analyzers
       that extracts total carbon dioxide from seawater using Single-Operator Multiparameter
       Metabolic Analyzers (SOMMAs).
+    broad_mappings:
+    - NVS_L05:86/
   dic_analyzers_based_on_co2_gas_detectors:
     text: dic_analyzers_based_on_co2_gas_detectors
     description: DIC analyzers based on a CO2 gas detector including Non-dispersive
       infrared absorption (NDIR) (e.g., Licor LI-850), Cavity Enhanced Absorption
       Spectroscopy (e.g., Licor's LI-7815), and Cavity Ring-Down Spectroscopy (CRDS)
       (e.g., Picarro G2131i) detectors.
+    broad_mappings:
+    - NVS_L05:86/
   autonomous_dic_sensor:
     text: autonomous_dic_sensor
     description: Autonomous dissolved inorganic carbon (DIC) sensors are devices that
@@ -163,6 +167,8 @@ permissible_values:
     text: handheld_ph_spectrophotometer
     description: One example of a handheld pH spectrophotometer is the "pHyter". Refer
       to Pardis et al. (2022) for more details.
+    broad_mappings:
+    - NVS_L05:LAB20/
   ph_electrode:
     text: ph_electrode
     description: A pH electrode, sometimes referred to as a pH probe or pH sensor,
@@ -281,7 +287,9 @@ permissible_values:
       distribution, abundance, and diversity.'
   gas_analyzer:
     text: gas_analyzer
-    description: TBD
+    description: An instrument that measures the concentration of a gas, such as CO2,
+      in a gas stream, for example a non-dispersive infrared (NDIR) analyzer measuring
+      air equilibrated with seawater.
   other:
     text: other
 

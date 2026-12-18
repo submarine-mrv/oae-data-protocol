@@ -23,8 +23,8 @@ URI: [oae:standard_type_and_production](https://schema.oaedata.org/standard_type
 
 | Name | Description | Modifies Slot |
 | --- | --- | --- |
-| [DyeCalibration](DyeCalibration.md) | pH instrument calibration with an indicator dye standard. |  no  |
 | [PHCalibration](PHCalibration.md) | pH instrument calibration. Use this class directly for TRIS or other standards, and DyeCalibration when standard_used is dye. |  no  |
+| [DyeCalibration](DyeCalibration.md) | pH instrument calibration with an indicator dye standard. |  no  |
 
 
 

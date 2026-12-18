@@ -13,7 +13,7 @@ URI: [ExperimentType](ExperimentType.md)
 
 | Value | Meaning | Description |
 | --- | --- | --- |
-| baseline | None | Baseline refers to the initial set of data or observations describing the environmental or experimental conditions before or independently of an intervention or modification. This baseline field data serve as a reference point for comparing intervention measurements, allowing for the assessment of the effectiveness and impacts of the interventions over time, such as changes in ocean alkalinity, CO₂ absorption, or ecosystem health. |
+| baseline | None | Baseline refers to the initial set of data or observations describing the environmental or experimental conditions before or independently of an intervention. This baseline field data serve as a reference point for comparing intervention measurements, allowing for the assessment of the effectiveness and impacts of the interventions over time, such as changes in ocean alkalinity, CO₂ absorption, or ecosystem health. |
 | control | None | A control site refers to a designated area in proximity to an intervention site, with shared characteristic waters, but that remains unaffected by the intervention, serving as a ‘control’ for comparison during and following intervention. The purpose of a control site is to isolate and account for natural variability in oceanographic conditions, biogeochemical processes, and carbon fluxes, enabling the evaluation of changes directly attributable to intervention activities. |
 | intervention | None | An intervention refers to the intentional action or process applied to the ocean to alter its chemical or physical properties in order to enhance its capacity for carbon dioxide removal. This could include adding alkaline substances to the water or implementing other methods aimed at increasing ocean alkalinity and improving the ocean's ability to absorb and store atmospheric CO₂. |
 | tracer_study | None | A tracer study refers to the deliberate release of a substance that can be easily measured, such as a fluorescent dye (e.g., rhodamine) or an inert gas (e.g., SF₆), to track how water moves, mixes and dilutes at a site. Tracer studies are often conducted before or alongside an intervention to predict or follow where added alkalinity travels and to guide monitoring design. A tracer study and an intervention can be documented as one experiment only when they share the same delivery mechanism and dosing regimen. |
@@ -64,11 +64,11 @@ permissible_values:
   baseline:
     text: baseline
     description: Baseline refers to the initial set of data or observations describing
-      the environmental or experimental conditions before or independently of an intervention
-      or modification. This baseline field data serve as a reference point for comparing
-      intervention measurements, allowing for the assessment of the effectiveness
-      and impacts of the interventions over time, such as changes in ocean alkalinity,
-      CO₂ absorption, or ecosystem health.
+      the environmental or experimental conditions before or independently of an intervention.
+      This baseline field data serve as a reference point for comparing intervention
+      measurements, allowing for the assessment of the effectiveness and impacts of
+      the interventions over time, such as changes in ocean alkalinity, CO₂ absorption,
+      or ecosystem health.
   control:
     text: control
     description: A control site refers to a designated area in proximity to an intervention

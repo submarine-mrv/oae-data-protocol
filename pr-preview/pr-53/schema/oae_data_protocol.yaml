@@ -364,7 +364,8 @@ enums:
         text: flow_thru
         description: Continuous measurements from seawater pumped through instruments,
           either on a moving vessel (underway system) or at a fixed site (e.g., pier,
-          intake or outfall).
+          intake or outfall). Use platform type to record whether the platform was
+          moving
       pigment:
         text: pigment
         description: For laboratory measured pigment data (e.g. fluorometry, spectrophotometry,
@@ -417,9 +418,8 @@ enums:
         description: For measurements captured via net (e.g., zooplankton via MOCNESS)
       other:
         text: other
-        description: For data types not included in the controlled vocabulary. Please
-          fill in a the `dataset_type_custom` field with a more specific name for
-          the custom mCDR data type.
+        description: For data types not included in the controlled vocabulary. Give
+          a more specific name for the data type in `dataset_type_custom`.
   MCDRPathway:
     name: MCDRPathway
     definition_uri: https://schema.oaedata.org/MCDRPathway
@@ -481,10 +481,10 @@ enums:
         text: baseline
         description: "Baseline refers to the initial set of data or observations describing\
           \ the environmental or experimental conditions before or independently of\
-          \ an intervention or modification. This baseline field data serve as a reference\
-          \ point for comparing intervention measurements, allowing for the assessment\
-          \ of the effectiveness and impacts of the interventions over time, such\
-          \ as changes in ocean alkalinity, CO\u2082 absorption, or ecosystem health."
+          \ an intervention. This baseline field data serve as a reference point for\
+          \ comparing intervention measurements, allowing for the assessment of the\
+          \ effectiveness and impacts of the interventions over time, such as changes\
+          \ in ocean alkalinity, CO\u2082 absorption, or ecosystem health."
       control:
         text: control
         description: "A control site refers to a designated area in proximity to an\
@@ -610,14 +610,14 @@ enums:
     permissible_values:
       static_point_source:
         text: static_point_source
-        description: A single dosing location that does not move, such as an outfall
-          pipe from a static platform. The dosing rate may change over time.
+        description: A single dosing location such as an outflow from a static platform
+          with a pipe.
         title: Static Point Source
       variable_point_source:
         text: variable_point_source
-        description: 'A dosing location that moves: a single location at each time
-          step, such as an outflow from a mobile platform such as a ship or surface
-          vessel. "Variable" refers to the location, not the dosing rate.'
+        description: A mobile dosing regimen described by a single location at each
+          time step, such as an outflow from a mobile platform such as a ship or surface
+          vessel.
         title: Variable Point Source
       static_distributed:
         text: static_distributed
@@ -2037,12 +2037,16 @@ enums:
           They are often coupled with computer-controlled automated dynamic headspace
           analyzers that extracts total carbon dioxide from seawater using Single-Operator
           Multiparameter Metabolic Analyzers (SOMMAs).
+        broad_mappings:
+        - NVS_L05:86/
       dic_analyzers_based_on_co2_gas_detectors:
         text: dic_analyzers_based_on_co2_gas_detectors
         description: DIC analyzers based on a CO2 gas detector including Non-dispersive
           infrared absorption (NDIR) (e.g., Licor LI-850), Cavity Enhanced Absorption
           Spectroscopy (e.g., Licor's LI-7815), and Cavity Ring-Down Spectroscopy
           (CRDS) (e.g., Picarro G2131i) detectors.
+        broad_mappings:
+        - NVS_L05:86/
       autonomous_dic_sensor:
         text: autonomous_dic_sensor
         description: Autonomous dissolved inorganic carbon (DIC) sensors are devices
@@ -2091,6 +2095,8 @@ enums:
         text: handheld_ph_spectrophotometer
         description: One example of a handheld pH spectrophotometer is the "pHyter".
           Refer to Pardis et al. (2022) for more details.
+        broad_mappings:
+        - NVS_L05:LAB20/
       ph_electrode:
         text: ph_electrode
         description: A pH electrode, sometimes referred to as a pH probe or pH sensor,
@@ -2211,7 +2217,9 @@ enums:
           about their distribution, abundance, and diversity.'
       gas_analyzer:
         text: gas_analyzer
-        description: TBD
+        description: An instrument that measures the concentration of a gas, such
+          as CO2, in a gas stream, for example a non-dispersive infrared (NDIR) analyzer
+          measuring air equilibrated with seawater.
       other:
         text: other
   CalibrationLocation:
@@ -3948,7 +3956,7 @@ slots:
     required: true
   measuredVariable__sampling_instrument_type_custom:
     name: measuredVariable__sampling_instrument_type_custom
-    title: Sampling instrument type (custom)
+    title: Sampling instrument type (Custom)
     from_schema: Variable
     slot_uri: oae:sampling_instrument_type_custom
     alias: sampling_instrument_type_custom
@@ -4259,7 +4267,7 @@ slots:
   socioeconomicVariable__social_study_type_custom:
     name: socioeconomicVariable__social_study_type_custom
     description: Custom study type description when "other" is selected.
-    title: Social Study Type (custom)
+    title: Social Study Type (Custom)
     from_schema: Variable
     slot_uri: oae:social_study_type_custom
     alias: social_study_type_custom
@@ -4422,7 +4430,7 @@ slots:
   measuredPhysiologicalFields__life_stage_custom:
     name: measuredPhysiologicalFields__life_stage_custom
     description: Custom life stage description when "other" is selected.
-    title: Life Stage (custom)
+    title: Life Stage (Custom)
     from_schema: Variable
     slot_uri: oae:life_stage_custom
     alias: life_stage_custom
@@ -4941,7 +4949,7 @@ slots:
     required: true
   modelComponent__model_component_type_custom:
     name: modelComponent__model_component_type_custom
-    title: Model Component Type (custom)
+    title: Model Component Type (Custom)
     from_schema: Model
     slot_uri: oae:model_component_type_custom
     alias: model_component_type_custom
@@ -5284,7 +5292,7 @@ slots:
     required: true
   analyzingInstrument__instrument_type_custom:
     name: analyzingInstrument__instrument_type_custom
-    title: Instrument type (custom)
+    title: Instrument type (Custom)
     from_schema: Instrument
     slot_uri: oae:instrument_type_custom
     alias: instrument_type_custom
@@ -5714,7 +5722,7 @@ slots:
   pHCalibration__standard_used_custom:
     name: pHCalibration__standard_used_custom
     description: Name of the standard used, when it is not in the list.
-    title: Standard used (custom)
+    title: Standard used (Custom)
     from_schema: Calibration
     slot_uri: oae:standard_used_custom
     alias: standard_used_custom
@@ -8633,7 +8641,7 @@ classes:
         required: true
       sampling_instrument_type_custom:
         name: sampling_instrument_type_custom
-        title: Sampling instrument type (custom)
+        title: Sampling instrument type (Custom)
         range: string
     class_uri: oae:MeasuredVariable
   DiscreteMeasuredVariable:
@@ -9587,7 +9595,7 @@ classes:
       social_study_type_custom:
         name: social_study_type_custom
         description: Custom study type description when "other" is selected.
-        title: Social Study Type (custom)
+        title: Social Study Type (Custom)
         range: string
       social_study_site_characterization:
         name: social_study_site_characterization
@@ -9778,7 +9786,7 @@ classes:
       life_stage_custom:
         name: life_stage_custom
         description: Custom life stage description when "other" is selected.
-        title: Life Stage (custom)
+        title: Life Stage (Custom)
         range: string
     class_uri: oae:MeasuredPhysiologicalFields
   MeasuredCO2Fields:
@@ -10340,7 +10348,7 @@ classes:
         required: true
       model_component_type_custom:
         name: model_component_type_custom
-        title: Model Component Type (custom)
+        title: Model Component Type (Custom)
         range: string
       name:
         name: name
@@ -10574,7 +10582,7 @@ classes:
         required: true
       instrument_type_custom:
         name: instrument_type_custom
-        title: Instrument type (custom)
+        title: Instrument type (Custom)
         range: string
       serial_number:
         name: serial_number
@@ -11018,7 +11026,7 @@ classes:
       standard_used_custom:
         name: standard_used_custom
         description: Name of the standard used, when it is not in the list.
-        title: Standard used (custom)
+        title: Standard used (Custom)
         range: string
       standard_type_and_production:
         name: standard_type_and_production
@@ -11200,7 +11208,7 @@ classes:
     class_uri: oae:ContinuousStandardGas
 metamodel_version: 1.7.0
 source_file: oae_data_protocol.yaml
-source_file_date: '2026-12-18T22:28:22'
+source_file_date: '2026-12-18T23:06:27'
 source_file_size: 2699
-generation_date: '2026-12-18T22:28:34'
+generation_date: '2026-12-18T23:06:38'
 

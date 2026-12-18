@@ -16,7 +16,7 @@ URI: [DatasetType](DatasetType.md)
 | dosing | None | Variables such as dosing_onoff, dosing_rate, and flow_rate should be included here. |
 | cast | None | Vertical profiles (e.g., optical packages, CTD) |
 | bottle | None | Any other types of measurements from water samples collected at discrete depths (e.g., nutrients) |
-| flow_thru | None | Continuous measurements from seawater pumped through instruments, either on a moving vessel (underway system) or at a fixed site (e.g., pier, intake or outfall). |
+| flow_thru | None | Continuous measurements from seawater pumped through instruments, either on a moving vessel (underway system) or at a fixed site (e.g., pier, intake or outfall). Use platform type to record whether the platform was moving |
 | pigment | None | For laboratory measured pigment data (e.g. fluorometry, spectrophotometry, HPLC) |
 | marine_snow_catcher | None | For various types of marine snow catcher data |
 | mooring | None | Moored and buoy data |
@@ -32,7 +32,7 @@ URI: [DatasetType](DatasetType.md)
 | model_output | None | Data output from model experiments |
 | socioeconomic | None | Information (quantitative or qualitative) from socioeconomic studies |
 | net_tow | None | For measurements captured via net (e.g., zooplankton via MOCNESS) |
-| other | None | For data types not included in the controlled vocabulary. Please fill in a the `dataset_type_custom` field with a more specific name for the custom mCDR data type. |
+| other | None | For data types not included in the controlled vocabulary. Give a more specific name for the data type in `dataset_type_custom`. |
 
 
 
@@ -90,7 +90,7 @@ permissible_values:
     text: flow_thru
     description: Continuous measurements from seawater pumped through instruments,
       either on a moving vessel (underway system) or at a fixed site (e.g., pier,
-      intake or outfall).
+      intake or outfall). Use platform type to record whether the platform was moving
   pigment:
     text: pigment
     description: For laboratory measured pigment data (e.g. fluorometry, spectrophotometry,
@@ -141,9 +141,8 @@ permissible_values:
     description: For measurements captured via net (e.g., zooplankton via MOCNESS)
   other:
     text: other
-    description: For data types not included in the controlled vocabulary. Please
-      fill in a the `dataset_type_custom` field with a more specific name for the
-      custom mCDR data type.
+    description: For data types not included in the controlled vocabulary. Give a
+      more specific name for the data type in `dataset_type_custom`.
 
 ```
 </details>
