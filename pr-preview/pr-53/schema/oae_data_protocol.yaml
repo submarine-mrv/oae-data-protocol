@@ -362,7 +362,9 @@ enums:
           at discrete depths (e.g., nutrients)
       flow_thru:
         text: flow_thru
-        description: Continuous data (e.g., shipboard, underway flow through system)
+        description: Continuous measurements from seawater pumped through instruments,
+          either on a moving vessel (underway system) or at a fixed site (e.g., pier,
+          intake or outfall).
       pigment:
         text: pigment
         description: For laboratory measured pigment data (e.g. fluorometry, spectrophotometry,
@@ -413,10 +415,6 @@ enums:
       net_tow:
         text: net_tow
         description: For measurements captured via net (e.g., zooplankton via MOCNESS)
-      underway:
-        text: underway
-        description: Data collected continuously from a moving platform (e.g., ship
-          underway system sampling surface seawater during transit).
       other:
         text: other
         description: For data types not included in the controlled vocabulary. Please
@@ -11202,7 +11200,7 @@ classes:
     class_uri: oae:ContinuousStandardGas
 metamodel_version: 1.7.0
 source_file: oae_data_protocol.yaml
-source_file_date: '2026-12-18T22:19:28'
+source_file_date: '2026-12-18T22:28:22'
 source_file_size: 2699
-generation_date: '2026-12-18T22:19:41'
+generation_date: '2026-12-18T22:28:34'
 

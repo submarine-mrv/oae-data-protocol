@@ -94,7 +94,7 @@ Type of dataset being submitted. This usually
 - `dosing`: Variables such as dosing_onoff, dosing_rate, and flow_rate should be included here.
 - `cast`: Vertical profiles (e.g., optical packages, CTD)
 - `bottle`: Any other types of measurements from water samples collected at discrete depths (e.g., nutrients)
-- `flow_thru`: Continuous data (e.g., shipboard, underway flow through system)
+- `flow_thru`: Continuous measurements from seawater pumped through instruments, either on a moving vessel (underway system) or at a fixed site (e.g., pier, intake or outfall).
 - `pigment`: For laboratory measured pigment data (e.g. fluorometry, spectrophotometry, HPLC)
 - `marine_snow_catcher`: For various types of marine snow catcher data
 - `mooring`: Moored and buoy data
@@ -110,7 +110,6 @@ Type of dataset being submitted. This usually
 - `model_output`: Data output from model experiments
 - `socioeconomic`: Information (quantitative or qualitative) from socioeconomic studies
 - `net_tow`: For measurements captured via net (e.g., zooplankton via MOCNESS)
-- `underway`: Data collected continuously from a moving platform (e.g., ship underway system sampling surface seawater during transit).
 - `other`: For data types not included in the controlled vocabulary. Please fill in a the `dataset_type_custom` field with a more specific name for the custom mCDR data type.
 
 ## DosingDeliveryType

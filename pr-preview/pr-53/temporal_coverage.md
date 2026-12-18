@@ -23,9 +23,9 @@ URI: [schema:temporalCoverage](http://schema.org/temporalCoverage)
 
 | Name | Description | Modifies Slot |
 | --- | --- | --- |
-| [ExternalProject](ExternalProject.md) | A research project that is not directly managed by the OAE project, but whose location is proximal to the OAE project and whose data may be relevant to understanding the context or impacts of OAE activities. |  no  |
-| [Project](Project.md) | A project conducting OAE field trials or modeling. |  yes  |
 | [FieldDataset](FieldDataset.md) | A field or observational dataset related to an OAE experiment. Contains fields specific to in-situ data collection such as platform information, calibration files, QC flags, and measured variables. |  no  |
+| [Project](Project.md) | A project conducting OAE field trials or modeling. |  yes  |
+| [ExternalProject](ExternalProject.md) | A research project that is not directly managed by the OAE project, but whose location is proximal to the OAE project and whose data may be relevant to understanding the context or impacts of OAE activities. |  no  |
 
 
 

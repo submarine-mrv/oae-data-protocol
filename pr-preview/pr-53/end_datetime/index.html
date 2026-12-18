@@ -1594,8 +1594,13 @@
 </thead>
 <tbody>
 <tr>
-<td><a href="../ModelOutputDataset/">ModelOutputDataset</a></td>
-<td>A model simulation output dataset. Contains fields specific to computational model output including simulation configuration, output variables, and hardware information.</td>
+<td><a href="../Tracer/">Tracer</a></td>
+<td>Additional metadata that applies to experiments where a tracer study was conducted</td>
+<td>no</td>
+</tr>
+<tr>
+<td><a href="../InSituExperiment/">InSituExperiment</a></td>
+<td>Experiment metadata for in-situ studies (interventions, tracer studies, etc.). Contains fields specific to field-based experiments that don't apply to model experiments.</td>
 <td>no</td>
 </tr>
 <tr>
@@ -1604,28 +1609,23 @@
 <td>no</td>
 </tr>
 <tr>
-<td><a href="../InterventionWithTracer/">InterventionWithTracer</a></td>
-<td>Additional metadata that applies to hybrid experiments where an intervention was conducted simultaneously alongside a tracer study, using the same instrumentation.</td>
-<td>no</td>
-</tr>
-<tr>
-<td><a href="../Experiment/">Experiment</a></td>
-<td>Abstract base class for all experiment types. Contains fields common to both in-situ and model experiments.</td>
-<td>no</td>
-</tr>
-<tr>
 <td><a href="../Intervention/">Intervention</a></td>
 <td>Additional metadata that applies to experiments where an intervention, such as an alkalinity addition, was conducted.</td>
 <td>no</td>
 </tr>
 <tr>
-<td><a href="../Tracer/">Tracer</a></td>
-<td>Additional metadata that applies to experiments where a tracer study was conducted</td>
+<td><a href="../InterventionWithTracer/">InterventionWithTracer</a></td>
+<td>Additional metadata that applies to hybrid experiments where an intervention was conducted simultaneously alongside a tracer study, using the same instrumentation.</td>
 <td>no</td>
 </tr>
 <tr>
-<td><a href="../InSituExperiment/">InSituExperiment</a></td>
-<td>Experiment metadata for in-situ studies (interventions, tracer studies, etc.). Contains fields specific to field-based experiments that don't apply to model experiments.</td>
+<td><a href="../ModelOutputDataset/">ModelOutputDataset</a></td>
+<td>A model simulation output dataset. Contains fields specific to computational model output including simulation configuration, output variables, and hardware information.</td>
+<td>no</td>
+</tr>
+<tr>
+<td><a href="../Experiment/">Experiment</a></td>
+<td>Abstract base class for all experiment types. Contains fields common to both in-situ and model experiments.</td>
 <td>no</td>
 </tr>
 </tbody>
