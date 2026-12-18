@@ -32,7 +32,7 @@ classes:
         range: AnalyzingInstrumentType
         required: true
       instrument_type_custom:
-        title: Instrument type (custom)
+        title: Instrument type (Custom)
         range: string
       serial_number:
         title: Serial number

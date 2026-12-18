@@ -68,7 +68,7 @@ classes:
         range: ModelComponentType
         required: true
       model_component_type_custom:
-        title: Model Component Type (custom)
+        title: Model Component Type (Custom)
         range: string
       name:
         title: Component Name

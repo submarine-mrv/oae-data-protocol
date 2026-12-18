@@ -22,7 +22,10 @@ enums:
       bottle:
         description: "Any other types of measurements from water samples collected at discrete depths (e.g., nutrients)"
       flow_thru:
-        description: "Continuous data (e.g., shipboard, underway flow through system)"
+        description: >-
+          Continuous measurements from seawater pumped through instruments, either on a moving vessel (underway
+          system) or at a fixed site (e.g., pier, intake or outfall). Use platform type to record whether the
+          platform was moving
       pigment:
         description: "For laboratory measured pigment data (e.g. fluorometry, spectrophotometry, HPLC)"
       marine_snow_catcher:
@@ -61,8 +64,8 @@ enums:
           system sampling surface seawater during transit).
       other:
         description: >-
-          For data types not included in the controlled vocabulary. Please fill in a the `dataset_type_custom` field
-          with a more specific name for the custom mCDR data type.
+          For data types not included in the controlled vocabulary. Give a more specific name for the data type in
+          `dataset_type_custom`.
   MCDRPathway:
     title: MCDR Pathway
     description: "Type of marine Carbon Dioxide Removal (mCDR) pathways."
@@ -92,7 +95,7 @@ enums:
       baseline:
         description: >-
           Baseline refers to the initial set of data or observations describing the environmental or experimental
-          conditions before or independently of an intervention or modification. This baseline field data serve as a
+          conditions before or independently of an intervention. This baseline field data serve as a
           reference point for comparing intervention measurements, allowing for the assessment of the effectiveness
           and impacts of the interventions over time, such as changes in ocean alkalinity, CO₂ absorption, or
           ecosystem health.
@@ -185,13 +188,12 @@ enums:
       static_point_source:
         title: "Static Point Source"
         description: >-
-          A single dosing location that does not move, such as an outfall pipe from a static platform. The dosing rate
-          may change over time.
+          A single dosing location such as an outflow from a static platform with a pipe.
       variable_point_source:
         title: "Variable Point Source"
         description: >-
-          A dosing location that moves: a single location at each time step, such as an outflow from a mobile
-          platform such as a ship or surface vessel. "Variable" refers to the location, not the dosing rate.
+          A mobile dosing regimen described by a single location at each time step, such as an outflow from a mobile
+          platform such as a ship or surface vessel.
       static_distributed:
         title: "Static Distributed"
         description: >-

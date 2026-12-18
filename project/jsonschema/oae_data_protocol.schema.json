@@ -42,7 +42,7 @@
                     "title": "Instrument type"
                 },
                 "instrument_type_custom": {
-                    "title": "Instrument type (custom)",
+                    "title": "Instrument type (Custom)",
                     "type": "string"
                 },
                 "manufacturer": {
@@ -242,7 +242,7 @@
                     "type": "string"
                 },
                 "instrument_type_custom": {
-                    "title": "Instrument type (custom)",
+                    "title": "Instrument type (Custom)",
                     "type": "string"
                 },
                 "manufacturer": {
@@ -360,7 +360,7 @@
                     "title": "Instrument type"
                 },
                 "instrument_type_custom": {
-                    "title": "Instrument type (custom)",
+                    "title": "Instrument type (Custom)",
                     "type": "string"
                 },
                 "manufacturer": {
@@ -709,7 +709,7 @@
                     "type": "string"
                 },
                 "instrument_type_custom": {
-                    "title": "Instrument type (custom)",
+                    "title": "Instrument type (Custom)",
                     "type": "string"
                 },
                 "manufacturer": {
@@ -899,7 +899,7 @@
                     "title": "Sampling instrument type"
                 },
                 "sampling_instrument_type_custom": {
-                    "title": "Sampling instrument type (custom)",
+                    "title": "Sampling instrument type (Custom)",
                     "type": "string"
                 },
                 "sampling_method": {
@@ -1096,7 +1096,7 @@
                     "title": "Sampling instrument type"
                 },
                 "sampling_instrument_type_custom": {
-                    "title": "Sampling instrument type (custom)",
+                    "title": "Sampling instrument type (Custom)",
                     "type": "string"
                 },
                 "sampling_method": {
@@ -1261,7 +1261,7 @@
                     "title": "Sampling instrument type"
                 },
                 "sampling_instrument_type_custom": {
-                    "title": "Sampling instrument type (custom)",
+                    "title": "Sampling instrument type (Custom)",
                     "type": "string"
                 },
                 "sampling_method": {
@@ -1429,7 +1429,7 @@
                     "title": "Sampling instrument type"
                 },
                 "sampling_instrument_type_custom": {
-                    "title": "Sampling instrument type (custom)",
+                    "title": "Sampling instrument type (Custom)",
                     "type": "string"
                 },
                 "sampling_method": {
@@ -1547,7 +1547,7 @@
                 },
                 "life_stage_custom": {
                     "description": "Custom life stage description when \"other\" is selected.",
-                    "title": "Life Stage (custom)",
+                    "title": "Life Stage (Custom)",
                     "type": "string"
                 },
                 "long_name": {
@@ -1608,7 +1608,7 @@
                     "title": "Sampling instrument type"
                 },
                 "sampling_instrument_type_custom": {
-                    "title": "Sampling instrument type (custom)",
+                    "title": "Sampling instrument type (Custom)",
                     "type": "string"
                 },
                 "sampling_method": {
@@ -1783,7 +1783,7 @@
                     "title": "Sampling instrument type"
                 },
                 "sampling_instrument_type_custom": {
-                    "title": "Sampling instrument type (custom)",
+                    "title": "Sampling instrument type (Custom)",
                     "type": "string"
                 },
                 "sampling_method": {
@@ -2008,7 +2008,7 @@
                     "title": "Sampling instrument type"
                 },
                 "sampling_instrument_type_custom": {
-                    "title": "Sampling instrument type (custom)",
+                    "title": "Sampling instrument type (Custom)",
                     "type": "string"
                 },
                 "sampling_method": {
@@ -2420,7 +2420,7 @@
                     "title": "Sampling instrument type"
                 },
                 "sampling_instrument_type_custom": {
-                    "title": "Sampling instrument type (custom)",
+                    "title": "Sampling instrument type (Custom)",
                     "type": "string"
                 },
                 "sampling_method": {
@@ -2616,7 +2616,7 @@
                     "title": "Sampling instrument type"
                 },
                 "sampling_instrument_type_custom": {
-                    "title": "Sampling instrument type (custom)",
+                    "title": "Sampling instrument type (Custom)",
                     "type": "string"
                 },
                 "sampling_method": {
@@ -2772,7 +2772,7 @@
                     "title": "Sampling instrument type"
                 },
                 "sampling_instrument_type_custom": {
-                    "title": "Sampling instrument type (custom)",
+                    "title": "Sampling instrument type (Custom)",
                     "type": "string"
                 },
                 "sampling_method": {
@@ -2939,7 +2939,7 @@
                     "title": "Sampling instrument type"
                 },
                 "sampling_instrument_type_custom": {
-                    "title": "Sampling instrument type (custom)",
+                    "title": "Sampling instrument type (Custom)",
                     "type": "string"
                 },
                 "sampling_method": {
@@ -3058,7 +3058,7 @@
                 },
                 "life_stage_custom": {
                     "description": "Custom life stage description when \"other\" is selected.",
-                    "title": "Life Stage (custom)",
+                    "title": "Life Stage (Custom)",
                     "type": "string"
                 },
                 "long_name": {
@@ -3114,7 +3114,7 @@
                     "title": "Sampling instrument type"
                 },
                 "sampling_instrument_type_custom": {
-                    "title": "Sampling instrument type (custom)",
+                    "title": "Sampling instrument type (Custom)",
                     "type": "string"
                 },
                 "sampling_method": {
@@ -3278,7 +3278,7 @@
                     "title": "Sampling instrument type"
                 },
                 "sampling_instrument_type_custom": {
-                    "title": "Sampling instrument type (custom)",
+                    "title": "Sampling instrument type (Custom)",
                     "type": "string"
                 },
                 "sampling_method": {
@@ -3474,7 +3474,7 @@
                     "title": "Sampling instrument type"
                 },
                 "sampling_instrument_type_custom": {
-                    "title": "Sampling instrument type (custom)",
+                    "title": "Sampling instrument type (Custom)",
                     "type": "string"
                 },
                 "sampling_method": {
@@ -3691,7 +3691,7 @@
                 },
                 "standard_used_custom": {
                     "description": "Name of the standard used, when it is not in the list.",
-                    "title": "Standard used (custom)",
+                    "title": "Standard used (Custom)",
                     "type": "string"
                 },
                 "technique_description": {
@@ -4335,7 +4335,7 @@
                     "title": "Sampling instrument type"
                 },
                 "sampling_instrument_type_custom": {
-                    "title": "Sampling instrument type (custom)",
+                    "title": "Sampling instrument type (Custom)",
                     "type": "string"
                 },
                 "sampling_method": {
@@ -5364,7 +5364,7 @@
                     "title": "Model Component Type"
                 },
                 "model_component_type_custom": {
-                    "title": "Model Component Type (custom)",
+                    "title": "Model Component Type (Custom)",
                     "type": "string"
                 },
                 "name": {
@@ -6059,7 +6059,7 @@
                 },
                 "standard_used_custom": {
                     "description": "Name of the standard used, when it is not in the list.",
-                    "title": "Standard used (custom)",
+                    "title": "Standard used (Custom)",
                     "type": "string"
                 },
                 "technique_description": {
@@ -6121,7 +6121,7 @@
                     "title": "Instrument type"
                 },
                 "instrument_type_custom": {
-                    "title": "Instrument type (custom)",
+                    "title": "Instrument type (Custom)",
                     "type": "string"
                 },
                 "manufacturer": {
@@ -6865,7 +6865,7 @@
                 },
                 "social_study_type_custom": {
                     "description": "Custom study type description when \"other\" is selected.",
-                    "title": "Social Study Type (custom)",
+                    "title": "Social Study Type (Custom)",
                     "type": "string"
                 },
                 "standard_identifier": {
