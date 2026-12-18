@@ -180,7 +180,7 @@ classes:
         range: SamplingInstrumentType
         required: true
       sampling_instrument_type_custom:
-        title: Sampling instrument type (custom)
+        title: Sampling instrument type (Custom)
         range: string
 
   # =============================================================================
@@ -576,7 +576,7 @@ classes:
         description: The type of social science study this variable comes from.
         range: SocialStudyType
       social_study_type_custom:
-        title: Social Study Type (custom)
+        title: Social Study Type (Custom)
         description: Custom study type description when "other" is selected.
         range: string
       social_study_site_characterization:
@@ -724,7 +724,7 @@ classes:
         description: Life stage of the organism at time of measurement.
         range: LifeStage
       life_stage_custom:
-        title: Life Stage (custom)
+        title: Life Stage (Custom)
         description: Custom life stage description when "other" is selected.
         range: string
 
