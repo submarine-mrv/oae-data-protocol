@@ -119,7 +119,7 @@ class DatasetType(str, Enum):
     cast = "cast"
     # Any other types of measurements from water samples collected at discrete depths (e.g., nutrients)
     bottle = "bottle"
-    # Continuous data (e.g., shipboard, underway flow through system)
+    # Continuous measurements from seawater pumped through instruments, either on a moving vessel (underway system) or at a fixed site (e.g., pier, intake or outfall). Use platform type to record whether the platform was moving
     flow_thru = "flow_thru"
     # For laboratory measured pigment data (e.g. fluorometry, spectrophotometry, HPLC)
     pigment = "pigment"
@@ -153,7 +153,7 @@ class DatasetType(str, Enum):
     net_tow = "net_tow"
     # Data collected continuously from a moving platform (e.g., ship underway system sampling surface seawater during transit).
     underway = "underway"
-    # For data types not included in the controlled vocabulary. Please fill in a the `dataset_type_custom` field with a more specific name for the custom mCDR data type.
+    # For data types not included in the controlled vocabulary. Give a more specific name for the data type in `dataset_type_custom`.
     other = "other"
 
 
@@ -179,7 +179,7 @@ class ExperimentType(str, Enum):
     """
     Types of mCDR experiments
     """
-    # Baseline refers to the initial set of data or observations describing the environmental or experimental conditions before or independently of an intervention or modification. This baseline field data serve as a reference point for comparing intervention measurements, allowing for the assessment of the effectiveness and impacts of the interventions over time, such as changes in ocean alkalinity, CO₂ absorption, or ecosystem health.
+    # Baseline refers to the initial set of data or observations describing the environmental or experimental conditions before or independently of an intervention. This baseline field data serve as a reference point for comparing intervention measurements, allowing for the assessment of the effectiveness and impacts of the interventions over time, such as changes in ocean alkalinity, CO₂ absorption, or ecosystem health.
     baseline = "baseline"
     # A control site refers to a designated area in proximity to an intervention site, with shared characteristic waters, but that remains unaffected by the intervention, serving as a ‘control’ for comparison during and following intervention. The purpose of a control site is to isolate and account for natural variability in oceanographic conditions, biogeochemical processes, and carbon fluxes, enabling the evaluation of changes directly attributable to intervention activities.
     control = "control"
@@ -251,9 +251,9 @@ class DosingDeliveryType(str, Enum):
     """
     Types of dosing delivery methods
     """
-    # A single dosing location that does not move, such as an outfall pipe from a static platform. The dosing rate may change over time.
+    # A single dosing location such as an outflow from a static platform with a pipe.
     Static_Point_Source = "static_point_source"
-    # A dosing location that moves: a single location at each time step, such as an outflow from a mobile platform such as a ship or surface vessel. "Variable" refers to the location, not the dosing rate.
+    # A mobile dosing regimen described by a single location at each time step, such as an outflow from a mobile platform such as a ship or surface vessel.
     Variable_Point_Source = "variable_point_source"
     # A set location or locations of dosing that is not a point source, such as a distributed area over the seafloor or a diffusor.
     Static_Distributed = "static_distributed"
