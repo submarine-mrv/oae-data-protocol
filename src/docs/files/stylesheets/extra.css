@@ -51,3 +51,22 @@
 .md-header__title .md-header__topic > .md-ellipsis {
   font-weight: 400;
 }
+
+/* Slightly wider reading column on large screens (theme default is 61rem) */
+@media screen and (min-width: 76.25em) {
+  .md-grid { max-width: 65rem; }
+}
+
+/* Tables: tighter cells, and long names wrap so descriptions get the room.
+   tablewrap.js adds break points after underscores. */
+.md-typeset table:not([class]) th,
+.md-typeset table:not([class]) td { padding: 0.7em 0.9em; }
+.md-typeset table:not([class]) th { min-width: 0; }
+.md-typeset table:not([class]) td:first-child { overflow-wrap: break-word; max-width: 11rem; }
+
+/* On tablet and wider, tables fill the content width. Narrower screens keep the theme's sideways scroll. */
+@media screen and (min-width: 60em) {
+  .md-typeset__table { display: block; }
+  .md-typeset__table table:not([class]) { display: table; width: 100%; }
+  .md-typeset table:not([class]) td:first-child { min-width: 7rem; }
+}

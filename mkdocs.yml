@@ -11,7 +11,6 @@ theme:
     - navigation.indexes
     - content.tabs.link
     - header.autohide      # maximum screen space during scrolling
-    - navigation.expand    # optimize user experience
     - navigation.instant   # optimize user experience
     - navigation.instant.progress
     - navigation.tracking  # update address bar
@@ -24,6 +23,8 @@ extra_css:
 extra_javascript:
   - https://unpkg.com/tablesort@5.3.0/dist/tablesort.min.js
   - javascripts/tablesort.js
+  - javascripts/tablewrap.js
+  - javascripts/nav.js
 
 plugins:
   - search
@@ -105,7 +106,8 @@ exclude_docs: |
 hooks:
   - scripts/mkdocs_hooks.py
 
-site_url: https://schema.oaedata.org
+# PR previews set SITE_URL to their own address; instant navigation needs it to match.
+site_url: !ENV [SITE_URL, "https://schema.oaedata.org"]
 repo_url: https://github.com/submarine-mrv/oae-data-protocol
 
 # Uncomment this block to enable use of Google Analytics.
