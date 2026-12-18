@@ -280,8 +280,6 @@ enums:
           A device that continuously supplies a flow of water either to an analytical instrument, over a sensor or from
           which samples may be drawn.
       flask_for_discrete_co2_measurement:
-        broad_mappings:
-          - NVS_L05:30/
         description: >-
           Such flasks are typically made of glass and have a capacity of around one liter. Seawater
           samples are collected from a specific depth using a Niskin bottle or other sampling device
